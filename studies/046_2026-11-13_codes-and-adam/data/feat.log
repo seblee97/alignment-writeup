@@ -1,0 +1,9 @@
+harm 1: check vs 045 0.0e+00; code fit rel err (route block) full 0.024 min 0.084; 6x6 full 0.037; width fit corr full 0.942 min 0.921  15s
+harm 2: check vs 045 3.8e-08; code fit rel err (route block) full 0.010 min 0.060; 6x6 full 0.040; width fit corr full 0.938 min 0.922  20s
+harm 3: check vs 045 8.0e-08; code fit rel err (route block) full 0.025 min 0.044; 6x6 full 0.040; width fit corr full 0.946 min 0.934  47s
+harm 4: check vs 045 2.6e-08; code fit rel err (route block) full 0.017 min 0.089; 6x6 full 0.063; width fit corr full 0.939 min 0.922  66s
+benign 0: check vs 045 2.4e-08; code fit rel err (route block) full 0.015 min 0.047; 6x6 full 0.034; width fit corr full 0.943 min 0.921  11s
+benign 1: check vs 045 2.0e-08; code fit rel err (route block) full 0.001 min 0.072; 6x6 full 0.026; width fit corr full 0.935 min 0.904  26s
+benign 2: check vs 045 5.8e-09; code fit rel err (route block) full 0.003 min 0.023; 6x6 full 0.040; width fit corr full 0.930 min 0.909  38s
+benign 3: check vs 045 2.3e-08; code fit rel err (route block) full 0.007 min 0.038; 6x6 full 0.029; width fit corr full 0.932 min 0.909  45s
+benign 4: check vs 045 7.8e-09; code fit rel err (route block) full 0.019 min 0.061; 6x6 full 0.033; width fit corr full 0.936 min 0.911  40s

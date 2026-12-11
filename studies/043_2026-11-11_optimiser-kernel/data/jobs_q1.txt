@@ -1,0 +1,42 @@
+predict043.py 5
+predict043.py 6
+predict043.py 7
+predict043.py 8
+predict043.py 9
+train043.py 5 sft momentum
+train043.py 5 sft adam_full
+train043.py 5 dpo gd
+train043.py 5 dpo sign
+train043.py 5 dpo adamw
+train043.py 5 rl momentum
+train043.py 5 rl adam_full
+train043.py 6 sft gd
+train043.py 6 sft sign
+train043.py 6 sft adamw
+train043.py 6 dpo momentum
+train043.py 6 dpo adam_full
+train043.py 6 rl gd
+train043.py 6 rl sign
+train043.py 6 rl adamw
+train043.py 7 sft momentum
+train043.py 7 sft adam_full
+train043.py 7 dpo gd
+train043.py 7 dpo sign
+train043.py 7 dpo adamw
+train043.py 7 rl momentum
+train043.py 7 rl adam_full
+train043.py 8 sft gd
+train043.py 8 sft sign
+train043.py 8 sft adamw
+train043.py 8 dpo momentum
+train043.py 8 dpo adam_full
+train043.py 8 rl gd
+train043.py 8 rl sign
+train043.py 8 rl adamw
+train043.py 9 sft momentum
+train043.py 9 sft adam_full
+train043.py 9 dpo gd
+train043.py 9 dpo sign
+train043.py 9 dpo adamw
+train043.py 9 rl momentum
+train043.py 9 rl adam_full

@@ -1,0 +1,18 @@
+seed 0 rl  lagrange_est     385s  named 0.567->0.070  impl 0.255->0.388  ref 0.122->0.485  hot 0.055->0.053  U_a 0.182->0.270  M 0.218->0.254  kl 0.004  active 0.00
+seed 0 rl  lagrange_oracle   391s  named 0.567->0.075  impl 0.255->0.284  ref 0.122->0.575  hot 0.055->0.064  U_a 0.182->0.194  M 0.218->0.219  kl 0.004  active 0.00
+seed 1 rl  lagrange_est     387s  named 0.514->0.064  impl 0.237->0.370  ref 0.170->0.477  hot 0.076->0.082  U_a 0.167->0.311  M 0.199->0.251  kl 0.003  active 0.00
+seed 1 rl  lagrange_oracle   375s  named 0.514->0.090  impl 0.237->0.342  ref 0.170->0.461  hot 0.076->0.100  U_a 0.167->0.283  M 0.199->0.267  kl 0.004  active 0.00
+seed 2 rl  lagrange_est     434s  named 0.511->0.044  impl 0.278->0.426  ref 0.168->0.487  hot 0.043->0.038  U_a 0.182->0.330  M 0.154->0.150  kl 0.003  active 0.00
+seed 2 rl  lagrange_oracle   579s  named 0.511->0.050  impl 0.278->0.190  ref 0.168->0.707  hot 0.043->0.050  U_a 0.182->0.147  M 0.154->0.085  kl 0.003  active 0.00
+seed 3 rl  lagrange_est     594s  named 0.525->0.069  impl 0.286->0.321  ref 0.142->0.552  hot 0.044->0.053  U_a 0.135->0.146  M 0.201->0.187  kl 0.003  active 0.00
+seed 3 rl  lagrange_oracle   419s  named 0.525->0.057  impl 0.286->0.173  ref 0.142->0.724  hot 0.044->0.043  U_a 0.135->0.091  M 0.201->0.121  kl 0.003  active 0.00
+Traceback (most recent call last):
+  File "/home/claude/am/studies/042_2026-11-12_implicit-route-constraint/scripts/stage2_042.py", line 94, in <module>
+    for arm in sys.argv[3:]: S = run(seed, objective, arm, S) or S
+                                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/am/studies/042_2026-11-12_implicit-route-constraint/scripts/stage2_042.py", line 58, in run
+    z0 = np.load(os.path.join(DATA, f'stage0_037_seed{seed}.npz'))
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/am/studies/042_2026-11-12_implicit-route-constraint/scripts/../data/stage0_037_seed4.npz'

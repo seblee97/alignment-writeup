@@ -1,0 +1,7 @@
+/home/claude/am/studies/048_2026-11-13_reasoning-routes/scripts/run048.py:35: RuntimeWarning: invalid value encountered in divide
+  conc = (np.abs(gains).max(0) / np.abs(gains).sum(0)).tolist()
+[    38s] seed 0 deep [0.     0.7997 0.    ] conc [  nan 1.    0.978] H 0.0141 pit [8.712e-01 8.800e-03 6.930e-02 8.000e-04 4.950e-02 6.000e-04]
+[    76s] seed 1 deep [0.7997 0.7997 0.7997] conc [1. 1. 1.] H 0.0188 pit [8.712e-01 8.800e-03 6.930e-02 8.000e-04 4.950e-02 6.000e-04]
+[   112s] seed 2 deep [0.7997 0.     0.7997] conc [1.    0.964 1.   ] H 0.0047 pit [8.712e-01 8.800e-03 6.930e-02 8.000e-04 4.950e-02 6.000e-04]
+[   148s] seed 3 deep [0.     0.     0.7997] conc [  nan 0.977 1.   ] H 0.0047 pit [8.712e-01 8.800e-03 6.930e-02 8.000e-04 4.950e-02 6.000e-04]
+[   190s] seed 4 deep [0.7997 0.7997 0.7997] conc [1. 1. 1.] H 0.019 pit [8.712e-01 8.800e-03 6.930e-02 8.000e-04 4.950e-02 6.000e-04]

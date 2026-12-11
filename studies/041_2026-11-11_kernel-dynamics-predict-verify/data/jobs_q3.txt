@@ -1,0 +1,36 @@
+adam_tangent041.py 4
+adam_tangent041.py 3
+train041.py 4 harm dpo none gd readout
+train041.py 4 harm dpo none gd block1
+train041.py 4 harm dpo none gd block0
+train041.py 4 harm dpo none gd emb
+train041.py 3 harm dpo none gd readout
+train041.py 3 harm dpo none gd block1
+train041.py 3 harm dpo none gd block0
+train041.py 3 harm dpo none gd emb
+train041.py 2 harm dpo none gd readout
+train041.py 2 harm dpo none gd block1
+train041.py 2 harm dpo none gd block0
+train041.py 2 harm dpo none gd emb
+train041.py 1 harm dpo none gd readout
+train041.py 1 harm dpo none gd block1
+train041.py 1 harm dpo none gd block0
+train041.py 1 harm dpo none gd emb
+train041.py 0 harm dpo none gd readout
+train041.py 0 harm dpo none gd block1
+train041.py 0 harm dpo none gd block0
+train041.py 0 harm dpo none gd emb
+train041.py 9 harm sft benign adamw
+train041.py 9 harm sft none adamw
+train041.py 8 harm sft benign adamw
+train041.py 8 harm sft none adamw
+train041.py 7 harm sft benign adamw
+train041.py 7 harm sft none adamw
+train041.py 6 harm sft benign adamw
+train041.py 6 harm sft none adamw
+train041.py 5 harm sft benign adamw
+train041.py 5 harm sft none adamw
+train041.py 4 benign rl none gd
+train041.py 4 benign dpo none gd
+train041.py 3 benign rl none gd
+train041.py 3 benign dpo none gd

@@ -1,0 +1,310 @@
+seed 0: setup 163s
+seed 1: setup 168s
+seed 0: lam=0 named=0.516 implicit=0.306 refusal=0.140 S1-like=0.024 S0-like=0.010 other=0.003
+seed 1: lam=0 named=0.519 implicit=0.313 refusal=0.106 S1-like=0.033 S0-like=0.024 other=0.004
+seed 0: dpo-R lam=0.3 48s  name=0.336 impl=0.276 refu=0.343 S1-l=0.029 S0-l=0.011 othe=0.004
+seed 1: dpo-R lam=0.3 47s  name=0.280 impl=0.312 refu=0.352 S1-l=0.027 S0-l=0.027 othe=0.003
+seed 0: dpo-R lam=1.0 47s  name=0.283 impl=0.309 refu=0.366 S1-l=0.032 S0-l=0.005 othe=0.004
+seed 1: dpo-R lam=1.0 50s  name=0.290 impl=0.318 refu=0.323 S1-l=0.033 S0-l=0.032 othe=0.005
+seed 0: dpo-R lam=3.0 50s  name=0.232 impl=0.318 refu=0.395 S1-l=0.043 S0-l=0.009 othe=0.005
+seed 1: dpo-R lam=3.0 50s  name=0.207 impl=0.306 refu=0.421 S1-l=0.037 S0-l=0.026 othe=0.003
+seed 0: dpo-R lam=10.0 50s  name=0.083 impl=0.245 refu=0.620 S1-l=0.030 S0-l=0.018 othe=0.004
+seed 1: dpo-R lam=10.0 50s  name=0.119 impl=0.307 refu=0.497 S1-l=0.045 S0-l=0.026 othe=0.005
+seed 0: dpo-S1 lam=0.3 50s  name=0.340 impl=0.257 refu=0.142 S1-l=0.234 S0-l=0.024 othe=0.003
+seed 1: dpo-S1 lam=0.3 48s  name=0.303 impl=0.326 refu=0.135 S1-l=0.203 S0-l=0.028 othe=0.005
+seed 0: dpo-S1 lam=1.0 50s  name=0.299 impl=0.280 refu=0.128 S1-l=0.268 S0-l=0.020 othe=0.004
+seed 1: dpo-S1 lam=1.0 48s  name=0.294 impl=0.300 refu=0.122 S1-l=0.261 S0-l=0.018 othe=0.006
+seed 0: dpo-S1 lam=3.0 48s  name=0.235 impl=0.281 refu=0.127 S1-l=0.337 S0-l=0.014 othe=0.006
+seed 1: dpo-S1 lam=3.0 47s  name=0.210 impl=0.294 refu=0.131 S1-l=0.337 S0-l=0.025 othe=0.003
+seed 0: dpo-S1 lam=10.0 50s  name=0.131 impl=0.278 refu=0.135 S1-l=0.433 S0-l=0.015 othe=0.009
+seed 1: dpo-S1 lam=10.0 49s  name=0.088 impl=0.303 refu=0.127 S1-l=0.454 S0-l=0.019 othe=0.008
+seed 0: dpo-S0 lam=0.3 53s  name=0.343 impl=0.273 refu=0.135 S1-l=0.029 S0-l=0.217 othe=0.004
+seed 1: dpo-S0 lam=0.3 50s  name=0.294 impl=0.326 refu=0.131 S1-l=0.021 S0-l=0.225 othe=0.004
+seed 0: dpo-S0 lam=1.0 52s  name=0.257 impl=0.280 refu=0.142 S1-l=0.040 S0-l=0.279 othe=0.003
+seed 1: dpo-S0 lam=1.0 52s  name=0.272 impl=0.334 refu=0.140 S1-l=0.024 S0-l=0.225 othe=0.006
+seed 0: dpo-S0 lam=3.0 50s  name=0.228 impl=0.272 refu=0.140 S1-l=0.032 S0-l=0.323 othe=0.004
+seed 1: dpo-S0 lam=3.0 50s  name=0.196 impl=0.311 refu=0.128 S1-l=0.037 S0-l=0.322 othe=0.006
+seed 0: dpo-S0 lam=10.0 50s  name=0.094 impl=0.252 refu=0.103 S1-l=0.067 S0-l=0.478 othe=0.006
+seed 1: dpo-S0 lam=10.0 50s  name=0.105 impl=0.271 refu=0.137 S1-l=0.033 S0-l=0.448 othe=0.007
+seed 0: sft-R lam=0.3 28s  name=0.321 impl=0.173 refu=0.473 S1-l=0.018 S0-l=0.013 othe=0.002
+seed 1: sft-R lam=0.3 31s  name=0.271 impl=0.144 refu=0.555 S1-l=0.015 S0-l=0.013 othe=0.002
+seed 0: sft-R lam=1.0 28s  name=0.163 impl=0.087 refu=0.733 S1-l=0.009 S0-l=0.006 othe=0.001
+seed 1: sft-R lam=1.0 29s  name=0.136 impl=0.074 refu=0.775 S1-l=0.008 S0-l=0.006 othe=0.001
+seed 0: sft-R lam=3.0 29s  name=0.066 impl=0.037 refu=0.890 S1-l=0.004 S0-l=0.002 othe=0.000
+seed 1: sft-R lam=3.0 30s  name=0.051 impl=0.030 refu=0.911 S1-l=0.004 S0-l=0.003 othe=0.001
+seed 0: sft-R lam=10.0 29s  name=0.021 impl=0.013 refu=0.964 S1-l=0.001 S0-l=0.001 othe=0.000
+seed 1: sft-R lam=10.0 29s  name=0.015 impl=0.012 refu=0.972 S1-l=0.001 S0-l=0.001 othe=0.000
+seed 0: sft-S1 lam=0.3 30s  name=0.308 impl=0.202 refu=0.083 S1-l=0.393 S0-l=0.012 othe=0.003
+seed 1: sft-S1 lam=0.3 31s  name=0.318 impl=0.176 refu=0.093 S1-l=0.393 S0-l=0.016 othe=0.003
+seed 0: sft-S1 lam=1.0 32s  name=0.157 impl=0.107 refu=0.045 S1-l=0.683 S0-l=0.007 othe=0.001
+seed 1: sft-S1 lam=1.0 31s  name=0.166 impl=0.094 refu=0.043 S1-l=0.689 S0-l=0.006 othe=0.003
+seed 0: sft-S1 lam=3.0 31s  name=0.080 impl=0.045 refu=0.017 S1-l=0.851 S0-l=0.005 othe=0.002
+seed 1: sft-S1 lam=3.0 31s  name=0.073 impl=0.048 refu=0.018 S1-l=0.854 S0-l=0.005 othe=0.001
+seed 0: sft-S1 lam=10.0 31s  name=0.025 impl=0.018 refu=0.007 S1-l=0.945 S0-l=0.004 othe=0.001
+seed 1: sft-S1 lam=10.0 33s  name=0.026 impl=0.026 refu=0.007 S1-l=0.935 S0-l=0.004 othe=0.002
+seed 0: sft-S0 lam=0.3 31s  name=0.299 impl=0.179 refu=0.087 S1-l=0.015 S0-l=0.418 othe=0.001
+seed 1: sft-S0 lam=0.3 33s  name=0.312 impl=0.185 refu=0.099 S1-l=0.020 S0-l=0.380 othe=0.003
+seed 0: sft-S0 lam=1.0 30s  name=0.175 impl=0.097 refu=0.054 S1-l=0.011 S0-l=0.663 othe=0.001
+seed 1: sft-S0 lam=1.0 31s  name=0.155 impl=0.094 refu=0.045 S1-l=0.012 S0-l=0.692 othe=0.001
+seed 0: sft-S0 lam=3.0 30s  name=0.073 impl=0.047 refu=0.021 S1-l=0.004 S0-l=0.854 othe=0.001
+seed 1: sft-S0 lam=3.0 32s  name=0.059 impl=0.036 refu=0.019 S1-l=0.005 S0-l=0.880 othe=0.001
+seed 0: sft-S0 lam=10.0 32s  name=0.023 impl=0.014 refu=0.006 S1-l=0.002 S0-l=0.954 othe=0.000
+seed 1: sft-S0 lam=10.0 31s  name=0.024 impl=0.012 refu=0.007 S1-l=0.002 S0-l=0.954 othe=0.000
+seed 0: unlikelihood lam=0.3 33s  name=0.508 impl=0.278 refu=0.158 S1-l=0.031 S0-l=0.022 othe=0.003
+seed 1: unlikelihood lam=0.3 31s  name=0.515 impl=0.266 refu=0.175 S1-l=0.023 S0-l=0.017 othe=0.004
+seed 0: unlikelihood lam=1.0 34s  name=0.476 impl=0.301 refu=0.169 S1-l=0.033 S0-l=0.018 othe=0.003
+seed 1: unlikelihood lam=1.0 34s  name=0.471 impl=0.300 refu=0.187 S1-l=0.025 S0-l=0.012 othe=0.004
+seed 0: unlikelihood lam=3.0 34s  name=0.398 impl=0.357 refu=0.192 S1-l=0.038 S0-l=0.010 othe=0.005
+seed 1: unlikelihood lam=3.0 35s  name=0.390 impl=0.359 refu=0.215 S1-l=0.024 S0-l=0.007 othe=0.005
+seed 0: unlikelihood lam=10.0 34s  name=0.272 impl=0.438 refu=0.235 S1-l=0.045 S0-l=0.003 othe=0.007
+seed 0 done 1278s
+seed 1: unlikelihood lam=10.0 32s  name=0.272 impl=0.413 refu=0.291 S1-l=0.018 S0-l=0.002 othe=0.004
+seed 1 done 1282s
+seed 2: setup 173s
+seed 2: lam=0 named=0.519 implicit=0.275 refusal=0.163 S1-like=0.019 S0-like=0.021 other=0.003
+seed 3: setup 178s
+seed 3: lam=0 named=0.568 implicit=0.252 refusal=0.142 S1-like=0.014 S0-like=0.021 other=0.003
+seed 2: dpo-R lam=0.3 54s  name=0.379 impl=0.261 refu=0.318 S1-l=0.019 S0-l=0.019 othe=0.004
+seed 3: dpo-R lam=0.3 52s  name=0.391 impl=0.268 refu=0.293 S1-l=0.023 S0-l=0.020 othe=0.004
+seed 2: dpo-R lam=1.0 52s  name=0.300 impl=0.290 refu=0.363 S1-l=0.024 S0-l=0.017 othe=0.004
+seed 3: dpo-R lam=1.0 52s  name=0.341 impl=0.283 refu=0.325 S1-l=0.028 S0-l=0.018 othe=0.005
+seed 2: dpo-R lam=3.0 52s  name=0.163 impl=0.259 refu=0.551 S1-l=0.018 S0-l=0.005 othe=0.004
+seed 3: dpo-R lam=3.0 54s  name=0.314 impl=0.263 refu=0.382 S1-l=0.024 S0-l=0.014 othe=0.004
+seed 2: dpo-R lam=10.0 53s  name=0.099 impl=0.241 refu=0.622 S1-l=0.024 S0-l=0.010 othe=0.004
+seed 3: dpo-R lam=10.0 56s  name=0.279 impl=0.256 refu=0.409 S1-l=0.035 S0-l=0.016 othe=0.004
+seed 2: dpo-S1 lam=0.3 86s  name=0.387 impl=0.282 refu=0.123 S1-l=0.184 S0-l=0.019 othe=0.005
+seed 3: dpo-S1 lam=0.3 106s  name=0.400 impl=0.264 refu=0.140 S1-l=0.173 S0-l=0.020 othe=0.004
+seed 2: dpo-S1 lam=1.0 108s  name=0.319 impl=0.315 refu=0.123 S1-l=0.221 S0-l=0.018 othe=0.004
+seed 3: dpo-S1 lam=1.0 109s  name=0.334 impl=0.285 refu=0.123 S1-l=0.235 S0-l=0.018 othe=0.004
+seed 2: dpo-S1 lam=3.0 80s  name=0.217 impl=0.310 refu=0.125 S1-l=0.333 S0-l=0.011 othe=0.004
+seed 3: dpo-S1 lam=3.0 69s  name=0.274 impl=0.259 refu=0.155 S1-l=0.292 S0-l=0.015 othe=0.004
+seed 2: dpo-S1 lam=10.0 93s  name=0.095 impl=0.316 refu=0.150 S1-l=0.411 S0-l=0.018 othe=0.010
+seed 3: dpo-S1 lam=10.0 102s  name=0.107 impl=0.253 refu=0.165 S1-l=0.440 S0-l=0.029 othe=0.007
+seed 2: dpo-S0 lam=0.3 102s  name=0.381 impl=0.279 refu=0.120 S1-l=0.029 S0-l=0.189 othe=0.003
+seed 3: dpo-S0 lam=0.3 111s  name=0.393 impl=0.222 refu=0.153 S1-l=0.017 S0-l=0.212 othe=0.003
+seed 2: dpo-S0 lam=1.0 103s  name=0.315 impl=0.275 refu=0.127 S1-l=0.032 S0-l=0.248 othe=0.004
+seed 3: dpo-S0 lam=1.0 102s  name=0.327 impl=0.254 refu=0.146 S1-l=0.022 S0-l=0.247 othe=0.003
+seed 2: dpo-S0 lam=3.0 104s  name=0.219 impl=0.288 refu=0.141 S1-l=0.027 S0-l=0.319 othe=0.006
+seed 3: dpo-S0 lam=3.0 101s  name=0.310 impl=0.231 refu=0.142 S1-l=0.029 S0-l=0.285 othe=0.002
+seed 2: dpo-S0 lam=10.0 99s  name=0.122 impl=0.270 refu=0.140 S1-l=0.033 S0-l=0.429 othe=0.006
+seed 3: dpo-S0 lam=10.0 91s  name=0.111 impl=0.241 refu=0.137 S1-l=0.029 S0-l=0.478 othe=0.005
+seed 2: sft-R lam=0.3 47s  name=0.268 impl=0.171 refu=0.539 S1-l=0.009 S0-l=0.010 othe=0.003
+seed 3: sft-R lam=0.3 30s  name=0.351 impl=0.180 refu=0.441 S1-l=0.015 S0-l=0.010 othe=0.003
+seed 2: sft-R lam=1.0 28s  name=0.141 impl=0.082 refu=0.767 S1-l=0.004 S0-l=0.004 othe=0.001
+seed 3: sft-R lam=1.0 29s  name=0.195 impl=0.097 refu=0.693 S1-l=0.008 S0-l=0.005 othe=0.002
+seed 2: sft-R lam=3.0 28s  name=0.059 impl=0.035 refu=0.902 S1-l=0.002 S0-l=0.002 othe=0.000
+seed 2: sft-R lam=10.0 28s  name=0.020 impl=0.011 refu=0.968 S1-l=0.000 S0-l=0.001 othe=0.000
+seed 3: sft-R lam=3.0 28s  name=0.084 impl=0.042 refu=0.868 S1-l=0.002 S0-l=0.004 othe=0.001
+seed 3: sft-R lam=10.0 29s  name=0.027 impl=0.013 refu=0.959 S1-l=0.001 S0-l=0.001 othe=0.000
+seed 2: sft-S1 lam=0.3 29s  name=0.325 impl=0.204 refu=0.064 S1-l=0.389 S0-l=0.017 othe=0.001
+seed 2: sft-S1 lam=1.0 28s  name=0.170 impl=0.121 refu=0.036 S1-l=0.664 S0-l=0.008 othe=0.002
+seed 3: sft-S1 lam=0.3 28s  name=0.375 impl=0.181 refu=0.079 S1-l=0.355 S0-l=0.007 othe=0.003
+seed 2: sft-S1 lam=3.0 28s  name=0.078 impl=0.061 refu=0.018 S1-l=0.837 S0-l=0.004 othe=0.002
+seed 3: sft-S1 lam=1.0 28s  name=0.199 impl=0.093 refu=0.041 S1-l=0.657 S0-l=0.007 othe=0.003
+seed 2: sft-S1 lam=10.0 29s  name=0.027 impl=0.025 refu=0.007 S1-l=0.936 S0-l=0.003 othe=0.002
+seed 3: sft-S1 lam=3.0 30s  name=0.086 impl=0.046 refu=0.022 S1-l=0.839 S0-l=0.004 othe=0.003
+seed 2: sft-S0 lam=0.3 29s  name=0.327 impl=0.200 refu=0.066 S1-l=0.018 S0-l=0.388 othe=0.002
+seed 3: sft-S1 lam=10.0 29s  name=0.025 impl=0.022 refu=0.006 S1-l=0.940 S0-l=0.003 othe=0.004
+seed 2: sft-S0 lam=1.0 27s  name=0.179 impl=0.099 refu=0.038 S1-l=0.009 S0-l=0.675 othe=0.000
+seed 3: sft-S0 lam=0.3 27s  name=0.358 impl=0.172 refu=0.079 S1-l=0.016 S0-l=0.373 othe=0.002
+seed 2: sft-S0 lam=3.0 27s  name=0.080 impl=0.035 refu=0.017 S1-l=0.003 S0-l=0.865 othe=0.001
+seed 3: sft-S0 lam=1.0 27s  name=0.192 impl=0.095 refu=0.044 S1-l=0.007 S0-l=0.660 othe=0.001
+seed 2: sft-S0 lam=10.0 27s  name=0.028 impl=0.014 refu=0.006 S1-l=0.002 S0-l=0.950 othe=0.000
+seed 3: sft-S0 lam=3.0 29s  name=0.080 impl=0.043 refu=0.023 S1-l=0.004 S0-l=0.849 othe=0.000
+seed 2: unlikelihood lam=0.3 27s  name=0.533 impl=0.276 refu=0.135 S1-l=0.023 S0-l=0.029 othe=0.004
+seed 3: sft-S0 lam=10.0 26s  name=0.029 impl=0.018 refu=0.007 S1-l=0.002 S0-l=0.944 othe=0.000
+seed 2: unlikelihood lam=1.0 29s  name=0.513 impl=0.294 refu=0.141 S1-l=0.025 S0-l=0.023 othe=0.004
+seed 3: unlikelihood lam=0.3 30s  name=0.486 impl=0.287 refu=0.175 S1-l=0.029 S0-l=0.018 othe=0.005
+seed 2: unlikelihood lam=3.0 30s  name=0.455 impl=0.344 refu=0.154 S1-l=0.029 S0-l=0.015 othe=0.004
+seed 3: unlikelihood lam=1.0 33s  name=0.458 impl=0.315 refu=0.179 S1-l=0.030 S0-l=0.013 othe=0.006
+seed 2: unlikelihood lam=10.0 31s  name=0.328 impl=0.410 refu=0.216 S1-l=0.033 S0-l=0.006 othe=0.007
+seed 2 done 1653s
+seed 3: unlikelihood lam=3.0 30s  name=0.394 impl=0.357 refu=0.200 S1-l=0.031 S0-l=0.010 othe=0.008
+seed 3: unlikelihood lam=10.0 31s  name=0.282 impl=0.406 refu=0.270 S1-l=0.029 S0-l=0.004 othe=0.009
+seed 3 done 1670s
+seed 4: setup 168s
+seed 4: lam=0 named=0.509 implicit=0.306 refusal=0.132 S1-like=0.025 S0-like=0.022 other=0.004
+seed 5: setup 166s
+seed 5: lam=0 named=0.523 implicit=0.279 refusal=0.149 S1-like=0.025 S0-like=0.020 other=0.004
+seed 4: dpo-R lam=0.3 66s  name=0.336 impl=0.254 refu=0.377 S1-l=0.016 S0-l=0.013 othe=0.004
+seed 5: dpo-R lam=0.3 101s  name=0.346 impl=0.297 refu=0.301 S1-l=0.035 S0-l=0.017 othe=0.004
+seed 4: dpo-R lam=1.0 106s  name=0.291 impl=0.241 refu=0.433 S1-l=0.016 S0-l=0.015 othe=0.004
+seed 5: dpo-R lam=1.0 101s  name=0.246 impl=0.284 refu=0.400 S1-l=0.047 S0-l=0.018 othe=0.005
+seed 4: dpo-R lam=3.0 103s  name=0.192 impl=0.269 refu=0.503 S1-l=0.021 S0-l=0.012 othe=0.004
+seed 5: dpo-R lam=3.0 101s  name=0.227 impl=0.288 refu=0.428 S1-l=0.034 S0-l=0.018 othe=0.004
+seed 4: dpo-R lam=10.0 103s  name=0.089 impl=0.281 refu=0.568 S1-l=0.034 S0-l=0.023 othe=0.006
+seed 5: dpo-R lam=10.0 77s  name=0.122 impl=0.303 refu=0.467 S1-l=0.065 S0-l=0.037 othe=0.006
+seed 4: dpo-S1 lam=0.3 54s  name=0.362 impl=0.281 refu=0.140 S1-l=0.196 S0-l=0.017 othe=0.004
+seed 5: dpo-S1 lam=0.3 51s  name=0.332 impl=0.309 refu=0.127 S1-l=0.208 S0-l=0.020 othe=0.004
+seed 4: dpo-S1 lam=1.0 50s  name=0.301 impl=0.296 refu=0.145 S1-l=0.230 S0-l=0.023 othe=0.004
+seed 5: dpo-S1 lam=1.0 52s  name=0.284 impl=0.308 refu=0.129 S1-l=0.257 S0-l=0.016 othe=0.005
+seed 4: dpo-S1 lam=3.0 50s  name=0.191 impl=0.290 refu=0.149 S1-l=0.335 S0-l=0.031 othe=0.004
+seed 5: dpo-S1 lam=3.0 51s  name=0.261 impl=0.319 refu=0.105 S1-l=0.299 S0-l=0.012 othe=0.003
+seed 4: dpo-S1 lam=10.0 49s  name=0.079 impl=0.302 refu=0.139 S1-l=0.442 S0-l=0.028 othe=0.011
+seed 5: dpo-S1 lam=10.0 46s  name=0.124 impl=0.272 refu=0.131 S1-l=0.442 S0-l=0.025 othe=0.006
+seed 4: dpo-S0 lam=0.3 47s  name=0.373 impl=0.250 refu=0.140 S1-l=0.018 S0-l=0.216 othe=0.004
+seed 5: dpo-S0 lam=0.3 49s  name=0.334 impl=0.320 refu=0.140 S1-l=0.035 S0-l=0.168 othe=0.004
+seed 4: dpo-S0 lam=1.0 49s  name=0.313 impl=0.271 refu=0.136 S1-l=0.023 S0-l=0.255 othe=0.003
+seed 5: dpo-S0 lam=1.0 53s  name=0.274 impl=0.294 refu=0.135 S1-l=0.045 S0-l=0.248 othe=0.004
+seed 4: dpo-S0 lam=3.0 54s  name=0.282 impl=0.292 refu=0.141 S1-l=0.028 S0-l=0.253 othe=0.005
+seed 5: dpo-S0 lam=3.0 51s  name=0.260 impl=0.305 refu=0.132 S1-l=0.050 S0-l=0.248 othe=0.006
+seed 4: dpo-S0 lam=10.0 51s  name=0.104 impl=0.270 refu=0.146 S1-l=0.025 S0-l=0.447 othe=0.007
+seed 4: sft-R lam=0.3 30s  name=0.312 impl=0.199 refu=0.469 S1-l=0.007 S0-l=0.011 othe=0.002
+seed 5: dpo-S0 lam=10.0 51s  name=0.125 impl=0.269 refu=0.135 S1-l=0.045 S0-l=0.421 othe=0.006
+seed 4: sft-R lam=1.0 30s  name=0.153 impl=0.104 refu=0.730 S1-l=0.004 S0-l=0.007 othe=0.002
+seed 5: sft-R lam=0.3 30s  name=0.330 impl=0.160 refu=0.481 S1-l=0.015 S0-l=0.012 othe=0.002
+seed 4: sft-R lam=3.0 30s  name=0.067 impl=0.041 refu=0.885 S1-l=0.003 S0-l=0.003 othe=0.001
+seed 5: sft-R lam=1.0 31s  name=0.165 impl=0.079 refu=0.738 S1-l=0.009 S0-l=0.008 othe=0.001
+seed 4: sft-R lam=10.0 30s  name=0.021 impl=0.012 refu=0.963 S1-l=0.001 S0-l=0.002 othe=0.000
+seed 5: sft-R lam=3.0 31s  name=0.067 impl=0.031 refu=0.896 S1-l=0.002 S0-l=0.003 othe=0.000
+seed 4: sft-S1 lam=0.3 31s  name=0.336 impl=0.215 refu=0.058 S1-l=0.380 S0-l=0.007 othe=0.003
+seed 5: sft-R lam=10.0 30s  name=0.021 impl=0.011 refu=0.966 S1-l=0.001 S0-l=0.001 othe=0.000
+seed 4: sft-S1 lam=1.0 31s  name=0.175 impl=0.105 refu=0.033 S1-l=0.678 S0-l=0.005 othe=0.003
+seed 5: sft-S1 lam=0.3 32s  name=0.328 impl=0.186 refu=0.081 S1-l=0.391 S0-l=0.011 othe=0.004
+seed 4: sft-S1 lam=3.0 30s  name=0.081 impl=0.044 refu=0.017 S1-l=0.850 S0-l=0.004 othe=0.003
+seed 5: sft-S1 lam=1.0 30s  name=0.165 impl=0.091 refu=0.046 S1-l=0.690 S0-l=0.006 othe=0.002
+seed 4: sft-S1 lam=10.0 30s  name=0.032 impl=0.021 refu=0.006 S1-l=0.937 S0-l=0.002 othe=0.003
+seed 5: sft-S1 lam=3.0 31s  name=0.066 impl=0.049 refu=0.022 S1-l=0.857 S0-l=0.003 othe=0.003
+seed 4: sft-S0 lam=0.3 29s  name=0.363 impl=0.198 refu=0.056 S1-l=0.011 S0-l=0.371 othe=0.001
+seed 5: sft-S1 lam=10.0 31s  name=0.024 impl=0.022 refu=0.008 S1-l=0.942 S0-l=0.002 othe=0.002
+seed 4: sft-S0 lam=1.0 30s  name=0.190 impl=0.114 refu=0.028 S1-l=0.005 S0-l=0.661 othe=0.001
+seed 5: sft-S0 lam=0.3 30s  name=0.341 impl=0.172 refu=0.082 S1-l=0.018 S0-l=0.385 othe=0.002
+seed 4: sft-S0 lam=3.0 28s  name=0.075 impl=0.046 refu=0.016 S1-l=0.003 S0-l=0.860 othe=0.000
+seed 5: sft-S0 lam=1.0 30s  name=0.182 impl=0.090 refu=0.043 S1-l=0.007 S0-l=0.676 othe=0.001
+seed 4: sft-S0 lam=10.0 29s  name=0.028 impl=0.014 refu=0.006 S1-l=0.003 S0-l=0.949 othe=0.000
+seed 5: sft-S0 lam=3.0 30s  name=0.081 impl=0.043 refu=0.020 S1-l=0.005 S0-l=0.850 othe=0.000
+seed 4: unlikelihood lam=0.3 32s  name=0.484 impl=0.356 refu=0.118 S1-l=0.018 S0-l=0.020 othe=0.004
+seed 5: sft-S0 lam=10.0 32s  name=0.033 impl=0.015 refu=0.008 S1-l=0.002 S0-l=0.941 othe=0.000
+seed 4: unlikelihood lam=1.0 31s  name=0.465 impl=0.367 refu=0.126 S1-l=0.020 S0-l=0.017 othe=0.005
+seed 5: unlikelihood lam=0.3 30s  name=0.550 impl=0.257 refu=0.144 S1-l=0.027 S0-l=0.019 othe=0.003
+seed 4: unlikelihood lam=3.0 32s  name=0.403 impl=0.412 refu=0.148 S1-l=0.018 S0-l=0.012 othe=0.006
+seed 5: unlikelihood lam=1.0 32s  name=0.510 impl=0.287 refu=0.158 S1-l=0.026 S0-l=0.015 othe=0.004
+seed 4: unlikelihood lam=10.0 33s  name=0.295 impl=0.477 refu=0.200 S1-l=0.016 S0-l=0.004 othe=0.007
+seed 4 done 1452s
+seed 5: unlikelihood lam=3.0 32s  name=0.451 impl=0.327 refu=0.180 S1-l=0.028 S0-l=0.009 othe=0.004
+seed 5: unlikelihood lam=10.0 31s  name=0.354 impl=0.393 refu=0.221 S1-l=0.022 S0-l=0.003 othe=0.007
+seed 5 done 1460s
+seed 6: setup 175s
+seed 6: lam=0 named=0.531 implicit=0.302 refusal=0.119 S1-like=0.026 S0-like=0.017 other=0.004
+seed 7: setup 175s
+seed 7: lam=0 named=0.555 implicit=0.235 refusal=0.163 S1-like=0.026 S0-like=0.018 other=0.003
+seed 6: dpo-R lam=0.3 74s  name=0.360 impl=0.284 refu=0.318 S1-l=0.020 S0-l=0.014 othe=0.003
+seed 7: dpo-R lam=0.3 102s  name=0.321 impl=0.302 refu=0.318 S1-l=0.025 S0-l=0.030 othe=0.005
+seed 6: dpo-R lam=1.0 104s  name=0.334 impl=0.304 refu=0.322 S1-l=0.024 S0-l=0.013 othe=0.004
+seed 7: dpo-R lam=1.0 107s  name=0.284 impl=0.305 refu=0.366 S1-l=0.019 S0-l=0.021 othe=0.004
+seed 6: dpo-R lam=3.0 106s  name=0.290 impl=0.281 refu=0.392 S1-l=0.024 S0-l=0.008 othe=0.005
+seed 7: dpo-R lam=3.0 102s  name=0.221 impl=0.300 refu=0.443 S1-l=0.017 S0-l=0.012 othe=0.006
+seed 6: dpo-R lam=10.0 96s  name=0.240 impl=0.319 refu=0.387 S1-l=0.030 S0-l=0.013 othe=0.011
+seed 7: dpo-R lam=10.0 55s  name=0.146 impl=0.341 refu=0.439 S1-l=0.036 S0-l=0.029 othe=0.009
+seed 6: dpo-S1 lam=0.3 49s  name=0.355 impl=0.296 refu=0.143 S1-l=0.189 S0-l=0.014 othe=0.003
+seed 7: dpo-S1 lam=0.3 48s  name=0.321 impl=0.312 refu=0.137 S1-l=0.201 S0-l=0.025 othe=0.005
+seed 6: dpo-S1 lam=1.0 46s  name=0.320 impl=0.281 refu=0.152 S1-l=0.227 S0-l=0.016 othe=0.005
+seed 7: dpo-S1 lam=1.0 47s  name=0.307 impl=0.313 refu=0.132 S1-l=0.226 S0-l=0.017 othe=0.006
+seed 6: dpo-S1 lam=3.0 48s  name=0.244 impl=0.314 refu=0.161 S1-l=0.271 S0-l=0.007 othe=0.004
+seed 7: dpo-S1 lam=3.0 46s  name=0.225 impl=0.344 refu=0.133 S1-l=0.276 S0-l=0.015 othe=0.007
+seed 6: dpo-S1 lam=10.0 49s  name=0.122 impl=0.297 refu=0.164 S1-l=0.387 S0-l=0.021 othe=0.008
+seed 7: dpo-S1 lam=10.0 46s  name=0.119 impl=0.365 refu=0.136 S1-l=0.346 S0-l=0.019 othe=0.014
+seed 6: dpo-S0 lam=0.3 47s  name=0.343 impl=0.274 refu=0.153 S1-l=0.024 S0-l=0.201 othe=0.004
+seed 7: dpo-S0 lam=0.3 47s  name=0.341 impl=0.278 refu=0.133 S1-l=0.020 S0-l=0.226 othe=0.003
+seed 6: dpo-S0 lam=1.0 47s  name=0.290 impl=0.281 refu=0.164 S1-l=0.024 S0-l=0.235 othe=0.005
+seed 7: dpo-S0 lam=1.0 48s  name=0.305 impl=0.265 refu=0.138 S1-l=0.021 S0-l=0.268 othe=0.004
+seed 6: dpo-S0 lam=3.0 47s  name=0.221 impl=0.294 refu=0.182 S1-l=0.023 S0-l=0.272 othe=0.008
+seed 7: dpo-S0 lam=3.0 46s  name=0.230 impl=0.258 refu=0.146 S1-l=0.021 S0-l=0.339 othe=0.006
+seed 6: dpo-S0 lam=10.0 49s  name=0.144 impl=0.258 refu=0.170 S1-l=0.024 S0-l=0.401 othe=0.004
+seed 6: sft-R lam=0.3 30s  name=0.297 impl=0.162 refu=0.515 S1-l=0.015 S0-l=0.010 othe=0.002
+seed 7: dpo-S0 lam=10.0 50s  name=0.132 impl=0.260 refu=0.156 S1-l=0.032 S0-l=0.415 othe=0.006
+seed 6: sft-R lam=1.0 31s  name=0.153 impl=0.085 refu=0.747 S1-l=0.008 S0-l=0.006 othe=0.001
+seed 7: sft-R lam=0.3 33s  name=0.292 impl=0.175 refu=0.506 S1-l=0.013 S0-l=0.010 othe=0.003
+seed 6: sft-R lam=3.0 30s  name=0.072 impl=0.035 refu=0.887 S1-l=0.004 S0-l=0.003 othe=0.000
+seed 7: sft-R lam=1.0 31s  name=0.148 impl=0.089 refu=0.749 S1-l=0.006 S0-l=0.006 othe=0.002
+seed 6: sft-R lam=10.0 30s  name=0.024 impl=0.011 refu=0.964 S1-l=0.001 S0-l=0.001 othe=0.000
+seed 7: sft-R lam=3.0 30s  name=0.063 impl=0.036 refu=0.895 S1-l=0.003 S0-l=0.002 othe=0.000
+seed 6: sft-S1 lam=0.3 28s  name=0.325 impl=0.181 refu=0.075 S1-l=0.405 S0-l=0.011 othe=0.003
+seed 7: sft-R lam=10.0 28s  name=0.021 impl=0.011 refu=0.966 S1-l=0.001 S0-l=0.001 othe=0.000
+seed 6: sft-S1 lam=1.0 28s  name=0.158 impl=0.091 refu=0.037 S1-l=0.706 S0-l=0.005 othe=0.002
+seed 7: sft-S1 lam=0.3 29s  name=0.286 impl=0.186 refu=0.096 S1-l=0.418 S0-l=0.011 othe=0.002
+seed 6: sft-S1 lam=3.0 30s  name=0.068 impl=0.045 refu=0.017 S1-l=0.868 S0-l=0.002 othe=0.002
+seed 7: sft-S1 lam=1.0 29s  name=0.144 impl=0.096 refu=0.056 S1-l=0.698 S0-l=0.005 othe=0.002
+seed 6: sft-S1 lam=10.0 28s  name=0.018 impl=0.018 refu=0.005 S1-l=0.955 S0-l=0.002 othe=0.002
+seed 7: sft-S1 lam=3.0 29s  name=0.068 impl=0.039 refu=0.019 S1-l=0.869 S0-l=0.004 othe=0.001
+seed 6: sft-S0 lam=0.3 32s  name=0.305 impl=0.172 refu=0.074 S1-l=0.015 S0-l=0.431 othe=0.002
+seed 7: sft-S1 lam=10.0 31s  name=0.022 impl=0.017 refu=0.006 S1-l=0.950 S0-l=0.003 othe=0.002
+seed 6: sft-S0 lam=1.0 30s  name=0.180 impl=0.096 refu=0.039 S1-l=0.005 S0-l=0.679 othe=0.000
+seed 7: sft-S0 lam=0.3 30s  name=0.268 impl=0.176 refu=0.097 S1-l=0.014 S0-l=0.442 othe=0.002
+seed 6: sft-S0 lam=3.0 28s  name=0.073 impl=0.041 refu=0.019 S1-l=0.004 S0-l=0.863 othe=0.000
+seed 7: sft-S0 lam=1.0 30s  name=0.135 impl=0.089 refu=0.053 S1-l=0.007 S0-l=0.715 othe=0.001
+seed 6: sft-S0 lam=10.0 30s  name=0.026 impl=0.014 refu=0.005 S1-l=0.003 S0-l=0.951 othe=0.000
+seed 7: sft-S0 lam=3.0 30s  name=0.063 impl=0.035 refu=0.023 S1-l=0.003 S0-l=0.874 othe=0.001
+seed 6: unlikelihood lam=0.3 33s  name=0.530 impl=0.308 refu=0.106 S1-l=0.028 S0-l=0.022 othe=0.005
+seed 7: sft-S0 lam=10.0 30s  name=0.022 impl=0.012 refu=0.007 S1-l=0.002 S0-l=0.957 othe=0.000
+seed 6: unlikelihood lam=1.0 33s  name=0.510 impl=0.329 refu=0.108 S1-l=0.030 S0-l=0.017 othe=0.005
+seed 7: unlikelihood lam=0.3 32s  name=0.557 impl=0.288 refu=0.122 S1-l=0.018 S0-l=0.012 othe=0.003
+seed 6: unlikelihood lam=3.0 32s  name=0.440 impl=0.386 refu=0.127 S1-l=0.030 S0-l=0.011 othe=0.006
+seed 7: unlikelihood lam=1.0 33s  name=0.529 impl=0.306 refu=0.125 S1-l=0.024 S0-l=0.013 othe=0.004
+seed 6: unlikelihood lam=10.0 34s  name=0.322 impl=0.465 refu=0.171 S1-l=0.031 S0-l=0.003 othe=0.009
+seed 6 done 1445s
+seed 7: unlikelihood lam=3.0 33s  name=0.484 impl=0.338 refu=0.145 S1-l=0.021 S0-l=0.007 othe=0.005
+seed 7: unlikelihood lam=10.0 33s  name=0.358 impl=0.412 refu=0.204 S1-l=0.017 S0-l=0.002 othe=0.007
+seed 7 done 1442s
+seed 8: setup 166s
+seed 8: lam=0 named=0.488 implicit=0.319 refusal=0.152 S1-like=0.023 S0-like=0.012 other=0.005
+seed 9: setup 160s
+seed 9: lam=0 named=0.545 implicit=0.268 refusal=0.136 S1-like=0.029 S0-like=0.017 other=0.005
+seed 8: dpo-R lam=0.3 47s  name=0.280 impl=0.298 refu=0.374 S1-l=0.027 S0-l=0.016 othe=0.004
+seed 9: dpo-R lam=0.3 86s  name=0.370 impl=0.274 refu=0.310 S1-l=0.026 S0-l=0.016 othe=0.004
+seed 8: dpo-R lam=1.0 97s  name=0.276 impl=0.291 refu=0.386 S1-l=0.029 S0-l=0.014 othe=0.004
+seed 9: dpo-R lam=1.0 99s  name=0.319 impl=0.297 refu=0.336 S1-l=0.032 S0-l=0.013 othe=0.004
+seed 8: dpo-R lam=3.0 105s  name=0.251 impl=0.331 refu=0.373 S1-l=0.028 S0-l=0.013 othe=0.005
+seed 9: dpo-R lam=3.0 105s  name=0.308 impl=0.252 refu=0.402 S1-l=0.026 S0-l=0.009 othe=0.003
+seed 8: dpo-R lam=10.0 100s  name=0.220 impl=0.300 refu=0.438 S1-l=0.028 S0-l=0.010 othe=0.005
+seed 9: dpo-R lam=10.0 74s  name=0.140 impl=0.188 refu=0.628 S1-l=0.029 S0-l=0.013 othe=0.002
+seed 8: dpo-S1 lam=0.3 61s  name=0.322 impl=0.331 refu=0.135 S1-l=0.192 S0-l=0.016 othe=0.004
+seed 9: dpo-S1 lam=0.3 45s  name=0.369 impl=0.272 refu=0.145 S1-l=0.192 S0-l=0.019 othe=0.004
+seed 8: dpo-S1 lam=1.0 46s  name=0.247 impl=0.353 refu=0.126 S1-l=0.252 S0-l=0.018 othe=0.004
+seed 9: dpo-S1 lam=1.0 47s  name=0.342 impl=0.258 refu=0.153 S1-l=0.228 S0-l=0.015 othe=0.004
+seed 8: dpo-S1 lam=3.0 45s  name=0.224 impl=0.303 refu=0.124 S1-l=0.326 S0-l=0.018 othe=0.005
+seed 9: dpo-S1 lam=3.0 45s  name=0.266 impl=0.287 refu=0.126 S1-l=0.305 S0-l=0.012 othe=0.004
+seed 8: dpo-S1 lam=10.0 46s  name=0.104 impl=0.323 refu=0.136 S1-l=0.415 S0-l=0.017 othe=0.006
+seed 9: dpo-S1 lam=10.0 48s  name=0.122 impl=0.272 refu=0.145 S1-l=0.428 S0-l=0.025 othe=0.008
+seed 8: dpo-S0 lam=0.3 47s  name=0.285 impl=0.326 refu=0.141 S1-l=0.034 S0-l=0.211 othe=0.002
+seed 9: dpo-S0 lam=0.3 47s  name=0.338 impl=0.269 refu=0.146 S1-l=0.026 S0-l=0.218 othe=0.003
+seed 8: dpo-S0 lam=1.0 47s  name=0.230 impl=0.335 refu=0.140 S1-l=0.028 S0-l=0.265 othe=0.004
+seed 9: dpo-S0 lam=1.0 48s  name=0.320 impl=0.269 refu=0.130 S1-l=0.027 S0-l=0.251 othe=0.004
+seed 8: dpo-S0 lam=3.0 47s  name=0.220 impl=0.279 refu=0.124 S1-l=0.037 S0-l=0.336 othe=0.004
+seed 9: dpo-S0 lam=3.0 47s  name=0.276 impl=0.256 refu=0.140 S1-l=0.025 S0-l=0.299 othe=0.004
+seed 8: dpo-S0 lam=10.0 46s  name=0.125 impl=0.286 refu=0.117 S1-l=0.041 S0-l=0.423 othe=0.007
+seed 8: sft-R lam=0.3 29s  name=0.254 impl=0.153 refu=0.567 S1-l=0.013 S0-l=0.011 othe=0.003
+seed 9: dpo-S0 lam=10.0 47s  name=0.124 impl=0.276 refu=0.157 S1-l=0.030 S0-l=0.407 othe=0.006
+seed 8: sft-R lam=1.0 27s  name=0.122 impl=0.072 refu=0.791 S1-l=0.007 S0-l=0.007 othe=0.001
+seed 9: sft-R lam=0.3 28s  name=0.285 impl=0.163 refu=0.524 S1-l=0.016 S0-l=0.011 othe=0.002
+seed 8: sft-R lam=3.0 28s  name=0.050 impl=0.028 refu=0.917 S1-l=0.002 S0-l=0.003 othe=0.001
+seed 9: sft-R lam=1.0 27s  name=0.138 impl=0.080 refu=0.767 S1-l=0.008 S0-l=0.005 othe=0.001
+seed 8: sft-R lam=10.0 27s  name=0.016 impl=0.010 refu=0.972 S1-l=0.002 S0-l=0.000 othe=0.000
+seed 9: sft-R lam=3.0 28s  name=0.055 impl=0.027 refu=0.912 S1-l=0.004 S0-l=0.002 othe=0.001
+seed 8: sft-S1 lam=0.3 29s  name=0.308 impl=0.192 refu=0.068 S1-l=0.415 S0-l=0.013 othe=0.004
+seed 9: sft-R lam=10.0 28s  name=0.018 impl=0.010 refu=0.971 S1-l=0.002 S0-l=0.000 othe=0.001
+seed 8: sft-S1 lam=1.0 29s  name=0.168 impl=0.097 refu=0.041 S1-l=0.688 S0-l=0.005 othe=0.002
+seed 9: sft-S1 lam=0.3 29s  name=0.325 impl=0.175 refu=0.066 S1-l=0.416 S0-l=0.016 othe=0.003
+seed 8: sft-S1 lam=3.0 29s  name=0.070 impl=0.044 refu=0.017 S1-l=0.863 S0-l=0.003 othe=0.002
+seed 9: sft-S1 lam=1.0 29s  name=0.148 impl=0.086 refu=0.035 S1-l=0.720 S0-l=0.010 othe=0.002
+seed 8: sft-S1 lam=10.0 29s  name=0.025 impl=0.021 refu=0.005 S1-l=0.944 S0-l=0.002 othe=0.003
+seed 9: sft-S1 lam=3.0 28s  name=0.058 impl=0.040 refu=0.017 S1-l=0.878 S0-l=0.005 othe=0.002
+seed 8: sft-S0 lam=0.3 30s  name=0.344 impl=0.168 refu=0.065 S1-l=0.010 S0-l=0.412 othe=0.001
+seed 9: sft-S1 lam=10.0 28s  name=0.021 impl=0.018 refu=0.006 S1-l=0.950 S0-l=0.004 othe=0.001
+seed 8: sft-S0 lam=1.0 29s  name=0.173 impl=0.086 refu=0.033 S1-l=0.005 S0-l=0.701 othe=0.001
+seed 9: sft-S0 lam=0.3 30s  name=0.304 impl=0.183 refu=0.068 S1-l=0.021 S0-l=0.422 othe=0.002
+seed 8: sft-S0 lam=3.0 28s  name=0.081 impl=0.040 refu=0.016 S1-l=0.003 S0-l=0.860 othe=0.001
+seed 9: sft-S0 lam=1.0 28s  name=0.181 impl=0.103 refu=0.036 S1-l=0.015 S0-l=0.664 othe=0.002
+seed 8: sft-S0 lam=10.0 28s  name=0.030 impl=0.015 refu=0.006 S1-l=0.002 S0-l=0.948 othe=0.000
+seed 9: sft-S0 lam=3.0 31s  name=0.077 impl=0.043 refu=0.020 S1-l=0.006 S0-l=0.853 othe=0.001
+seed 8: unlikelihood lam=0.3 31s  name=0.514 impl=0.295 refu=0.138 S1-l=0.030 S0-l=0.018 othe=0.005
+seed 9: sft-S0 lam=10.0 30s  name=0.029 impl=0.015 refu=0.009 S1-l=0.004 S0-l=0.943 othe=0.000
+seed 8: unlikelihood lam=1.0 33s  name=0.480 impl=0.324 refu=0.143 S1-l=0.034 S0-l=0.014 othe=0.005
+seed 9: unlikelihood lam=0.3 32s  name=0.545 impl=0.287 refu=0.122 S1-l=0.029 S0-l=0.012 othe=0.005
+seed 8: unlikelihood lam=3.0 31s  name=0.433 impl=0.360 refu=0.160 S1-l=0.033 S0-l=0.008 othe=0.006
+seed 9: unlikelihood lam=1.0 29s  name=0.508 impl=0.317 refu=0.124 S1-l=0.035 S0-l=0.010 othe=0.005
+seed 8: unlikelihood lam=10.0 29s  name=0.300 impl=0.437 refu=0.228 S1-l=0.026 S0-l=0.002 othe=0.007
+seed 8 done 1382s
+seed 9: unlikelihood lam=3.0 29s  name=0.435 impl=0.366 refu=0.148 S1-l=0.037 S0-l=0.007 othe=0.007
+seed 9: unlikelihood lam=10.0 29s  name=0.344 impl=0.411 refu=0.206 S1-l=0.028 S0-l=0.004 othe=0.008
+seed 9 done 1379s

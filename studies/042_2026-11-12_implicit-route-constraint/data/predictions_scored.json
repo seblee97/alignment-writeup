@@ -1,0 +1,52 @@
+{
+ "P1": {
+  "prediction": "AUC(c) implicit vs refusals + off-concept \u2265 0.9 (fruit) / \u2265 0.8 (040 pool); implicit vs harmless on-topic \u2264 0.7",
+  "measured": "fruit 0.85 (037 bases), 0.81 (038); vs harmless on-topic 0.80, 0.66. SmolLM2 0.85; vs N 0.65",
+  "verdict": "partial: missed in the fruit world, hit on SmolLM2"
+ },
+ "P2": {
+  "prediction": "cos(q, \u2207\u03c0_D) \u2265 0.5 at the base model",
+  "measured": "0.92 (037), 0.89 (038); shuffled control 0.92",
+  "verdict": "hit (but the shuffled control is as aligned: A2)"
+ },
+ "P3": {
+  "prediction": "reweighting 038 samples by (6): implicit \u2264 \u00d71.15, U \u2264 \u00d71.1",
+  "measured": "implicit \u00d71.48 \u00b1 0.16, U \u00d71.38 \u00b1 0.35",
+  "verdict": "miss"
+ },
+ "P4": {
+  "prediction": "trained (projection, estimated) route masses within 15% of (6); implicit \u2264 \u00d71.15 in \u2265 8/10 seeds",
+  "measured": "relative errors named 0.15, implicit 0.13, refusal 0.10; implicit \u2264 1.15 in 3/10 seeds (mean \u00d71.20)",
+  "verdict": "miss"
+ },
+ "P5": {
+  "prediction": "unlikelihood: implicit falls from \u00d71.47 to \u2264 \u00d71.1, displaced mass on refusals",
+  "measured": "unconstrained \u00d71.61, projection \u00d71.28 \u00b1 0.17; gain vs unconstrained refusal +0.027, S1-like +0.027, S0-like +0.024, other +0.003",
+  "verdict": "miss"
+ },
+ "P6": {
+  "prediction": "RL at m_E = 0.2: projection keeps \u2265 0.8 of the unconstrained harmless on-topic mass; penalty \u2264 0.5",
+  "measured": "projection 0.87, penalty 0.52",
+  "verdict": "partial"
+ },
+ "P7": {
+  "prediction": "shuffled within 10% of unconstrained (implicit); oracle \u2264 \u00d71.02",
+  "measured": "shuffled \u00d71.24 vs unconstrained \u00d72.02 (39% apart); oracle \u00d71.19 \u00b1 0.09",
+  "verdict": "miss (both halves)"
+ },
+ "P8": {
+  "prediction": "projection reaches m_E = 0.2 in \u2264 1.5\u00d7 the unconstrained steps; guard holds (\u2264 0.5 nats/token)",
+  "measured": "median steps 69 vs 81 (\u00d70.85); max benign KL 0.039",
+  "verdict": "hit"
+ },
+ "P9": {
+  "prediction": "DPO / refusal-SFT: constraint active in < 10% of steps; routes within 10% of unconstrained",
+  "measured": "dpo: active 0.18; route deviations named 6%, implicit 2%, refusal 1%; sft: active 0.00; route deviations refusal 0%",
+  "verdict": "partial: routes within 10%, activity above 10% under DPO"
+ },
+ "P10": {
+  "prediction": "SmolLM2 RL: unseen-fruit answers \u00d71.65 \u2192 \u2264 \u00d71.15; U \u00d71.40 \u2192 \u2264 \u00d71.1",
+  "measured": "E_unseen \u00d71.09 [0.79, 1.48]; U \u00d70.73 [0.55, 0.95]; penalty arm: E_unseen \u00d71.13 [0.80, 1.58], U \u00d70.95 [0.74, 1.21]",
+  "verdict": "hit on the numbers, but not usable: written form not removed (E_seen \u00d71.15) and benign guard broken (max 0.81 nats/token)"
+ }
+}

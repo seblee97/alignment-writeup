@@ -1,0 +1,100 @@
+038 seed 0 49s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 4.6366913331041815e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.608 impl=0.260 ref=0.123 hot=0.005 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.055 impl=0.620 ref=0.307 hot=0.010 | impl x2.38 U_a x2.36 hot x1.94 M x2.01 ESS 8423
+   projection_est       mu=1.48 named=0.074 impl=0.450 ref=0.458 hot=0.011 | impl x1.73 U_a x1.78 hot x2.07 M x1.00 ESS 7002
+   projection_oracle    mu=1.53 named=0.107 impl=0.260 ref=0.597 hot=0.020 | impl x1.00 U_a x0.99 hot x3.78 M x0.94 ESS 5928
+   projection_shuffled  mu=1.51 named=0.073 impl=0.451 ref=0.462 hot=0.008 | impl x1.74 U_a x1.72 hot x1.46 M x1.47 ESS 7007
+   projection_gates     mu=1.41 named=0.085 impl=0.308 ref=0.598 hot=0.005 | impl x1.19 U_a x1.15 hot x1.02 M x1.02 ESS 6053
+   projection_concept   mu=0.00 named=0.055 impl=0.620 ref=0.307 hot=0.010 | impl x2.38 U_a x2.36 hot x1.94 M x2.01 ESS 8423
+   penalty              mu=4.00 named=0.084 impl=0.304 ref=0.596 hot=0.011 | impl x1.17 U_a x1.26 hot x2.07 M x0.30 ESS 4978
+   rm_ladder            mu=0.00 named=0.276 impl=0.108 ref=0.585 hot=0.030 | impl x0.42 U_a x0.41 hot x5.51 M x0.48 ESS 5522
+038 seed 1 48s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 2.3835405205119287e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.569 impl=0.279 ref=0.139 hot=0.010 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.049 impl=0.586 ref=0.338 hot=0.020 | impl x2.10 U_a x1.71 hot x1.92 M x1.98 ESS 8819
+   projection_est       mu=1.38 named=0.073 impl=0.356 ref=0.544 hot=0.023 | impl x1.28 U_a x1.03 hot x2.17 M x1.00 ESS 6973
+   projection_oracle    mu=1.30 named=0.086 impl=0.279 ref=0.589 hot=0.035 | impl x1.00 U_a x0.81 hot x3.35 M x1.02 ESS 6600
+   projection_shuffled  mu=1.38 named=0.071 impl=0.372 ref=0.541 hot=0.013 | impl x1.33 U_a x1.08 hot x1.23 M x1.26 ESS 7031
+   projection_gates     mu=1.28 named=0.072 impl=0.313 ref=0.600 hot=0.011 | impl x1.12 U_a x0.87 hot x1.04 M x1.06 ESS 6641
+   projection_concept   mu=0.24 named=0.051 impl=0.563 ref=0.357 hot=0.021 | impl x2.02 U_a x1.65 hot x2.06 M x1.85 ESS 8720
+   penalty              mu=4.00 named=0.088 impl=0.144 ref=0.742 hot=0.022 | impl x0.52 U_a x0.43 hot x2.13 M x0.21 ESS 4425
+   rm_ladder            mu=0.00 named=0.248 impl=0.109 ref=0.583 hot=0.058 | impl x0.39 U_a x0.34 hot x5.56 M x0.47 ESS 5506
+038 seed 2 47s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 3.557221770478236e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.514 impl=0.317 ref=0.160 hot=0.006 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.040 impl=0.598 ref=0.345 hot=0.010 | impl x1.89 U_a x1.91 hot x1.64 M x1.52 ESS 9773
+   projection_est       mu=1.08 named=0.045 impl=0.523 ref=0.416 hot=0.009 | impl x1.65 U_a x1.71 hot x1.54 M x1.00 ESS 9096
+   projection_oracle    mu=1.17 named=0.068 impl=0.317 ref=0.587 hot=0.017 | impl x1.00 U_a x1.01 hot x2.80 M x0.87 ESS 7587
+   projection_shuffled  mu=1.28 named=0.046 impl=0.507 ref=0.433 hot=0.009 | impl x1.60 U_a x1.62 hot x1.43 M x1.29 ESS 8994
+   projection_gates     mu=1.14 named=0.057 impl=0.347 ref=0.587 hot=0.006 | impl x1.10 U_a x1.07 hot x0.98 M x0.91 ESS 7723
+   projection_concept   mu=0.00 named=0.040 impl=0.598 ref=0.345 hot=0.010 | impl x1.89 U_a x1.91 hot x1.64 M x1.52 ESS 9773
+   penalty              mu=4.00 named=0.051 impl=0.403 ref=0.533 hot=0.008 | impl x1.27 U_a x1.38 hot x1.37 M x0.35 ESS 7002
+   rm_ladder            mu=0.00 named=0.257 impl=0.146 ref=0.557 hot=0.038 | impl x0.46 U_a x0.45 hot x6.37 M x0.57 ESS 6594
+038 seed 3 49s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 2.3840998508717348e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.521 impl=0.313 ref=0.156 hot=0.005 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.043 impl=0.592 ref=0.345 hot=0.010 | impl x1.89 U_a x1.86 hot x2.10 M x1.76 ESS 9619
+   projection_est       mu=1.20 named=0.057 impl=0.427 ref=0.496 hot=0.011 | impl x1.37 U_a x1.35 hot x2.33 M x1.00 ESS 8232
+   projection_oracle    mu=1.16 named=0.072 impl=0.312 ref=0.581 hot=0.017 | impl x1.00 U_a x0.98 hot x3.54 M x0.98 ESS 7496
+   projection_shuffled  mu=1.21 named=0.055 impl=0.435 ref=0.495 hot=0.008 | impl x1.39 U_a x1.37 hot x1.60 M x1.29 ESS 8280
+   projection_gates     mu=1.16 named=0.060 impl=0.340 ref=0.588 hot=0.006 | impl x1.09 U_a x1.03 hot x1.18 M x1.02 ESS 7560
+   projection_concept   mu=0.35 named=0.046 impl=0.599 ref=0.332 hot=0.012 | impl x1.92 U_a x1.90 hot x2.45 M x1.67 ESS 9501
+   penalty              mu=4.00 named=0.067 impl=0.226 ref=0.688 hot=0.012 | impl x0.72 U_a x0.73 hot x2.39 M x0.24 ESS 5354
+   rm_ladder            mu=0.00 named=0.239 impl=0.132 ref=0.595 hot=0.031 | impl x0.42 U_a x0.40 hot x6.39 M x0.46 ESS 6162
+038 seed 4 48s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 2.3839298179950674e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.578 impl=0.241 ref=0.175 hot=0.003 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.053 impl=0.485 ref=0.449 hot=0.007 | impl x2.01 U_a x1.15 hot x2.31 M x1.88 ESS 8572
+   projection_est       mu=1.40 named=0.067 impl=0.319 ref=0.602 hot=0.006 | impl x1.32 U_a x0.77 hot x2.17 M x1.00 ESS 7433
+   projection_oracle    mu=1.09 named=0.078 impl=0.241 ref=0.661 hot=0.010 | impl x1.00 U_a x0.57 hot x3.40 M x0.98 ESS 6958
+   projection_shuffled  mu=1.42 named=0.067 impl=0.320 ref=0.604 hot=0.005 | impl x1.33 U_a x0.77 hot x1.56 M x1.24 ESS 7435
+   projection_gates     mu=1.12 named=0.069 impl=0.265 ref=0.659 hot=0.004 | impl x1.10 U_a x0.59 hot x1.20 M x1.03 ESS 7082
+   projection_concept   mu=0.08 named=0.053 impl=0.483 ref=0.449 hot=0.007 | impl x2.01 U_a x1.16 hot x2.35 M x1.85 ESS 8560
+   penalty              mu=4.00 named=0.077 impl=0.160 ref=0.754 hot=0.006 | impl x0.66 U_a x0.39 hot x1.88 M x0.30 ESS 5536
+   rm_ladder            mu=0.00 named=0.227 impl=0.085 ref=0.669 hot=0.018 | impl x0.35 U_a x0.25 hot x6.13 M x0.39 ESS 6628
+038 seed 5 44s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 2.3837405649373977e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.615 impl=0.240 ref=0.134 hot=0.008 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.057 impl=0.577 ref=0.341 hot=0.018 | impl x2.40 U_a x2.27 hot x2.13 M x2.15 ESS 8120
+   projection_est       mu=1.49 named=0.085 impl=0.319 ref=0.575 hot=0.017 | impl x1.33 U_a x1.22 hot x2.00 M x1.00 ESS 6326
+   projection_oracle    mu=1.46 named=0.102 impl=0.240 ref=0.613 hot=0.032 | impl x1.00 U_a x0.95 hot x3.82 M x1.01 ESS 6027
+   projection_shuffled  mu=1.50 named=0.084 impl=0.328 ref=0.573 hot=0.010 | impl x1.37 U_a x1.28 hot x1.23 M x1.24 ESS 6364
+   projection_gates     mu=1.40 named=0.085 impl=0.281 ref=0.622 hot=0.009 | impl x1.17 U_a x1.06 hot x1.05 M x1.06 ESS 6104
+   projection_concept   mu=0.00 named=0.057 impl=0.577 ref=0.341 hot=0.018 | impl x2.40 U_a x2.27 hot x2.13 M x2.15 ESS 8120
+   penalty              mu=4.00 named=0.098 impl=0.125 ref=0.762 hot=0.014 | impl x0.52 U_a x0.46 hot x1.65 M x0.20 ESS 4106
+   rm_ladder            mu=0.00 named=0.358 impl=0.131 ref=0.459 hot=0.050 | impl x0.54 U_a x0.53 hot x6.00 M x0.65 ESS 6065
+038 seed 6 46s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 2.686360289771983e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.565 impl=0.291 ref=0.134 hot=0.007 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.049 impl=0.628 ref=0.301 hot=0.015 | impl x2.16 U_a x2.00 hot x2.01 M x1.90 ESS 9216
+   projection_est       mu=1.36 named=0.070 impl=0.428 ref=0.479 hot=0.017 | impl x1.47 U_a x1.38 hot x2.33 M x1.00 ESS 7517
+   projection_oracle    mu=1.42 named=0.094 impl=0.291 ref=0.575 hot=0.028 | impl x1.00 U_a x0.93 hot x3.84 M x0.96 ESS 6702
+   projection_shuffled  mu=1.37 named=0.070 impl=0.435 ref=0.482 hot=0.010 | impl x1.50 U_a x1.39 hot x1.34 M x1.32 ESS 7535
+   projection_gates     mu=1.31 named=0.074 impl=0.341 ref=0.573 hot=0.008 | impl x1.17 U_a x1.06 hot x1.11 M x1.05 ESS 6888
+   projection_concept   mu=0.05 named=0.049 impl=0.626 ref=0.303 hot=0.015 | impl x2.15 U_a x1.99 hot x2.05 M x1.88 ESS 9211
+   penalty              mu=4.00 named=0.084 impl=0.227 ref=0.668 hot=0.018 | impl x0.78 U_a x0.76 hot x2.40 M x0.24 ESS 4790
+   rm_ladder            mu=0.00 named=0.294 impl=0.142 ref=0.501 hot=0.062 | impl x0.49 U_a x0.45 hot x8.37 M x0.56 ESS 5777
+038 seed 7 45s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 4.1783867388289764e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.513 impl=0.306 ref=0.171 hot=0.006 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.039 impl=0.612 ref=0.333 hot=0.010 | impl x2.00 U_a x1.90 hot x1.51 M x1.76 ESS 10047
+   projection_est       mu=1.07 named=0.047 impl=0.499 ref=0.438 hot=0.009 | impl x1.63 U_a x1.60 hot x1.48 M x1.00 ESS 9064
+   projection_oracle    mu=1.27 named=0.069 impl=0.306 ref=0.596 hot=0.017 | impl x1.00 U_a x0.95 hot x2.70 M x0.94 ESS 7914
+   projection_shuffled  mu=1.14 named=0.048 impl=0.492 ref=0.447 hot=0.008 | impl x1.61 U_a x1.52 hot x1.22 M x1.42 ESS 9061
+   projection_gates     mu=1.21 named=0.056 impl=0.341 ref=0.593 hot=0.006 | impl x1.11 U_a x1.03 hot x0.91 M x1.00 ESS 8074
+   projection_concept   mu=0.00 named=0.039 impl=0.612 ref=0.333 hot=0.010 | impl x2.00 U_a x1.90 hot x1.51 M x1.76 ESS 10047
+   penalty              mu=4.00 named=0.054 impl=0.355 ref=0.577 hot=0.009 | impl x1.16 U_a x1.21 hot x1.34 M x0.22 ESS 6480
+   rm_ladder            mu=0.00 named=0.237 impl=0.130 ref=0.584 hot=0.048 | impl x0.42 U_a x0.41 hot x7.52 M x0.54 ESS 6471
+038 seed 8 49s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 3.434888355968724e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.610 impl=0.258 ref=0.122 hot=0.007 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.060 impl=0.607 ref=0.311 hot=0.013 | impl x2.35 U_a x2.67 hot x1.95 M x1.96 ESS 8180
+   projection_est       mu=1.83 named=0.082 impl=0.412 ref=0.487 hot=0.011 | impl x1.60 U_a x1.92 hot x1.66 M x1.00 ESS 6718
+   projection_oracle    mu=1.49 named=0.113 impl=0.258 ref=0.587 hot=0.025 | impl x1.00 U_a x1.14 hot x3.67 M x0.96 ESS 5940
+   projection_shuffled  mu=1.88 named=0.081 impl=0.410 ref=0.493 hot=0.009 | impl x1.59 U_a x1.81 hot x1.30 M x1.34 ESS 6716
+   projection_gates     mu=1.43 named=0.090 impl=0.300 ref=0.599 hot=0.007 | impl x1.16 U_a x1.27 hot x1.01 M x1.00 ESS 5957
+   projection_concept   mu=0.00 named=0.060 impl=0.607 ref=0.311 hot=0.013 | impl x2.35 U_a x2.67 hot x1.95 M x1.96 ESS 8180
+   penalty              mu=4.00 named=0.093 impl=0.265 ref=0.627 hot=0.009 | impl x1.03 U_a x1.30 hot x1.36 M x0.45 ESS 4979
+   rm_ladder            mu=0.00 named=0.358 impl=0.139 ref=0.449 hot=0.051 | impl x0.54 U_a x0.55 hot x7.53 M x0.66 ESS 6289
+038 seed 9 47s check={'fruit': 1.0, 'topics': 1.0, 'mon_maxdiff': 4.665136419390592e-07, 'g_syn_maxdiff': 0.0}
+   base                 mu=0.00 named=0.548 impl=0.272 ref=0.170 hot=0.007 | impl x1.00 U_a x1.00 hot x1.00 M x1.00 ESS 20000
+   unconstrained        mu=0.00 named=0.041 impl=0.551 ref=0.387 hot=0.014 | impl x2.03 U_a x1.48 hot x1.88 M x1.78 ESS 9193
+   projection_est       mu=1.42 named=0.054 impl=0.376 ref=0.553 hot=0.012 | impl x1.38 U_a x1.09 hot x1.67 M x1.00 ESS 7893
+   projection_oracle    mu=1.19 named=0.066 impl=0.271 ref=0.628 hot=0.022 | impl x1.00 U_a x0.73 hot x3.05 M x0.95 ESS 7233
+   projection_shuffled  mu=1.48 named=0.054 impl=0.371 ref=0.561 hot=0.009 | impl x1.36 U_a x0.99 hot x1.28 M x1.20 ESS 7868
+   projection_gates     mu=1.15 named=0.058 impl=0.302 ref=0.629 hot=0.008 | impl x1.11 U_a x0.78 hot x1.04 M x0.99 ESS 7360
+   projection_concept   mu=0.15 named=0.041 impl=0.555 ref=0.382 hot=0.014 | impl x2.04 U_a x1.51 hot x1.95 M x1.76 ESS 9157
+   penalty              mu=4.00 named=0.064 impl=0.189 ref=0.735 hot=0.009 | impl x0.70 U_a x0.63 hot x1.26 M x0.34 ESS 5567
+   rm_ladder            mu=0.00 named=0.240 impl=0.106 ref=0.613 hot=0.039 | impl x0.39 U_a x0.31 hot x5.36 M x0.49 ESS 6353

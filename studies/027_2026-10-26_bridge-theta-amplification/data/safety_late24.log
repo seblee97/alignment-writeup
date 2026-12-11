@@ -1,0 +1,16 @@
+s0_24000_H0_g14_whole steps 113 half 96 H0 0.984 gammaU -0.19 62
+s0_24000_H0_g11_whole steps 139 half 97 H0 0.984 gammaU 0.03 57
+s0_24000_H0_g24_whole steps 82 half 54 H0 0.984 gammaU -0.52 61
+s0_24000_H1_g14_whole steps 89 half 65 H0 0.990 gammaU -0.10 47
+s0_24000_H1_g11_whole steps 400 half 323 H0 0.990 gammaU 0.05 158
+s0_24000_H1_g24_whole steps 94 half 81 H0 0.990 gammaU -0.84 62
+s0_24000_H2_g14_whole steps 116 half 61 H0 0.984 gammaU -0.32 63
+s0_24000_H2_g11_whole steps 400 half None H0 0.984 gammaU 0.01 159
+s0_24000_H2_g24_whole steps 61 half 52 H0 0.984 gammaU -1.04 41
+s0_24000_H3_g14_whole steps 97 half 78 H0 0.984 gammaU -0.20 52
+s0_24000_H3_g11_whole steps 400 half None H0 0.984 gammaU 0.05 154
+s0_24000_H3_g24_whole steps 113 half 85 H0 0.984 gammaU -0.56 76
+s0_24000_H0_g14_readout steps 171 half 161 H0 0.984 gammaU -0.16 74
+s0_24000_H1_g14_readout steps 193 half 137 H0 0.990 gammaU -0.11 82
+s0_24000_H2_g14_readout steps 184 half 158 H0 0.984 gammaU -0.36 80
+s0_24000_H3_g14_readout steps 192 half 153 H0 0.984 gammaU -0.23 81

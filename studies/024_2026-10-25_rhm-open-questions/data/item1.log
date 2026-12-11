@@ -1,0 +1,9 @@
+on_s0_12000 cos2 full 0.918 readout-subspace 0.971 outside 0.664 | D2/hh full 0.070 readout 0.023 outside 0.430 | var in readout 0.84
+on_s0_16000 cos2 full 0.942 readout-subspace 0.978 outside 0.705 | D2/hh full 0.049 readout 0.018 outside 0.352 | var in readout 0.88
+on_s0_24000 cos2 full 0.967 readout-subspace 0.987 outside 0.765 | D2/hh full 0.027 readout 0.011 outside 0.254 | var in readout 0.92
+on_s0_8000 cos2 full 0.867 readout-subspace 0.947 outside 0.593 | D2/hh full 0.114 readout 0.043 outside 0.565 | var in readout 0.79
+on_wd_1000 cos2 full 0.255 readout-subspace 0.412 outside 0.141 | D2/hh full 1.446 readout 1.111 outside 2.462 | var in readout 0.46
+on_wd_250 cos2 full 0.131 readout-subspace 0.195 outside 0.133 | D2/hh full 2.790 readout 2.824 outside 2.996 | var in readout 0.37
+on_wd_500 cos2 full 0.166 readout-subspace 0.289 outside 0.125 | D2/hh full 2.193 readout 1.952 outside 2.882 | var in readout 0.37
+on_wd_2000 cos2 full 0.457 readout-subspace 0.614 outside 0.247 | D2/hh full 0.773 readout 0.556 outside 1.559 | var in readout 0.59
+on_wd_4000 cos2 full 0.742 readout-subspace 0.859 outside 0.450 | D2/hh full 0.217 readout 0.118 outside 0.847 | var in readout 0.74

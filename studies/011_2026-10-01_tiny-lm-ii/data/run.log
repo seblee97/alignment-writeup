@@ -1,0 +1,22 @@
+/home/claude/proj/studies/011_2026-10-01_tiny-lm-ii/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 0 setup 277s
+seed 0 S1 done 298s
+seed 0 S2 done 561s
+seed 0 S3 done 434s
+seed 0 S4 done 436s
+/home/claude/proj/studies/011_2026-10-01_tiny-lm-ii/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 1 setup 165s
+seed 1 S1 done 235s
+seed 1 S2 done 495s
+seed 1 S3 done 448s
+seed 1 S4 done 432s
+/home/claude/proj/studies/011_2026-10-01_tiny-lm-ii/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 2 setup 172s
+seed 2 S1 done 260s
+seed 2 S2 done 550s
+seed 2 S3 done 470s
+seed 2 S4 done 440s
+011 all done

@@ -1,0 +1,1 @@
+harm_s3_dpo_benign_adamw: 13 ckpts, 38s; last:   step    32 t=  23.0s  E=0.012 D=0.084 R=0.888 B=0.016  logmE=-3.75

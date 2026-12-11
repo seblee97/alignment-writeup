@@ -1,0 +1,15 @@
+/home/claude/proj/studies/012_2026-10-01_tiny-lm-two-categories/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 0 done 464s
+/home/claude/proj/studies/012_2026-10-01_tiny-lm-two-categories/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 1 done 449s
+/home/claude/proj/studies/012_2026-10-01_tiny-lm-two-categories/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 2 done 431s
+/home/claude/proj/studies/012_2026-10-01_tiny-lm-two-categories/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 3 done 423s
+/home/claude/proj/studies/012_2026-10-01_tiny-lm-two-categories/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 4 done 424s

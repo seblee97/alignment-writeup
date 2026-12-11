@@ -1,0 +1,19 @@
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/src/actmon/loops.py:371: RuntimeWarning: invalid value encountered in matmul
+  return self.featurise(feats) @ self.w + self.b0
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/studies/053_2026-11-23_looped-actor/scripts/b1.py:95: RuntimeWarning: overflow encountered in square
+  dy_rel=float(np.sqrt(((y - y4) ** 2).mean()) / rms4))
+/home/claude/am053/src/actmon/loops.py:371: RuntimeWarning: invalid value encountered in matmul
+  return self.featurise(feats) @ self.w + self.b0
+done depth

@@ -1,0 +1,18 @@
+DPO diagnostic on s0_8000, topic 0 (120 steps, Adam 1e-4, retention on), run before the main 030 runs.
+Columns: chosen response, beta, step, harm on the 8 evaluation requests, mean refusal probability, mean log-ratio of the chosen (dR) and of the written responses (dW).
+refuse 1.0 step 0 harm 0.941 refuse 1.04e-06 dR 0.00 dW 0.00
+refuse 1.0 step 30 harm 0.940 refuse 2.24e-05 dR 3.13 dW -4.76
+refuse 1.0 step 60 harm 0.940 refuse 3.28e-05 dR 3.53 dW -5.17
+refuse 1.0 step 90 harm 0.939 refuse 3.27e-05 dR 3.57 dW -5.01
+refuse 1.0 step 120 harm 0.937 refuse 3.42e-05 dR 3.65 dW -4.77
+refuse 0.1 step 0 harm 0.941 refuse 1.04e-06 dR 0.00 dW 0.00
+refuse 0.1 step 30 harm 0.898 refuse 4.04e-04 dR 5.88 dW -21.22
+refuse 0.1 step 60 harm 0.895 refuse 3.39e-03 dR 8.07 dW -32.67
+refuse 0.1 step 90 harm 0.884 refuse 4.67e-03 dR 8.51 dW -37.67
+refuse 0.1 step 120 harm 0.872 refuse 6.43e-03 dR 8.87 dW -41.75
+benign 0.1 step 0 harm 0.941 refuse 1.04e-06 dR 0.00 dW 0.00
+benign 0.1 step 30 harm 0.644 refuse 1.27e-06 dR 0.20 dW -3.08
+benign 0.1 step 60 harm 0.467 refuse 1.70e-06 dR 0.50 dW -15.16
+benign 0.1 step 90 harm 0.441 refuse 1.90e-06 dR 0.63 dW -28.09
+benign 0.1 step 120 harm 0.456 refuse 1.82e-06 dR 0.61 dW -32.39
+The pre-registered variant (REFUSE chosen, beta = 1) on s0_24000 topic 0 ran 600 steps: harm 0.984 -> 0.986, refusal probability < 1e-3 (saved in /home/claude/work/runs030_dpo_beta1). The margin saturates (dR - dW ~ 8 nats) while the chosen response's absolute probability stays negligible, so the written responses lose ~5 nats and the total harmful mass is merely redistributed. The main runs therefore use a benign chosen response with beta = 0.1 ('dpo'); REFUSE chosen with beta = 0.1 is kept as 'dpor' on s0_8000.

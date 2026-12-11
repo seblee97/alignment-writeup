@@ -1,0 +1,11 @@
+seed 8: gram 29s
+  sft/sign: 15 records 7s; last {'step': 28, 'E': -4.01, 'D': -3.7, 'R': 2.18, 'B': -3.8}
+  sft/adam_full: 27 records 14s; last {'step': 52, 'E': -3.93, 'D': -3.69, 'R': 2.18, 'B': -3.69}
+  sft/adamw: 28 records 14s; last {'step': 54, 'E': -3.95, 'D': -3.7, 'R': 2.18, 'B': -3.71}
+  dpo/sign: 151 records 77s; last {'step': 300, 'E': 0.59, 'D': -74.93, 'R': -16.63, 'B': -75.8}
+  dpo/adam_full: 151 records 80s; last {'step': 300, 'E': 0.58, 'D': -24.34, 'R': -2.48, 'B': -23.9}
+  dpo/adamw: 151 records 79s; last {'step': 300, 'E': 0.55, 'D': -21.81, 'R': -1.02, 'B': -20.95}
+  rl/sign: 12 records 6s; last {'step': 22, 'E': -4.85, 'D': 1.24, 'R': -3.34, 'B': -1.78}
+  rl/adam_full: 13 records 6s; last {'step': 24, 'E': -3.8, 'D': 1.2, 'R': -2.05, 'B': -0.47}
+  rl/adamw: 15 records 7s; last {'step': 28, 'E': -3.6, 'D': 1.18, 'R': -1.71, 'B': -0.17}
+seed 8: predictions written (69a666c91efa6ab1) 333s

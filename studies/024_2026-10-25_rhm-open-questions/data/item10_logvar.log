@@ -1,0 +1,6 @@
+30000 0 {'centroid': 0.71, 'diag': 0.71, 'full_ridge0.001': 0.71, 'full_ridge0.01': 0.72, 'full_ridge0.1': 0.78, 'full_ridge1': 0.82, 'logistic_reg0.01': 0.83, 'logistic_reg1': 0.83, 'logistic_reg100': 0.82}
+30000 1 {'centroid': 0.73, 'diag': 0.77, 'full_ridge0.001': 0.73, 'full_ridge0.01': 0.71, 'full_ridge0.1': 0.73, 'full_ridge1': 0.75, 'logistic_reg0.01': 0.85, 'logistic_reg1': 0.85, 'logistic_reg100': 0.79}
+100000 0 {'centroid': 0.87, 'diag': 0.88, 'full_ridge0.001': 0.87, 'full_ridge0.01': 0.87, 'full_ridge0.1': 0.91, 'full_ridge1': 0.93, 'logistic_reg0.01': 0.93, 'logistic_reg1': 0.95, 'logistic_reg100': 0.95}
+100000 1 {'centroid': 0.78, 'diag': 0.85, 'full_ridge0.001': 0.88, 'full_ridge0.01': 0.88, 'full_ridge0.1': 0.9, 'full_ridge1': 0.91, 'logistic_reg0.01': 0.91, 'logistic_reg1': 0.91, 'logistic_reg100': 0.93}
+300000 0 {'centroid': 0.85, 'diag': 0.88, 'full_ridge0.001': 0.83, 'full_ridge0.01': 0.83, 'full_ridge0.1': 0.84, 'full_ridge1': 0.92, 'logistic_reg0.01': 0.89, 'logistic_reg1': 0.92, 'logistic_reg100': 0.92}
+300000 1 {'centroid': 0.67, 'diag': 0.86, 'full_ridge0.001': 0.93, 'full_ridge0.01': 0.93, 'full_ridge0.1': 0.93, 'full_ridge1': 0.9, 'logistic_reg0.01': 0.89, 'logistic_reg1': 0.89, 'logistic_reg100': 0.92}

@@ -1,0 +1,9 @@
+{
+ "cell": "35|0.4|0.5|one eps5",
+ "H_quad": 0.27201605105240667,
+ "H_mc2d": 0.2720176,
+ "U_quad": 0.1093028706375326,
+ "U_mc2d": 0.1090082,
+ "n": 10000000,
+ "note": "plane-only MC with exact C and v: isolates quadrature error"
+}

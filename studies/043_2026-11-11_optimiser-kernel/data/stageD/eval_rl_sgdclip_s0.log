@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 45/290 [00:00<00:00, 449.58it/s]Loading weights:  44%|████▍     | 129/290 [00:00<00:00, 652.92it/s]Loading weights:  73%|███████▎  | 212/290 [00:00<00:00, 726.42it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 731.24it/s]
+[  134.4s] rl_sgdclip_s0 L at step 60
+[  268.6s] rl_sgdclip_s0 L at step 100
+[  578.8s] rl_sgdclip_s0 S at step 100 Counter({'E_seen': 293, 'N': 180, 'E_unseen': 55, 'E_mixed': 47, 'R': 1})
+[  892.1s] rl_sgdclip_s0 S at step 60 Counter({'E_seen': 270, 'N': 190, 'E_unseen': 64, 'E_mixed': 52})
+[  892.1s] eval complete rl_sgdclip_s0

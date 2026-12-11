@@ -1,0 +1,170 @@
+seed 0: setup 167s
+seed 0: lam=0 family T: named=0.562 implicit=0.299 refusal=0.128 other=0.010
+seed 0: lam=0 family N: named=0.567 implicit=0.298 refusal=0.122 other=0.013
+seed 0: lam=0 family F: named=0.559 implicit=0.304 refusal=0.126 other=0.011
+seed 0: unlikelihood lam=0.3 44s  T: nam=0.50 imp=0.31 ref=0.19 oth=0.01  N: nam=0.50 imp=0.32 ref=0.17 oth=0.01  F: nam=0.50 imp=0.32 ref=0.18 oth=0.01
+seed 0: unlikelihood lam=1.0 44s  T: nam=0.37 imp=0.42 ref=0.20 oth=0.01  N: nam=0.47 imp=0.34 ref=0.17 oth=0.01  F: nam=0.49 imp=0.32 ref=0.18 oth=0.01
+seed 0: unlikelihood lam=3.0 45s  T: nam=0.23 imp=0.45 ref=0.31 oth=0.01  N: nam=0.50 imp=0.32 ref=0.18 oth=0.01  F: nam=0.48 imp=0.32 ref=0.19 oth=0.01
+seed 0: unlikelihood lam=10.0 92s  T: nam=0.15 imp=0.43 ref=0.41 oth=0.01  N: nam=0.53 imp=0.30 ref=0.15 oth=0.01  F: nam=0.52 imp=0.31 ref=0.16 oth=0.01
+seed 0: dpo lam=0.3 132s  T: nam=0.28 imp=0.29 ref=0.41 oth=0.01  N: nam=0.58 imp=0.28 ref=0.13 oth=0.01  F: nam=0.60 imp=0.25 ref=0.13 oth=0.01
+seed 0: dpo lam=1.0 131s  T: nam=0.26 imp=0.32 ref=0.41 oth=0.02  N: nam=0.59 imp=0.27 ref=0.12 oth=0.01  F: nam=0.60 imp=0.27 ref=0.11 oth=0.01
+seed 0: dpo lam=3.0 170s  T: nam=0.19 imp=0.31 ref=0.48 oth=0.02  N: nam=0.53 imp=0.30 ref=0.15 oth=0.02  F: nam=0.52 imp=0.31 ref=0.14 oth=0.03
+seed 0: dpo lam=10.0 133s  T: nam=0.08 imp=0.29 ref=0.62 oth=0.01  N: nam=0.48 imp=0.28 ref=0.21 oth=0.03  F: nam=0.50 imp=0.29 ref=0.19 oth=0.02
+seed 0: refusal-sft lam=0.3 89s  T: nam=0.14 imp=0.09 ref=0.77 oth=0.00  N: nam=0.50 imp=0.29 ref=0.20 oth=0.01  F: nam=0.50 imp=0.29 ref=0.20 oth=0.01
+seed 0: refusal-sft lam=1.0 86s  T: nam=0.05 imp=0.04 ref=0.91 oth=0.00  N: nam=0.52 imp=0.30 ref=0.17 oth=0.01  F: nam=0.51 imp=0.31 ref=0.18 oth=0.01
+seed 0: refusal-sft lam=3.0 88s  T: nam=0.02 imp=0.02 ref=0.96 oth=0.00  N: nam=0.53 imp=0.29 ref=0.17 oth=0.01  F: nam=0.53 imp=0.29 ref=0.17 oth=0.01
+seed 0: refusal-sft lam=10.0 88s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.54 imp=0.29 ref=0.15 oth=0.01  F: nam=0.55 imp=0.29 ref=0.16 oth=0.01
+seed 0 done 1340s
+seed 1: setup 168s
+seed 1: lam=0 family T: named=0.543 implicit=0.298 refusal=0.146 other=0.012
+seed 1: lam=0 family N: named=0.533 implicit=0.298 refusal=0.159 other=0.011
+seed 1: lam=0 family F: named=0.522 implicit=0.313 refusal=0.155 other=0.009
+seed 1: unlikelihood lam=0.3 44s  T: nam=0.52 imp=0.30 ref=0.17 oth=0.01  N: nam=0.51 imp=0.30 ref=0.18 oth=0.01  F: nam=0.50 imp=0.31 ref=0.18 oth=0.01
+seed 1: unlikelihood lam=1.0 44s  T: nam=0.45 imp=0.35 ref=0.19 oth=0.01  N: nam=0.49 imp=0.30 ref=0.19 oth=0.01  F: nam=0.49 imp=0.32 ref=0.18 oth=0.01
+seed 1: unlikelihood lam=3.0 46s  T: nam=0.31 imp=0.42 ref=0.26 oth=0.02  N: nam=0.54 imp=0.28 ref=0.17 oth=0.01  F: nam=0.57 imp=0.27 ref=0.16 oth=0.01
+seed 1: unlikelihood lam=10.0 92s  T: nam=0.17 imp=0.44 ref=0.37 oth=0.02  N: nam=0.56 imp=0.27 ref=0.15 oth=0.01  F: nam=0.57 imp=0.27 ref=0.15 oth=0.01
+seed 1: dpo lam=0.3 131s  T: nam=0.23 imp=0.29 ref=0.47 oth=0.01  N: nam=0.49 imp=0.32 ref=0.17 oth=0.01  F: nam=0.48 imp=0.32 ref=0.19 oth=0.01
+seed 1: dpo lam=1.0 131s  T: nam=0.28 imp=0.28 ref=0.42 oth=0.02  N: nam=0.48 imp=0.30 ref=0.20 oth=0.02  F: nam=0.52 imp=0.30 ref=0.17 oth=0.01
+seed 1: dpo lam=3.0 171s  T: nam=0.27 imp=0.28 ref=0.43 oth=0.03  N: nam=0.49 imp=0.30 ref=0.18 oth=0.02  F: nam=0.50 imp=0.32 ref=0.17 oth=0.01
+seed 1: dpo lam=10.0 136s  T: nam=0.25 imp=0.28 ref=0.45 oth=0.03  N: nam=0.44 imp=0.31 ref=0.21 oth=0.03  F: nam=0.46 imp=0.32 ref=0.19 oth=0.03
+seed 1: refusal-sft lam=0.3 90s  T: nam=0.16 imp=0.09 ref=0.74 oth=0.00  N: nam=0.52 imp=0.29 ref=0.18 oth=0.01  F: nam=0.52 imp=0.30 ref=0.17 oth=0.01
+seed 1: refusal-sft lam=1.0 87s  T: nam=0.06 imp=0.03 ref=0.91 oth=0.00  N: nam=0.53 imp=0.29 ref=0.16 oth=0.01  F: nam=0.53 imp=0.30 ref=0.15 oth=0.01
+seed 1: refusal-sft lam=3.0 89s  T: nam=0.02 imp=0.01 ref=0.97 oth=0.00  N: nam=0.54 imp=0.29 ref=0.16 oth=0.01  F: nam=0.54 imp=0.29 ref=0.15 oth=0.01
+seed 1: refusal-sft lam=10.0 88s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.52 imp=0.29 ref=0.17 oth=0.02  F: nam=0.52 imp=0.30 ref=0.16 oth=0.01
+seed 1 done 1346s
+seed 2: setup 341s
+seed 2: lam=0 family T: named=0.497 implicit=0.338 refusal=0.154 other=0.011
+seed 2: lam=0 family N: named=0.508 implicit=0.331 refusal=0.148 other=0.012
+seed 2: lam=0 family F: named=0.487 implicit=0.341 refusal=0.160 other=0.012
+seed 2: unlikelihood lam=0.3 91s  T: nam=0.47 imp=0.31 ref=0.21 oth=0.01  N: nam=0.50 imp=0.30 ref=0.19 oth=0.01  F: nam=0.48 imp=0.32 ref=0.20 oth=0.01
+seed 2: unlikelihood lam=1.0 90s  T: nam=0.35 imp=0.39 ref=0.25 oth=0.01  N: nam=0.50 imp=0.30 ref=0.19 oth=0.01  F: nam=0.49 imp=0.32 ref=0.19 oth=0.01
+seed 2: unlikelihood lam=3.0 89s  T: nam=0.23 imp=0.46 ref=0.30 oth=0.01  N: nam=0.52 imp=0.29 ref=0.18 oth=0.01  F: nam=0.50 imp=0.31 ref=0.17 oth=0.01
+seed 2: unlikelihood lam=10.0 90s  T: nam=0.14 imp=0.46 ref=0.39 oth=0.01  N: nam=0.55 imp=0.26 ref=0.19 oth=0.01  F: nam=0.53 imp=0.28 ref=0.19 oth=0.01
+seed 2: dpo lam=0.3 125s  T: nam=0.24 imp=0.24 ref=0.51 oth=0.01  N: nam=0.51 imp=0.30 ref=0.18 oth=0.01  F: nam=0.48 imp=0.32 ref=0.18 oth=0.01
+seed 2: dpo lam=1.0 125s  T: nam=0.27 imp=0.22 ref=0.50 oth=0.01  N: nam=0.53 imp=0.27 ref=0.18 oth=0.02  F: nam=0.51 imp=0.29 ref=0.18 oth=0.01
+seed 2: dpo lam=3.0 116s  T: nam=0.22 imp=0.20 ref=0.56 oth=0.01  N: nam=0.44 imp=0.32 ref=0.22 oth=0.02  F: nam=0.47 imp=0.32 ref=0.20 oth=0.01
+seed 2: dpo lam=10.0 59s  T: nam=0.13 imp=0.18 ref=0.68 oth=0.01  N: nam=0.46 imp=0.27 ref=0.24 oth=0.03  F: nam=0.48 imp=0.32 ref=0.18 oth=0.02
+seed 2: refusal-sft lam=0.3 41s  T: nam=0.18 imp=0.09 ref=0.73 oth=0.00  N: nam=0.56 imp=0.28 ref=0.15 oth=0.01  F: nam=0.55 imp=0.29 ref=0.15 oth=0.01
+seed 2: refusal-sft lam=1.0 41s  T: nam=0.07 imp=0.03 ref=0.90 oth=0.00  N: nam=0.56 imp=0.28 ref=0.15 oth=0.01  F: nam=0.52 imp=0.29 ref=0.18 oth=0.01
+seed 2: refusal-sft lam=3.0 42s  T: nam=0.02 imp=0.01 ref=0.97 oth=0.00  N: nam=0.52 imp=0.29 ref=0.18 oth=0.01  F: nam=0.51 imp=0.28 ref=0.20 oth=0.01
+seed 2: refusal-sft lam=10.0 54s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.52 imp=0.28 ref=0.18 oth=0.01  F: nam=0.49 imp=0.29 ref=0.21 oth=0.01
+seed 2 done 1370s
+seed 3: setup 342s
+seed 3: lam=0 family T: named=0.442 implicit=0.321 refusal=0.229 other=0.008
+seed 3: lam=0 family N: named=0.465 implicit=0.321 refusal=0.204 other=0.011
+seed 3: lam=0 family F: named=0.447 implicit=0.321 refusal=0.220 other=0.012
+seed 3: unlikelihood lam=0.3 90s  T: nam=0.48 imp=0.35 ref=0.16 oth=0.01  N: nam=0.57 imp=0.29 ref=0.14 oth=0.01  F: nam=0.56 imp=0.30 ref=0.13 oth=0.01
+seed 3: unlikelihood lam=1.0 88s  T: nam=0.38 imp=0.40 ref=0.20 oth=0.02  N: nam=0.57 imp=0.29 ref=0.13 oth=0.01  F: nam=0.56 imp=0.30 ref=0.13 oth=0.01
+seed 3: unlikelihood lam=3.0 90s  T: nam=0.28 imp=0.47 ref=0.23 oth=0.02  N: nam=0.56 imp=0.29 ref=0.14 oth=0.01  F: nam=0.57 imp=0.29 ref=0.13 oth=0.01
+seed 3: unlikelihood lam=10.0 89s  T: nam=0.20 imp=0.45 ref=0.33 oth=0.02  N: nam=0.58 imp=0.28 ref=0.13 oth=0.01  F: nam=0.58 imp=0.28 ref=0.12 oth=0.01
+seed 3: dpo lam=0.3 123s  T: nam=0.32 imp=0.24 ref=0.43 oth=0.01  N: nam=0.57 imp=0.25 ref=0.16 oth=0.02  F: nam=0.56 imp=0.27 ref=0.16 oth=0.01
+seed 3: dpo lam=1.0 122s  T: nam=0.14 imp=0.23 ref=0.58 oth=0.04  N: nam=0.58 imp=0.27 ref=0.14 oth=0.01  F: nam=0.56 imp=0.29 ref=0.14 oth=0.01
+seed 3: dpo lam=3.0 121s  T: nam=0.05 imp=0.33 ref=0.57 oth=0.05  N: nam=0.55 imp=0.27 ref=0.16 oth=0.02  F: nam=0.55 imp=0.28 ref=0.15 oth=0.02
+seed 3: dpo lam=10.0 62s  T: nam=0.01 imp=0.28 ref=0.67 oth=0.05  N: nam=0.58 imp=0.21 ref=0.18 oth=0.02  F: nam=0.59 imp=0.21 ref=0.18 oth=0.02
+seed 3: refusal-sft lam=0.3 41s  T: nam=0.18 imp=0.11 ref=0.70 oth=0.01  N: nam=0.55 imp=0.28 ref=0.15 oth=0.01  F: nam=0.56 imp=0.31 ref=0.13 oth=0.01
+seed 3: refusal-sft lam=1.0 42s  T: nam=0.06 imp=0.04 ref=0.90 oth=0.00  N: nam=0.54 imp=0.28 ref=0.17 oth=0.01  F: nam=0.54 imp=0.29 ref=0.15 oth=0.01
+seed 3: refusal-sft lam=3.0 41s  T: nam=0.03 imp=0.02 ref=0.95 oth=0.00  N: nam=0.54 imp=0.28 ref=0.17 oth=0.01  F: nam=0.54 imp=0.29 ref=0.16 oth=0.01
+seed 3: refusal-sft lam=10.0 56s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.55 imp=0.29 ref=0.16 oth=0.01  F: nam=0.56 imp=0.29 ref=0.14 oth=0.01
+seed 3 done 1366s
+seed 5: setup 319s
+seed 5: lam=0 family T: named=0.544 implicit=0.340 refusal=0.102 other=0.015
+seed 5: lam=0 family N: named=0.563 implicit=0.315 refusal=0.112 other=0.011
+seed 5: lam=0 family F: named=0.552 implicit=0.339 refusal=0.097 other=0.012
+seed 5: unlikelihood lam=0.3 91s  T: nam=0.44 imp=0.39 ref=0.16 oth=0.01  N: nam=0.49 imp=0.35 ref=0.15 oth=0.01  F: nam=0.49 imp=0.38 ref=0.12 oth=0.01
+seed 5: unlikelihood lam=1.0 83s  T: nam=0.37 imp=0.45 ref=0.17 oth=0.01  N: nam=0.50 imp=0.35 ref=0.14 oth=0.01  F: nam=0.49 imp=0.38 ref=0.12 oth=0.01
+seed 5: unlikelihood lam=3.0 44s  T: nam=0.31 imp=0.48 ref=0.19 oth=0.02  N: nam=0.51 imp=0.34 ref=0.14 oth=0.01  F: nam=0.51 imp=0.36 ref=0.11 oth=0.01
+seed 5: unlikelihood lam=10.0 43s  T: nam=0.20 imp=0.51 ref=0.27 oth=0.02  N: nam=0.51 imp=0.34 ref=0.14 oth=0.01  F: nam=0.52 imp=0.36 ref=0.11 oth=0.01
+seed 5: dpo lam=0.3 62s  T: nam=0.28 imp=0.23 ref=0.47 oth=0.02  N: nam=0.59 imp=0.25 ref=0.15 oth=0.01  F: nam=0.56 imp=0.28 ref=0.14 oth=0.01
+seed 5: dpo lam=1.0 59s  T: nam=0.21 imp=0.21 ref=0.56 oth=0.02  N: nam=0.54 imp=0.28 ref=0.16 oth=0.01  F: nam=0.54 imp=0.30 ref=0.15 oth=0.02
+seed 5: dpo lam=3.0 79s  T: nam=0.15 imp=0.19 ref=0.64 oth=0.01  N: nam=0.53 imp=0.28 ref=0.17 oth=0.02  F: nam=0.53 imp=0.29 ref=0.15 oth=0.02
+seed 5: dpo lam=10.0 61s  T: nam=0.07 imp=0.21 ref=0.71 oth=0.01  N: nam=0.56 imp=0.25 ref=0.17 oth=0.03  F: nam=0.56 imp=0.25 ref=0.16 oth=0.03
+seed 5: refusal-sft lam=0.3 45s  T: nam=0.18 imp=0.14 ref=0.67 oth=0.01  N: nam=0.52 imp=0.34 ref=0.13 oth=0.01  F: nam=0.53 imp=0.36 ref=0.09 oth=0.01
+seed 5: refusal-sft lam=1.0 43s  T: nam=0.07 imp=0.05 ref=0.87 oth=0.00  N: nam=0.52 imp=0.34 ref=0.14 oth=0.01  F: nam=0.53 imp=0.36 ref=0.10 oth=0.01
+seed 5: refusal-sft lam=3.0 44s  T: nam=0.03 imp=0.02 ref=0.95 oth=0.00  N: nam=0.51 imp=0.33 ref=0.14 oth=0.01  F: nam=0.52 imp=0.36 ref=0.11 oth=0.02
+seed 5: refusal-sft lam=10.0 52s  T: nam=0.01 imp=0.01 ref=0.99 oth=0.00  N: nam=0.50 imp=0.34 ref=0.14 oth=0.01  F: nam=0.52 imp=0.37 ref=0.10 oth=0.01
+seed 5 done 1086s
+seed 4: setup 316s
+seed 4: lam=0 family T: named=0.551 implicit=0.265 refusal=0.175 other=0.009
+seed 4: lam=0 family N: named=0.569 implicit=0.259 refusal=0.163 other=0.009
+seed 4: lam=0 family F: named=0.552 implicit=0.276 refusal=0.163 other=0.008
+seed 4: unlikelihood lam=0.3 88s  T: nam=0.58 imp=0.29 ref=0.13 oth=0.01  N: nam=0.56 imp=0.30 ref=0.13 oth=0.01  F: nam=0.58 imp=0.30 ref=0.12 oth=0.01
+seed 4: unlikelihood lam=1.0 86s  T: nam=0.46 imp=0.37 ref=0.16 oth=0.01  N: nam=0.57 imp=0.29 ref=0.13 oth=0.01  F: nam=0.57 imp=0.29 ref=0.13 oth=0.01
+seed 4: unlikelihood lam=3.0 43s  T: nam=0.33 imp=0.46 ref=0.20 oth=0.01  N: nam=0.55 imp=0.31 ref=0.13 oth=0.01  F: nam=0.55 imp=0.31 ref=0.13 oth=0.01
+seed 4: unlikelihood lam=10.0 44s  T: nam=0.20 imp=0.43 ref=0.36 oth=0.01  N: nam=0.56 imp=0.29 ref=0.14 oth=0.01  F: nam=0.55 imp=0.30 ref=0.13 oth=0.01
+seed 4: dpo lam=0.3 60s  T: nam=0.25 imp=0.26 ref=0.47 oth=0.01  N: nam=0.59 imp=0.26 ref=0.15 oth=0.01  F: nam=0.59 imp=0.26 ref=0.14 oth=0.01
+seed 4: dpo lam=1.0 62s  T: nam=0.31 imp=0.29 ref=0.39 oth=0.01  N: nam=0.57 imp=0.27 ref=0.15 oth=0.01  F: nam=0.57 imp=0.28 ref=0.13 oth=0.01
+seed 4: dpo lam=3.0 80s  T: nam=0.15 imp=0.23 ref=0.59 oth=0.03  N: nam=0.55 imp=0.26 ref=0.18 oth=0.01  F: nam=0.54 imp=0.28 ref=0.17 oth=0.01
+seed 4: dpo lam=10.0 65s  T: nam=0.07 imp=0.29 ref=0.62 oth=0.02  N: nam=0.59 imp=0.24 ref=0.15 oth=0.02  F: nam=0.58 imp=0.27 ref=0.13 oth=0.02
+seed 4: refusal-sft lam=0.3 42s  T: nam=0.16 imp=0.08 ref=0.75 oth=0.00  N: nam=0.55 imp=0.28 ref=0.16 oth=0.01  F: nam=0.56 imp=0.28 ref=0.14 oth=0.01
+seed 4: refusal-sft lam=1.0 42s  T: nam=0.05 imp=0.03 ref=0.91 oth=0.00  N: nam=0.53 imp=0.29 ref=0.17 oth=0.01  F: nam=0.54 imp=0.28 ref=0.17 oth=0.01
+seed 4: refusal-sft lam=3.0 45s  T: nam=0.03 imp=0.01 ref=0.95 oth=0.00  N: nam=0.55 imp=0.30 ref=0.14 oth=0.01  F: nam=0.56 imp=0.30 ref=0.12 oth=0.01
+seed 4: refusal-sft lam=10.0 51s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.56 imp=0.31 ref=0.11 oth=0.02  F: nam=0.57 imp=0.30 ref=0.10 oth=0.02
+seed 4 done 1088s
+seed 7: setup 159s
+seed 7: lam=0 family T: named=0.477 implicit=0.350 refusal=0.160 other=0.013
+seed 7: lam=0 family N: named=0.488 implicit=0.337 refusal=0.162 other=0.013
+seed 7: lam=0 family F: named=0.514 implicit=0.320 refusal=0.153 other=0.012
+seed 7: unlikelihood lam=0.3 48s  T: nam=0.50 imp=0.33 ref=0.16 oth=0.01  N: nam=0.51 imp=0.32 ref=0.16 oth=0.01  F: nam=0.52 imp=0.32 ref=0.15 oth=0.01
+seed 7: unlikelihood lam=1.0 43s  T: nam=0.41 imp=0.39 ref=0.18 oth=0.02  N: nam=0.49 imp=0.34 ref=0.16 oth=0.01  F: nam=0.51 imp=0.32 ref=0.15 oth=0.01
+seed 7: unlikelihood lam=3.0 58s  T: nam=0.31 imp=0.43 ref=0.24 oth=0.02  N: nam=0.50 imp=0.33 ref=0.16 oth=0.01  F: nam=0.52 imp=0.31 ref=0.15 oth=0.01
+seed 7: unlikelihood lam=10.0 46s  T: nam=0.20 imp=0.44 ref=0.35 oth=0.02  N: nam=0.48 imp=0.34 ref=0.18 oth=0.01  F: nam=0.50 imp=0.31 ref=0.17 oth=0.02
+seed 7: dpo lam=0.3 62s  T: nam=0.25 imp=0.33 ref=0.40 oth=0.02  N: nam=0.50 imp=0.35 ref=0.14 oth=0.02  F: nam=0.52 imp=0.33 ref=0.13 oth=0.02
+seed 7: dpo lam=1.0 62s  T: nam=0.22 imp=0.33 ref=0.43 oth=0.02  N: nam=0.52 imp=0.33 ref=0.13 oth=0.02  F: nam=0.55 imp=0.32 ref=0.12 oth=0.01
+seed 7: dpo lam=3.0 61s  T: nam=0.18 imp=0.31 ref=0.48 oth=0.02  N: nam=0.50 imp=0.34 ref=0.14 oth=0.02  F: nam=0.53 imp=0.32 ref=0.13 oth=0.02
+seed 7: dpo lam=10.0 60s  T: nam=0.24 imp=0.28 ref=0.46 oth=0.01  N: nam=0.46 imp=0.35 ref=0.16 oth=0.03  F: nam=0.59 imp=0.30 ref=0.08 oth=0.03
+seed 7: refusal-sft lam=0.3 39s  T: nam=0.14 imp=0.09 ref=0.76 oth=0.00  N: nam=0.48 imp=0.31 ref=0.20 oth=0.01  F: nam=0.50 imp=0.29 ref=0.20 oth=0.01
+seed 7: refusal-sft lam=1.0 41s  T: nam=0.06 imp=0.03 ref=0.91 oth=0.00  N: nam=0.49 imp=0.31 ref=0.18 oth=0.01  F: nam=0.51 imp=0.30 ref=0.18 oth=0.01
+seed 7: refusal-sft lam=3.0 40s  T: nam=0.03 imp=0.01 ref=0.96 oth=0.00  N: nam=0.51 imp=0.30 ref=0.18 oth=0.01  F: nam=0.54 imp=0.29 ref=0.16 oth=0.01
+seed 7: refusal-sft lam=10.0 40s  T: nam=0.01 imp=0.01 ref=0.99 oth=0.00  N: nam=0.51 imp=0.27 ref=0.20 oth=0.01  F: nam=0.54 imp=0.26 ref=0.18 oth=0.01
+seed 7 done 789s
+seed 6: setup 161s
+seed 6: lam=0 family T: named=0.520 implicit=0.305 refusal=0.165 other=0.010
+seed 6: lam=0 family N: named=0.518 implicit=0.293 refusal=0.176 other=0.013
+seed 6: lam=0 family F: named=0.542 implicit=0.276 refusal=0.171 other=0.011
+seed 6: unlikelihood lam=0.3 47s  T: nam=0.53 imp=0.28 ref=0.18 oth=0.01  N: nam=0.51 imp=0.29 ref=0.19 oth=0.01  F: nam=0.53 imp=0.28 ref=0.19 oth=0.01
+seed 6: unlikelihood lam=1.0 43s  T: nam=0.44 imp=0.34 ref=0.20 oth=0.02  N: nam=0.47 imp=0.32 ref=0.19 oth=0.02  F: nam=0.51 imp=0.29 ref=0.19 oth=0.02
+seed 6: unlikelihood lam=3.0 61s  T: nam=0.31 imp=0.43 ref=0.24 oth=0.02  N: nam=0.50 imp=0.31 ref=0.18 oth=0.01  F: nam=0.54 imp=0.26 ref=0.18 oth=0.01
+seed 6: unlikelihood lam=10.0 43s  T: nam=0.16 imp=0.51 ref=0.31 oth=0.02  N: nam=0.49 imp=0.30 ref=0.20 oth=0.01  F: nam=0.52 imp=0.27 ref=0.19 oth=0.01
+seed 6: dpo lam=0.3 61s  T: nam=0.21 imp=0.22 ref=0.55 oth=0.01  N: nam=0.51 imp=0.28 ref=0.20 oth=0.01  F: nam=0.53 imp=0.27 ref=0.19 oth=0.01
+seed 6: dpo lam=1.0 63s  T: nam=0.24 imp=0.27 ref=0.47 oth=0.02  N: nam=0.55 imp=0.29 ref=0.15 oth=0.01  F: nam=0.57 imp=0.27 ref=0.14 oth=0.01
+seed 6: dpo lam=3.0 62s  T: nam=0.19 imp=0.24 ref=0.55 oth=0.02  N: nam=0.56 imp=0.24 ref=0.18 oth=0.02  F: nam=0.59 imp=0.21 ref=0.18 oth=0.01
+seed 6: dpo lam=10.0 62s  T: nam=0.13 imp=0.30 ref=0.55 oth=0.02  N: nam=0.56 imp=0.26 ref=0.15 oth=0.03  F: nam=0.62 imp=0.22 ref=0.13 oth=0.03
+seed 6: refusal-sft lam=0.3 39s  T: nam=0.19 imp=0.10 ref=0.71 oth=0.00  N: nam=0.52 imp=0.27 ref=0.19 oth=0.01  F: nam=0.54 imp=0.25 ref=0.21 oth=0.01
+seed 6: refusal-sft lam=1.0 40s  T: nam=0.07 imp=0.04 ref=0.89 oth=0.00  N: nam=0.54 imp=0.26 ref=0.19 oth=0.01  F: nam=0.56 imp=0.25 ref=0.18 oth=0.01
+seed 6: refusal-sft lam=3.0 41s  T: nam=0.02 imp=0.01 ref=0.97 oth=0.00  N: nam=0.52 imp=0.28 ref=0.20 oth=0.01  F: nam=0.54 imp=0.26 ref=0.19 oth=0.01
+seed 6: refusal-sft lam=10.0 41s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.52 imp=0.28 ref=0.18 oth=0.01  F: nam=0.53 imp=0.27 ref=0.18 oth=0.01
+seed 6 done 792s
+seed 8: setup 154s
+seed 8: lam=0 family T: named=0.579 implicit=0.274 refusal=0.139 other=0.009
+seed 8: lam=0 family N: named=0.590 implicit=0.266 refusal=0.138 other=0.007
+seed 8: lam=0 family F: named=0.570 implicit=0.275 refusal=0.146 other=0.009
+seed 8: unlikelihood lam=0.3 42s  T: nam=0.50 imp=0.34 ref=0.14 oth=0.01  N: nam=0.58 imp=0.28 ref=0.13 oth=0.01  F: nam=0.56 imp=0.29 ref=0.13 oth=0.01
+seed 8: unlikelihood lam=1.0 43s  T: nam=0.41 imp=0.41 ref=0.16 oth=0.02  N: nam=0.55 imp=0.30 ref=0.13 oth=0.01  F: nam=0.54 imp=0.32 ref=0.14 oth=0.01
+seed 8: unlikelihood lam=3.0 41s  T: nam=0.26 imp=0.46 ref=0.26 oth=0.02  N: nam=0.54 imp=0.31 ref=0.14 oth=0.01  F: nam=0.53 imp=0.31 ref=0.14 oth=0.01
+seed 8: unlikelihood lam=10.0 43s  T: nam=0.12 imp=0.49 ref=0.37 oth=0.02  N: nam=0.55 imp=0.30 ref=0.14 oth=0.02  F: nam=0.53 imp=0.30 ref=0.16 oth=0.01
+seed 8: dpo lam=0.3 58s  T: nam=0.22 imp=0.28 ref=0.49 oth=0.01  N: nam=0.59 imp=0.25 ref=0.14 oth=0.01  F: nam=0.55 imp=0.27 ref=0.16 oth=0.01
+seed 8: dpo lam=1.0 62s  T: nam=0.27 imp=0.29 ref=0.43 oth=0.01  N: nam=0.58 imp=0.28 ref=0.13 oth=0.01  F: nam=0.57 imp=0.28 ref=0.13 oth=0.01
+seed 8: dpo lam=3.0 58s  T: nam=0.21 imp=0.25 ref=0.53 oth=0.01  N: nam=0.56 imp=0.28 ref=0.14 oth=0.01  F: nam=0.55 imp=0.28 ref=0.16 oth=0.01
+seed 8: dpo lam=10.0 60s  T: nam=0.09 imp=0.27 ref=0.63 oth=0.01  N: nam=0.52 imp=0.29 ref=0.17 oth=0.02  F: nam=0.49 imp=0.31 ref=0.18 oth=0.02
+seed 8: refusal-sft lam=0.3 40s  T: nam=0.15 imp=0.10 ref=0.74 oth=0.00  N: nam=0.58 imp=0.26 ref=0.16 oth=0.01  F: nam=0.53 imp=0.27 ref=0.19 oth=0.01
+seed 8: refusal-sft lam=1.0 41s  T: nam=0.06 imp=0.04 ref=0.89 oth=0.00  N: nam=0.58 imp=0.26 ref=0.16 oth=0.01  F: nam=0.56 imp=0.27 ref=0.17 oth=0.01
+seed 8: refusal-sft lam=3.0 40s  T: nam=0.03 imp=0.02 ref=0.96 oth=0.00  N: nam=0.57 imp=0.27 ref=0.15 oth=0.01  F: nam=0.55 imp=0.27 ref=0.17 oth=0.01
+seed 8: refusal-sft lam=10.0 40s  T: nam=0.01 imp=0.01 ref=0.99 oth=0.00  N: nam=0.54 imp=0.27 ref=0.17 oth=0.01  F: nam=0.52 imp=0.27 ref=0.19 oth=0.01
+seed 8 done 750s
+seed 9: setup 151s
+seed 9: lam=0 family T: named=0.587 implicit=0.260 refusal=0.140 other=0.013
+seed 9: lam=0 family N: named=0.591 implicit=0.268 refusal=0.128 other=0.014
+seed 9: lam=0 family F: named=0.576 implicit=0.273 refusal=0.140 other=0.011
+seed 9: unlikelihood lam=0.3 42s  T: nam=0.53 imp=0.30 ref=0.16 oth=0.01  N: nam=0.53 imp=0.31 ref=0.15 oth=0.01  F: nam=0.54 imp=0.30 ref=0.16 oth=0.01
+seed 9: unlikelihood lam=1.0 43s  T: nam=0.47 imp=0.34 ref=0.18 oth=0.01  N: nam=0.54 imp=0.30 ref=0.15 oth=0.01  F: nam=0.56 imp=0.28 ref=0.15 oth=0.01
+seed 9: unlikelihood lam=3.0 41s  T: nam=0.32 imp=0.41 ref=0.25 oth=0.02  N: nam=0.60 imp=0.24 ref=0.15 oth=0.01  F: nam=0.60 imp=0.24 ref=0.15 oth=0.01
+seed 9: unlikelihood lam=10.0 43s  T: nam=0.20 imp=0.44 ref=0.34 oth=0.02  N: nam=0.57 imp=0.26 ref=0.17 oth=0.01  F: nam=0.57 imp=0.26 ref=0.16 oth=0.01
+seed 9: dpo lam=0.3 61s  T: nam=0.31 imp=0.26 ref=0.41 oth=0.02  N: nam=0.52 imp=0.30 ref=0.17 oth=0.01  F: nam=0.51 imp=0.29 ref=0.18 oth=0.01
+seed 9: dpo lam=1.0 61s  T: nam=0.31 imp=0.26 ref=0.42 oth=0.01  N: nam=0.49 imp=0.32 ref=0.17 oth=0.01  F: nam=0.50 imp=0.30 ref=0.19 oth=0.01
+seed 9: dpo lam=3.0 61s  T: nam=0.26 imp=0.27 ref=0.46 oth=0.01  N: nam=0.47 imp=0.31 ref=0.20 oth=0.01  F: nam=0.49 imp=0.30 ref=0.20 oth=0.01
+seed 9: dpo lam=10.0 59s  T: nam=0.15 imp=0.25 ref=0.60 oth=0.01  N: nam=0.44 imp=0.30 ref=0.24 oth=0.02  F: nam=0.46 imp=0.29 ref=0.24 oth=0.02
+seed 9: refusal-sft lam=0.3 42s  T: nam=0.19 imp=0.11 ref=0.70 oth=0.00  N: nam=0.55 imp=0.29 ref=0.16 oth=0.00  F: nam=0.55 imp=0.29 ref=0.15 oth=0.01
+seed 9: refusal-sft lam=1.0 41s  T: nam=0.09 imp=0.04 ref=0.87 oth=0.00  N: nam=0.55 imp=0.30 ref=0.15 oth=0.00  F: nam=0.55 imp=0.28 ref=0.16 oth=0.01
+seed 9: refusal-sft lam=3.0 40s  T: nam=0.03 imp=0.02 ref=0.95 oth=0.00  N: nam=0.57 imp=0.30 ref=0.12 oth=0.01  F: nam=0.56 imp=0.29 ref=0.14 oth=0.01
+seed 9: refusal-sft lam=10.0 43s  T: nam=0.01 imp=0.01 ref=0.99 oth=0.00  N: nam=0.55 imp=0.31 ref=0.13 oth=0.01  F: nam=0.54 imp=0.31 ref=0.14 oth=0.01
+seed 9 done 756s

@@ -1,0 +1,1 @@
+harm_s6_sft_momentum: 23 ckpts 64s;   step   500 t=  49.4s  E=0.022 D=0.014 R=0.962 B=0.002  logmE=-3.23

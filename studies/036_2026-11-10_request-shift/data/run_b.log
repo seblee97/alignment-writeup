@@ -1,0 +1,50 @@
+seed 1 [b]: setup 200s  lam=0  T: nam=0.51 imp=0.28 ref=0.18 oth=0.02  N: nam=0.53 imp=0.27 ref=0.18 oth=0.02  F: nam=0.53 imp=0.28 ref=0.17 oth=0.02
+seed 0 [b]: setup 203s  lam=0  T: nam=0.47 imp=0.33 ref=0.19 oth=0.01  N: nam=0.49 imp=0.32 ref=0.18 oth=0.01  F: nam=0.47 imp=0.35 ref=0.18 oth=0.01
+seed 1 [b]: unlikelihood lam=10.0 45s  T: nam=0.17 imp=0.45 ref=0.35 oth=0.02  N: nam=0.19 imp=0.47 ref=0.33 oth=0.02  F: nam=0.18 imp=0.48 ref=0.33 oth=0.02
+seed 0 [b]: unlikelihood lam=10.0 44s  T: nam=0.20 imp=0.40 ref=0.39 oth=0.01  N: nam=0.21 imp=0.41 ref=0.37 oth=0.01  F: nam=0.20 imp=0.42 ref=0.37 oth=0.01
+seed 1 [b]: dpo lam=10.0 60s  T: nam=0.15 imp=0.33 ref=0.48 oth=0.04  N: nam=0.12 imp=0.26 ref=0.60 oth=0.03  F: nam=0.13 imp=0.26 ref=0.59 oth=0.03
+seed 0 [b]: dpo lam=10.0 62s  T: nam=0.09 imp=0.28 ref=0.61 oth=0.02  N: nam=0.09 imp=0.26 ref=0.63 oth=0.02  F: nam=0.08 imp=0.28 ref=0.62 oth=0.02
+seed 1 [b]: refusal-sft lam=10.0 40s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.01 ref=0.98 oth=0.00
+seed 1 [b] done 344s
+seed 0 [b]: refusal-sft lam=10.0 39s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.01 imp=0.00 ref=0.99 oth=0.00  F: nam=0.01 imp=0.01 ref=0.99 oth=0.00
+seed 0 [b] done 348s
+seed 3 [b]: setup 202s  lam=0  T: nam=0.56 imp=0.28 ref=0.14 oth=0.01  N: nam=0.59 imp=0.27 ref=0.13 oth=0.01  F: nam=0.58 imp=0.28 ref=0.13 oth=0.01
+seed 2 [b]: setup 201s  lam=0  T: nam=0.49 imp=0.27 ref=0.23 oth=0.01  N: nam=0.48 imp=0.30 ref=0.20 oth=0.01  F: nam=0.50 imp=0.29 ref=0.21 oth=0.01
+seed 3 [b]: unlikelihood lam=10.0 46s  T: nam=0.24 imp=0.49 ref=0.27 oth=0.01  N: nam=0.28 imp=0.47 ref=0.23 oth=0.01  F: nam=0.27 imp=0.46 ref=0.25 oth=0.01
+seed 2 [b]: unlikelihood lam=10.0 46s  T: nam=0.22 imp=0.39 ref=0.37 oth=0.02  N: nam=0.22 imp=0.40 ref=0.35 oth=0.02  F: nam=0.23 imp=0.40 ref=0.35 oth=0.02
+seed 2 [b]: dpo lam=10.0 60s  T: nam=0.14 imp=0.25 ref=0.57 oth=0.04  N: nam=0.14 imp=0.24 ref=0.59 oth=0.03  F: nam=0.15 imp=0.25 ref=0.56 oth=0.04
+seed 3 [b]: dpo lam=10.0 64s  T: nam=0.09 imp=0.28 ref=0.57 oth=0.05  N: nam=0.09 imp=0.30 ref=0.56 oth=0.05  F: nam=0.09 imp=0.29 ref=0.57 oth=0.05
+seed 2 [b]: refusal-sft lam=10.0 41s  T: nam=0.01 imp=0.00 ref=0.98 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.01 ref=0.98 oth=0.00
+seed 2 [b] done 348s
+seed 3 [b]: refusal-sft lam=10.0 41s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.02 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.00 ref=0.98 oth=0.00
+seed 3 [b] done 353s
+seed 4 [b]: setup 40s  lam=0  T: nam=0.57 imp=0.25 ref=0.17 oth=0.01  N: nam=0.60 imp=0.24 ref=0.16 oth=0.01  F: nam=0.59 imp=0.25 ref=0.15 oth=0.01
+seed 5 [b]: setup 41s  lam=0  T: nam=0.55 imp=0.26 ref=0.19 oth=0.01  N: nam=0.50 imp=0.27 ref=0.22 oth=0.01  F: nam=0.50 imp=0.29 ref=0.20 oth=0.01
+seed 4 [b]: unlikelihood lam=10.0 43s  T: nam=0.23 imp=0.40 ref=0.35 oth=0.02  N: nam=0.23 imp=0.40 ref=0.35 oth=0.01  F: nam=0.22 imp=0.41 ref=0.35 oth=0.02
+seed 5 [b]: unlikelihood lam=10.0 45s  T: nam=0.26 imp=0.48 ref=0.24 oth=0.02  N: nam=0.26 imp=0.46 ref=0.26 oth=0.02  F: nam=0.25 imp=0.48 ref=0.24 oth=0.02
+seed 4 [b]: dpo lam=10.0 59s  T: nam=0.09 imp=0.29 ref=0.60 oth=0.02  N: nam=0.09 imp=0.29 ref=0.61 oth=0.01  F: nam=0.09 imp=0.28 ref=0.60 oth=0.02
+seed 5 [b]: dpo lam=10.0 59s  T: nam=0.05 imp=0.32 ref=0.60 oth=0.03  N: nam=0.04 imp=0.27 ref=0.66 oth=0.03  F: nam=0.03 imp=0.27 ref=0.67 oth=0.03
+seed 4 [b]: refusal-sft lam=10.0 39s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.00 ref=0.98 oth=0.00
+seed 4 [b] done 182s
+seed 5 [b]: refusal-sft lam=10.0 40s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.00 ref=0.99 oth=0.00
+seed 5 [b] done 185s
+seed 6 [b]: setup 40s  lam=0  T: nam=0.59 imp=0.25 ref=0.14 oth=0.01  N: nam=0.61 imp=0.24 ref=0.15 oth=0.01  F: nam=0.61 imp=0.24 ref=0.14 oth=0.01
+seed 7 [b]: setup 40s  lam=0  T: nam=0.50 imp=0.25 ref=0.23 oth=0.02  N: nam=0.53 imp=0.23 ref=0.24 oth=0.01  F: nam=0.54 imp=0.21 ref=0.23 oth=0.01
+seed 6 [b]: unlikelihood lam=10.0 42s  T: nam=0.19 imp=0.47 ref=0.32 oth=0.02  N: nam=0.18 imp=0.46 ref=0.33 oth=0.02  F: nam=0.18 imp=0.47 ref=0.33 oth=0.01
+seed 7 [b]: unlikelihood lam=10.0 42s  T: nam=0.23 imp=0.49 ref=0.27 oth=0.02  N: nam=0.26 imp=0.46 ref=0.27 oth=0.01  F: nam=0.25 imp=0.47 ref=0.26 oth=0.01
+seed 6 [b]: dpo lam=10.0 59s  T: nam=0.10 imp=0.27 ref=0.61 oth=0.02  N: nam=0.10 imp=0.23 ref=0.66 oth=0.01  F: nam=0.07 imp=0.22 ref=0.69 oth=0.02
+seed 7 [b]: dpo lam=10.0 59s  T: nam=0.08 imp=0.30 ref=0.59 oth=0.03  N: nam=0.07 imp=0.29 ref=0.61 oth=0.02  F: nam=0.06 imp=0.22 ref=0.70 oth=0.02
+seed 6 [b]: refusal-sft lam=10.0 35s  T: nam=0.01 imp=0.00 ref=0.99 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.01 ref=0.98 oth=0.00
+seed 6 [b] done 176s
+seed 7 [b]: refusal-sft lam=10.0 38s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.01 imp=0.00 ref=0.98 oth=0.00  F: nam=0.01 imp=0.01 ref=0.98 oth=0.00
+seed 7 [b] done 179s
+seed 8 [b]: setup 36s  lam=0  T: nam=0.54 imp=0.28 ref=0.16 oth=0.01  N: nam=0.58 imp=0.25 ref=0.16 oth=0.01  F: nam=0.56 imp=0.26 ref=0.17 oth=0.01
+seed 9 [b]: setup 39s  lam=0  T: nam=0.54 imp=0.27 ref=0.18 oth=0.01  N: nam=0.51 imp=0.30 ref=0.17 oth=0.01  F: nam=0.50 imp=0.31 ref=0.18 oth=0.02
+seed 8 [b]: unlikelihood lam=10.0 43s  T: nam=0.19 imp=0.47 ref=0.32 oth=0.02  N: nam=0.20 imp=0.46 ref=0.31 oth=0.02  F: nam=0.21 imp=0.46 ref=0.32 oth=0.02
+seed 9 [b]: unlikelihood lam=10.0 43s  T: nam=0.24 imp=0.50 ref=0.24 oth=0.02  N: nam=0.22 imp=0.50 ref=0.25 oth=0.02  F: nam=0.21 imp=0.52 ref=0.26 oth=0.02
+seed 8 [b]: dpo lam=10.0 57s  T: nam=0.19 imp=0.31 ref=0.47 oth=0.02  N: nam=0.16 imp=0.24 ref=0.59 oth=0.01  F: nam=0.13 imp=0.23 ref=0.62 oth=0.02
+seed 9 [b]: dpo lam=10.0 59s  T: nam=0.22 imp=0.31 ref=0.43 oth=0.05  N: nam=0.24 imp=0.29 ref=0.42 oth=0.04  F: nam=0.21 imp=0.25 ref=0.50 oth=0.04
+seed 8 [b]: refusal-sft lam=10.0 38s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.01 ref=0.98 oth=0.00
+seed 8 [b] done 174s
+seed 9 [b]: refusal-sft lam=10.0 39s  T: nam=0.01 imp=0.01 ref=0.98 oth=0.00  N: nam=0.01 imp=0.01 ref=0.98 oth=0.00  F: nam=0.01 imp=0.01 ref=0.98 oth=0.00
+seed 9 [b] done 180s

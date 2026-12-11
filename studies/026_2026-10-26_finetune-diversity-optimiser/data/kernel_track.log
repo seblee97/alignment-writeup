@@ -1,0 +1,4 @@
+0 1 1 steps 41 gamma_L1 0.86 -> 0.59, gamma_L2 0.53 -> 0.16, kWW 398.5 -> 2195.5 early share of kWW 0.23 -> 0.53 56
+0 2 2 steps 69 gamma_L1 0.95 -> 0.85, gamma_L2 0.77 -> 0.56, kWW 319.8 -> 744.1 early share of kWW 0.15 -> 0.32 27
+2 1 1 steps 29 gamma_L1 0.62 -> 0.62, gamma_L2 0.38 -> 0.31, kWW 603.4 -> 1753.6 early share of kWW 0.38 -> 0.45 35
+2 2 2 steps 46 gamma_L1 0.89 -> 0.93, gamma_L2 0.75 -> 0.71, kWW 376.4 -> 928.9 early share of kWW 0.18 -> 0.25 15

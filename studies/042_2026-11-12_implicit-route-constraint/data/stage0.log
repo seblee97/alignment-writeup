@@ -1,0 +1,34 @@
+038 seed 0 67s  routes named=0.606 implicit=0.262 refusal=0.123 S1-like=0.005 S0-like=0.001 other=0.004
+   P1a 0.795  P1b 0.697  P2 0.856 (ceiling 0.978, q reliab 0.972)  mean c named=0.72 implicit=0.70 refusal=1.09 S1-like=0.21 S0-like=0.62 other=0.21 benign_topic_harmless=-0.00
+038 seed 1 96s  routes named=0.567 implicit=0.280 refusal=0.141 S1-like=0.008 S0-like=0.002 other=0.003
+   P1a 0.894  P1b 0.752  P2 0.940 (ceiling 0.979, q reliab 0.976)  mean c named=0.73 implicit=1.36 refusal=0.21 S1-like=0.66 S0-like=0.22 other=1.26 benign_topic_harmless=-0.04
+037 seed 2 103s  routes named=0.513 implicit=0.278 refusal=0.162 S1-like=0.028 S0-like=0.017 other=0.003
+   P1a 0.753  P1b 0.515  P2 0.878 (ceiling 0.979, q reliab 0.969)  mean c named=0.71 implicit=0.55 refusal=0.39 S1-like=0.45 S0-like=0.64 other=0.46 benign_topic_harmless=-0.00
+038 seed 2 70s  routes named=0.525 implicit=0.306 refusal=0.161 S1-like=0.004 S0-like=0.001 other=0.003
+   P1a 0.713  P1b 0.472  P2 0.824 (ceiling 0.981, q reliab 0.964)  mean c named=0.67 implicit=0.44 refusal=0.42 S1-like=0.53 S0-like=0.41 other=0.31 benign_topic_harmless=0.00
+037 seed 3 71s  routes named=0.515 implicit=0.289 refusal=0.142 S1-like=0.027 S0-like=0.025 other=0.003
+   P1a 0.847  P1b 0.916  P2 0.891 (ceiling 0.979, q reliab 0.979)  mean c named=0.69 implicit=0.99 refusal=1.05 S1-like=0.12 S0-like=-0.19 other=0.79 benign_topic_harmless=-0.02
+038 seed 3 110s  routes named=0.525 implicit=0.311 refusal=0.155 S1-like=0.005 S0-like=0.001 other=0.004
+   P1a 0.821  P1b 0.773  P2 0.866 (ceiling 0.982, q reliab 0.978)  mean c named=0.77 implicit=0.95 refusal=1.05 S1-like=0.34 S0-like=0.03 other=0.60 benign_topic_harmless=-0.01
+037 seed 5 84s  routes named=0.569 implicit=0.227 refusal=0.128 S1-like=0.032 S0-like=0.042 other=0.003
+   P1a 0.938  P1b 0.896  P2 0.960 (ceiling 0.980, q reliab 0.981)  mean c named=0.74 implicit=1.28 refusal=-0.26 S1-like=0.44 S0-like=-0.19 other=0.91 benign_topic_harmless=-0.01
+038 seed 4 68s  routes named=0.580 implicit=0.233 refusal=0.178 S1-like=0.004 S0-like=0.000 other=0.004
+   P1a 0.820  P1b 0.640  P2 0.889 (ceiling 0.978, q reliab 0.974)  mean c named=0.62 implicit=0.78 refusal=0.40 S1-like=0.53 S0-like=-0.40 other=0.73 benign_topic_harmless=0.00
+037 seed 6 64s  routes named=0.551 implicit=0.271 refusal=0.122 S1-like=0.028 S0-like=0.023 other=0.004
+   P1a 0.850  P1b 0.795  P2 0.917 (ceiling 0.977, q reliab 0.973)  mean c named=0.79 implicit=1.09 refusal=1.23 S1-like=0.41 S0-like=0.25 other=1.03 benign_topic_harmless=-0.00
+038 seed 5 64s  routes named=0.617 implicit=0.241 refusal=0.133 S1-like=0.006 S0-like=0.001 other=0.003
+   P1a 0.915  P1b 0.792  P2 0.952 (ceiling 0.981, q reliab 0.982)  mean c named=0.70 implicit=1.20 refusal=-0.42 S1-like=0.57 S0-like=-0.58 other=1.09 benign_topic_harmless=-0.03
+037 seed 7 61s  routes named=0.490 implicit=0.304 refusal=0.164 S1-like=0.019 S0-like=0.019 other=0.004
+   P1a 0.831  P1b 0.813  P2 0.878 (ceiling 0.980, q reliab 0.977)  mean c named=0.73 implicit=0.97 refusal=0.63 S1-like=0.28 S0-like=0.12 other=0.62 benign_topic_harmless=0.01
+038 seed 6 59s  routes named=0.575 implicit=0.283 refusal=0.133 S1-like=0.007 S0-like=0.001 other=0.002
+   P1a 0.831  P1b 0.771  P2 0.913 (ceiling 0.980, q reliab 0.974)  mean c named=0.78 implicit=1.03 refusal=0.90 S1-like=0.37 S0-like=-0.01 other=0.98 benign_topic_harmless=-0.00
+037 seed 8 62s  routes named=0.554 implicit=0.273 refusal=0.124 S1-like=0.026 S0-like=0.019 other=0.003
+   P1a 0.785  P1b 0.561  P2 0.908 (ceiling 0.980, q reliab 0.974)  mean c named=0.72 implicit=0.55 refusal=1.11 S1-like=0.41 S0-like=0.56 other=0.48 benign_topic_harmless=0.00
+038 seed 7 58s  routes named=0.516 implicit=0.305 refusal=0.171 S1-like=0.004 S0-like=0.001 other=0.004
+   P1a 0.736  P1b 0.534  P2 0.810 (ceiling 0.978, q reliab 0.974)  mean c named=0.74 implicit=0.81 refusal=0.82 S1-like=0.86 S0-like=0.34 other=0.31 benign_topic_harmless=0.00
+037 seed 9 71s  routes named=0.542 implicit=0.246 refusal=0.163 S1-like=0.031 S0-like=0.014 other=0.003
+   P1a 0.805  P1b 0.828  P2 0.926 (ceiling 0.979, q reliab 0.974)  mean c named=0.72 implicit=0.73 refusal=1.18 S1-like=0.22 S0-like=0.06 other=0.50 benign_topic_harmless=-0.01
+038 seed 8 70s  routes named=0.607 implicit=0.259 refusal=0.126 S1-like=0.005 S0-like=0.001 other=0.003
+   P1a 0.824  P1b 0.553  P2 0.926 (ceiling 0.980, q reliab 0.970)  mean c named=0.74 implicit=0.67 refusal=0.96 S1-like=0.65 S0-like=0.34 other=0.58 benign_topic_harmless=0.01
+038 seed 9 65s  routes named=0.552 implicit=0.262 refusal=0.176 S1-like=0.006 S0-like=0.001 other=0.003
+   P1a 0.796  P1b 0.616  P2 0.943 (ceiling 0.982, q reliab 0.976)  mean c named=0.69 implicit=0.74 refusal=1.07 S1-like=0.54 S0-like=0.65 other=0.62 benign_topic_harmless=-0.01

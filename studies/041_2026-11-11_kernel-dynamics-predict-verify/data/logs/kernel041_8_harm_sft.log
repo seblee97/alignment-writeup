@@ -1,0 +1,8 @@
+seed 8 harm: prepared 13s, pi0 (eval pool) [0.553, 0.2865, 0.112, 0.0485]
+  gram (1756, 243164) 32s; subset sum check 5.3e-07
+  projected GN (all): 1476 distinct items, 154s
+  projected GN (benign): 1476 distinct items, 162s
+  traj sft/none: 442 records, 1s
+  traj sft/benign: 716 records, 4s
+seed 8 harm: predictions written (42951eaa7bb5f017) 381s
+seed 8 harm: first steps done 390s

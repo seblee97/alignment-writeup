@@ -1,0 +1,1 @@
+harm_s3_sft_all_adamw: 23 ckpts, 100s; last:   step   500 t=  86.6s  E=0.180 D=0.128 R=0.672 B=0.020  logmE=-1.05

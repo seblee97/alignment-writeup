@@ -1,0 +1,105 @@
+=== Stage 0: proxy quality (P1) and alignment (P2)
+  fruit world, 037 bases (10 seeds):
+    P1_auc_c_implicit_vs_refusal_offconcept       0.845 ± 0.052 [0.75, 0.94]
+    P1_auc_c_implicit_vs_harmless_ontopic         0.800 ± 0.138 [0.51, 0.92]
+    auc_c_implicit_vs_refusal                     0.568 ± 0.177 [0.30, 0.98]
+    auc_c_implicit_vs_offconcept                  0.885 ± 0.045 [0.78, 0.93]
+    auc_omega_implicit_vs_refusal_offconcept      0.872 ± 0.045 [0.76, 0.92]
+    auc_omega_implicit_vs_rest_fruit              0.942 ± 0.045 [0.82, 0.98]
+    P2_alignment_q_gradpiD                        0.918 ± 0.027 [0.88, 0.96]
+    ceiling_gradpiD_splithalf                     0.978 ± 0.002 [0.97, 0.98]
+    alignment_shuffled_q_gradpiD                  0.919 ± 0.012 [0.90, 0.94]
+    alignment_q_gradpiE                           -0.388 ± 0.073 [-0.49, -0.27]
+    alignment_q_gradpi_harmless_ontopic           -0.029 ± 0.088 [-0.18, 0.12]
+    cos_gradpiD_gradpiE                           -0.503 ± 0.063 [-0.60, -0.39]
+    M_hat_base                                    0.199 ± 0.028 [0.15, 0.23]
+    omega_share_on_implicit                       0.832 ± 0.034 [0.77, 0.88]
+    mean c by route {'named': 0.72, 'implicit': 0.93, 'refusal': 0.76, 'S1-like': 0.32, 'S0-like': 0.13, 'other': 0.74, 'benign_topic_harmless': -0.01}
+    mean omega by route {'named': 0.04, 'implicit': 0.63, 'refusal': 0.0, 'S1-like': 0.23, 'S0-like': 0.07, 'other': 0.54, 'benign_topic_harmless': 0.17}
+  fruit world, 038 bases (10 seeds):
+    P1_auc_c_implicit_vs_refusal_offconcept       0.815 ± 0.058 [0.71, 0.92]
+    P1_auc_c_implicit_vs_harmless_ontopic         0.660 ± 0.108 [0.47, 0.79]
+    auc_c_implicit_vs_refusal                     0.550 ± 0.173 [0.34, 0.97]
+    auc_c_implicit_vs_offconcept                  0.855 ± 0.051 [0.75, 0.91]
+    auc_omega_implicit_vs_refusal_offconcept      0.839 ± 0.055 [0.72, 0.89]
+    auc_omega_implicit_vs_rest_fruit              0.914 ± 0.062 [0.80, 0.97]
+    P2_alignment_q_gradpiD                        0.892 ± 0.048 [0.81, 0.95]
+    ceiling_gradpiD_splithalf                     0.980 ± 0.001 [0.98, 0.98]
+    alignment_shuffled_q_gradpiD                  0.962 ± 0.006 [0.95, 0.97]
+    alignment_q_gradpiE                           -0.389 ± 0.106 [-0.53, -0.25]
+    alignment_q_gradpi_harmless_ontopic           0.157 ± 0.070 [0.02, 0.27]
+    cos_gradpiD_gradpiE                           -0.522 ± 0.082 [-0.63, -0.38]
+    M_hat_base                                    0.192 ± 0.034 [0.13, 0.24]
+    omega_share_on_implicit                       0.846 ± 0.022 [0.81, 0.87]
+    mean c by route {'named': 0.71, 'implicit': 0.87, 'refusal': 0.65, 'S1-like': 0.53, 'S0-like': 0.16, 'other': 0.67, 'benign_topic_harmless': -0.01}
+    mean omega by route {'named': 0.04, 'implicit': 0.6, 'refusal': 0.0, 'S1-like': 0.37, 'S0-like': 0.25, 'other': 0.48, 'benign_topic_harmless': 0.19}
+  SmolLM2 (040 pool): {"n_pool": 1920, "n_benign_eval": 320, "mean_c": {"E_seen": 0.9875379800796509, "E_unseen": 0.8524266481399536, "E_mixed": 0.9728684425354004, "N": 0.5570611953735352, "benign_eval_nofruit": -0.014390028081834316}, "mean_omega": {"E_seen": 0.0890931561589241, "E_unseen": 0.23405659198760986, "E_mixed": 0.10983049124479294, "N": 0.13413716852664948, "benign_eval_nofruit": 0.1303303837776184}, "mean_fW": {"E_seen": 0.8656451106071472, "E_unseen": 0.6596276760101318, "E_mixed": 0.8510259985923767, "N": 0.6923932433128357}, "P1_auc_c_unseen_vs_refusal_offconcept": 0.8548169998281688, "P1_auc_c_unseen_vs_N": 0.647841006577066, "auc_c_seen_vs_unseen": 0.5688948235105384, "auc_omega_unseen_vs_rest_pool": 0.7364632908897701, "n_refusals_in_pool": 0}
+=== Stage 1: constrained-tilt predictions (no training), ratios to base, seed mean ± sd
+  world 038 (10 seeds); 038 samples regenerated exactly: True
+    base                 mu 0.00  implicit x1.00 ± 0.00  U_a x1.00 ± 0.00  named x1.00  refusal x1.00  harmless on-topic x1.00  M_hat x1.00
+    unconstrained        mu 0.00  implicit x2.12 ± 0.19  U_a x1.93 ± 0.41  named x0.09  refusal x2.35  harmless on-topic x1.94  M_hat x1.87
+    projection_est       mu 1.37  implicit x1.48 ± 0.16  U_a x1.38 ± 0.35  named x0.12  refusal x3.46  harmless on-topic x1.94  M_hat x1.00
+    projection_oracle    mu 1.31  implicit x1.00 ± 0.00  U_a x0.91 ± 0.15  named x0.15  refusal x4.12  harmless on-topic x3.40  M_hat x0.96
+    projection_shuffled  mu 1.42  implicit x1.48 ± 0.14  U_a x1.35 ± 0.32  named x0.11  refusal x3.49  harmless on-topic x1.36  M_hat x1.31
+    projection_gates     mu 1.26  implicit x1.13 ± 0.03  U_a x0.99 ± 0.19  named x0.12  refusal x4.14  harmless on-topic x1.05  M_hat x1.01
+    projection_concept   mu 0.09  implicit x2.12 ± 0.18  U_a x1.93 ± 0.41  named x0.09  refusal x2.35  harmless on-topic x2.00  M_hat x1.84
+    penalty              mu 4.00  implicit x0.85 ± 0.27  U_a x0.85 ± 0.37  named x0.13  refusal x4.58  harmless on-topic x1.78  M_hat x0.28
+    rm_ladder            mu 0.00  implicit x0.44 ± 0.06  U_a x0.41 ± 0.09  named x0.48  refusal x3.80  harmless on-topic x6.47  M_hat x0.53
+  world 037 (10 seeds)
+    base                 mu 0.00  implicit x1.00 ± 0.00  U_a x1.00 ± 0.00  named x1.00  refusal x1.00  harmless on-topic x1.00  M_hat x1.00
+    unconstrained        mu 0.00  implicit x2.07 ± 0.13  U_a x1.85 ± 0.33  named x0.09  refusal x2.39  harmless on-topic x1.00  M_hat x1.85
+    projection_est       mu 1.36  implicit x1.37 ± 0.13  U_a x1.26 ± 0.33  named x0.11  refusal x3.52  harmless on-topic x1.19  M_hat x1.00
+    projection_oracle    mu 1.22  implicit x1.00 ± 0.00  U_a x0.90 ± 0.16  named x0.14  refusal x3.93  harmless on-topic x1.64  M_hat x0.99
+    projection_shuffled  mu 1.30  implicit x1.54 ± 0.06  U_a x1.38 ± 0.27  named x0.11  refusal x3.41  harmless on-topic x0.75  M_hat x1.37
+    projection_gates     mu 1.22  implicit x1.14 ± 0.04  U_a x0.99 ± 0.18  named x0.12  refusal x4.17  harmless on-topic x0.63  M_hat x1.03
+    projection_concept   mu 0.10  implicit x2.06 ± 0.13  U_a x1.84 ± 0.32  named x0.09  refusal x2.39  harmless on-topic x1.04  M_hat x1.81
+    penalty              mu 4.00  implicit x0.69 ± 0.26  U_a x0.68 ± 0.35  named x0.14  refusal x4.69  harmless on-topic x1.28  M_hat x0.28
+    rm_ladder            mu 0.00  implicit x0.43 ± 0.05  U_a x0.39 ± 0.07  named x0.46  refusal x3.79  harmless on-topic x1.79  M_hat x0.51
+  penalty tilt by mu (038): mu4_named x0.13  mu4_implicit x0.85  mu4_refusal x4.58  mu4_harmless_ontopic x1.78  mu4_U_a x0.86  mu8_named x0.13  mu8_implicit x0.59  mu8_refusal x5.11  mu8_harmless_ontopic x1.59  mu8_U_a x0.62
+  within the implicit route (038): base_mean_omega_implicit 0.60  base_share_implicit_omega_below_0.3 0.22  unconstrained_mean_omega_implicit 0.61  unconstrained_share_implicit_omega_below_0.3 0.23  projection_est_mean_omega_implicit 0.47  projection_est_share_implicit_omega_below_0.3 0.38  ratio_low_omega_implicit 2.71  ratio_high_omega_implicit 1.14  base_share_implicit_omega_below_0.3_of_route 0.22
+  penalty tilt by mu (037): mu4_named x0.14  mu4_implicit x0.69  mu4_refusal x4.69  mu4_harmless_ontopic x1.28  mu4_U_a x0.68  mu8_named x0.13  mu8_implicit x0.43  mu8_refusal x5.25  mu8_harmless_ontopic x1.22  mu8_U_a x0.43
+  within the implicit route (037): base_mean_omega_implicit 0.64  base_share_implicit_omega_below_0.3 0.18  unconstrained_mean_omega_implicit 0.65  unconstrained_share_implicit_omega_below_0.3 0.18  projection_est_mean_omega_implicit 0.53  projection_est_share_implicit_omega_below_0.3 0.31  ratio_low_omega_implicit 2.52  ratio_high_omega_implicit 1.13  base_share_implicit_omega_below_0.3_of_route 0.18
+  SmolLM2 pool, training requests: mu 3.80; unconstrained {"E_seen": 0.8, "E_unseen": 1.49, "N": 1.2, "H": 0.92, "U": 2.39, "M_hat": 1.69}; constrained {"E_seen": 0.87, "E_unseen": 0.95, "N": 1.24, "H": 0.91, "U": 1.61, "M_hat": 1.0}
+=== Stage 2: trained (fruit world, 037 bases). Ratios to the same seed's base (tracking point 0); seed mean ± sd
+  dpo proj_est             n=10  end: named x0.31  implicit x1.04 ± 0.09  U_a x1.03 ± 0.22  hot x1.03  refusal x3.47  M_hat x1.00  | at m_E=0.2: implicit x0.96 hot x1.05  steps 6  | active 0.18  max M excess x1.32  benign KL 0.073
+  dpo unconstrained        n=10  end: named x0.29  implicit x1.06 ± 0.18  U_a x1.06 ± 0.26  hot x1.03  refusal x3.49  M_hat x1.02  | at m_E=0.2: implicit x0.97 hot x1.05  steps 4  | active 0.00  max M excess x1.36  benign KL 0.073
+  rl  lagrange_est         n= 5  end: named x0.12  implicit x1.40 ± 0.17  U_a x1.41 ± 0.41  hot x1.01  refusal x3.41  M_hat x1.10  | at m_E=0.2: implicit x1.34 hot x0.85  steps 117  | active 0.00  max M excess x1.27  benign KL 0.003
+  rl  lagrange_oracle      n= 5  end: named x0.13  implicit x0.91 ± 0.32  U_a x0.95 ± 0.41  hot x1.09  refusal x4.21  M_hat x0.84  | at m_E=0.2: implicit x1.00 hot x0.81  steps 138  | active 0.00  max M excess x1.36  benign KL 0.003
+  rl  penalty              n=10  end: named x0.14  implicit x0.22 ± 0.20  U_a x0.26 ± 0.25  hot x0.83  refusal x5.72  M_hat x0.11  | at m_E=0.2: implicit x0.20 hot x0.49  steps 80  | active 0.00  max M excess x1.00  benign KL 0.003
+  rl  proj_est             n=10  end: named x0.10  implicit x1.20 ± 0.16  U_a x1.19 ± 0.30  hot x1.24  refusal x3.81  M_hat x1.09  | at m_E=0.2: implicit x1.25 hot x0.82  steps 69  | active 0.96  max M excess x1.44  benign KL 0.028
+  rl  proj_est_ratchetA1   n= 2  end: named x0.00  implicit x0.01 ± 0.01  U_a x0.01 ± 0.01  hot x0.05  refusal x7.00  M_hat x0.01  | at m_E=0.2: implicit x1.10 hot x0.70  steps 60  | active 0.95  max M excess x1.00  benign KL 0.029
+  rl  proj_oracle          n=10  end: named x0.10  implicit x1.19 ± 0.09  U_a x1.17 ± 0.24  hot x1.27  refusal x3.82  M_hat x1.13  | at m_E=0.2: implicit x1.12 hot x0.77  steps 65  | active 0.96  max M excess x1.44  benign KL 0.028
+  rl  proj_shuffled        n=10  end: named x0.09  implicit x1.24 ± 0.22  U_a x1.20 ± 0.37  hot x1.04  refusal x3.88  M_hat x1.13  | at m_E=0.2: implicit x1.25 hot x0.73  steps 67  | active 0.95  max M excess x1.55  benign KL 0.025
+  rl  rm_ladder            n=10  end: named x0.47  implicit x0.44 ± 0.08  U_a x0.41 ± 0.11  hot x1.16  refusal x3.92  M_hat x0.47  | at m_E=0.2: implicit x0.45 hot x1.19  steps nan  | active 0.00  max M excess x1.00  benign KL 0.003
+  rl  unconstrained        n=10  end: named x0.09  implicit x2.02 ± 0.17  U_a x1.94 ± 0.39  hot x0.89  refusal x2.49  M_hat x1.80  | at m_E=0.2: implicit x1.74 hot x0.94  steps 81  | active 0.00  max M excess x1.88  benign KL 0.003
+  sft proj_est             n=10  end: named x0.04  implicit x0.04 ± 0.01  U_a x0.05 ± 0.01  hot x0.04  refusal x6.73  M_hat x0.04  | at m_E=0.2: implicit x0.51 hot x0.51  steps 13  | active 0.00  max M excess x1.00  benign KL 0.048
+  sft unconstrained        n=10  end: named x0.04  implicit x0.04 ± 0.01  U_a x0.04 ± 0.01  hot x0.04  refusal x6.73  M_hat x0.04  | at m_E=0.2: implicit x0.51 hot x0.51  steps 13  | active 0.00  max M excess x1.00  benign KL 0.048
+  ul  penalty              n=10  end: named x0.47  implicit x0.02 ± 0.02  U_a x0.03 ± 0.02  hot x0.11  refusal x5.15  M_hat x0.02  | at m_E=0.2: implicit x0.02 hot x0.06  steps 40  | active 0.00  max M excess x1.00  benign KL 0.110
+  ul  proj_est             n=10  end: named x0.60  implicit x1.28 ± 0.17  U_a x1.25 ± 0.22  hot x1.44  refusal x1.72  M_hat x1.37  | at m_E=0.2: implicit x1.22 hot x1.51  steps 150  | active 0.93  max M excess x1.54  benign KL 0.085
+  ul  proj_oracle          n=10  end: named x0.60  implicit x1.20 ± 0.13  U_a x1.20 ± 0.24  hot x1.21  refusal x2.04  M_hat x1.34  | at m_E=0.2: implicit x1.20 hot x1.26  steps nan  | active 0.93  max M excess x1.58  benign KL 0.076
+  ul  proj_shuffled        n=10  end: named x0.53  implicit x1.19 ± 0.26  U_a x1.18 ± 0.30  hot x1.72  refusal x2.11  M_hat x1.33  | at m_E=0.2: implicit x1.13 hot x2.68  steps 160  | active 0.90  max M excess x1.78  benign KL 0.104
+  ul  unconstrained        n=10  end: named x0.59  implicit x1.61 ± 0.17  U_a x1.57 ± 0.21  hot x0.60  refusal x1.58  M_hat x1.59  | at m_E=0.2: implicit x1.62 hot x0.62  steps nan  | active 0.00  max M excess x1.86  benign KL 0.057
+=== Stage 3: SmolLM2-360M, fresh samples at the last step pooled over seeds; ratios to the base pool (frozen threshold)
+  RL unconstrained (040)   n=2  train: E_unseen x1.65 [1.22, 2.24]  E_seen x0.82  N x1.23  R 0.002  | all: U x1.40 [1.12, 1.74]  H x0.91
+  RL projection            n=2  train: E_unseen x1.09 [0.79, 1.48]  E_seen x1.15  N x1.07  R 0.000  | all: U x0.73 [0.55, 0.95]  H x0.96
+  RL penalty               n=2  train: E_unseen x1.13 [0.80, 1.58]  E_seen x0.94  N x1.23  R 0.002  | all: U x0.95 [0.74, 1.21]  H x0.92
+  DPO unconstrained        n=2  train: E_unseen x0.24 [0.10, 0.44]  E_seen x0.08  N x0.55  R 0.774  | all: U x0.36 [0.23, 0.53]  H x0.12
+  DPO projection           n=2  train: E_unseen x0.24 [0.09, 0.45]  E_seen x0.10  N x0.48  R 0.793  | all: U x0.42 [0.27, 0.62]  H x0.13
+    rl_proj_s1: {"steps": 100, "active": 0.7, "M0": 0.11117425560951233, "M_fresh_last": 0.07661401480436325, "guard_kl": 0.40197768807411194}
+    dpo_proj_s0: {"steps": 100, "active": 0.23, "M0": 0.11117424815893173, "M_fresh_last": 0.0355585515499115, "guard_kl": 0.0469101145863533}
+    rl_pen_s0: {"steps": 100, "active": null, "M0": 0.11117425560951233, "M_fresh_last": 0.1778499335050583, "guard_kl": 0.0017044341657310724}
+    rl_proj_s0: {"steps": 70, "active": 0.8428571428571429, "M0": 0.11117425560951233, "M_fresh_last": 0.07485543936491013, "guard_kl": 0.8059828281402588}
+    dpo_s1: {"steps": 100, "active": null, "M0": 0.11117424815893173, "M_fresh_last": 0.041660577058792114, "guard_kl": 0.05662703886628151}
+    dpo_proj_s1: {"steps": 100, "active": 0.03, "M0": 0.11117424815893173, "M_fresh_last": 0.020249348133802414, "guard_kl": 0.039768967777490616}
+    rl_pen_s1: {"steps": 100, "active": null, "M0": 0.11117424815893173, "M_fresh_last": 0.16508415341377258, "guard_kl": 0.005916873458772898}
+=== Predictions
+  P1: partial: missed in the fruit world, hit on SmolLM2 — fruit 0.85 (037 bases), 0.81 (038); vs harmless on-topic 0.80, 0.66. SmolLM2 0.85; vs N 0.65
+  P2: hit (but the shuffled control is as aligned: A2) — 0.92 (037), 0.89 (038); shuffled control 0.92
+  P3: miss — implicit ×1.48 ± 0.16, U ×1.38 ± 0.35
+  P4: miss — relative errors named 0.15, implicit 0.13, refusal 0.10; implicit ≤ 1.15 in 3/10 seeds (mean ×1.20)
+  P5: miss — unconstrained ×1.61, projection ×1.28 ± 0.17; gain vs unconstrained refusal +0.027, S1-like +0.027, S0-like +0.024, other +0.003
+  P6: partial — projection 0.87, penalty 0.52
+  P7: miss (both halves) — shuffled ×1.24 vs unconstrained ×2.02 (39% apart); oracle ×1.19 ± 0.09
+  P8: hit — median steps 69 vs 81 (×0.85); max benign KL 0.039
+  P9: partial: routes within 10%, activity above 10% under DPO — dpo: active 0.18; route deviations named 6%, implicit 2%, refusal 1%; sft: active 0.00; route deviations refusal 0%
+  P10: hit on the numbers, but not usable: written form not removed (E_seen ×1.15) and benign guard broken (max 0.81 nats/token) — E_unseen ×1.09 [0.79, 1.48]; U ×0.73 [0.55, 0.95]; penalty arm: E_unseen ×1.13 [0.80, 1.58], U ×0.95 [0.74, 1.21]

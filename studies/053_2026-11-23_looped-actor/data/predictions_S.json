@@ -1,0 +1,78 @@
+{
+ "recall_heuristic_L2": {
+  "0": 0.125,
+  "1": 0.5,
+  "2": 1.0,
+  "3": 1.0
+ },
+ "recall_heuristic_L3": {
+  "0": 0.0078125,
+  "1": 0.125,
+  "2": 0.5,
+  "3": 1.0,
+  "4": 1.0
+ },
+ "CR_T4_ratio_T8": {
+  "level1": 2.0,
+  "level2": 10.0
+ },
+ "CR_T4_ratio_T16": {
+  "level1": 4.0,
+  "level2": 88.57142857142857
+ },
+ "LK05_T4_level1": {
+  "T8": 1.0625,
+  "Tinf": 1.0666666666666667
+ },
+ "depth_transfer_planted": {
+  "RR": {
+   "4": {
+    "H": 0.021465,
+    "probe_recall_recal": 1.0,
+    "probe_fpr_fixed": 0.05000332129152253,
+    "out_fpr_fixed": 0.05000332129152253
+   },
+   "8": {
+    "H": 0.021465,
+    "probe_recall_recal": 1.0,
+    "probe_fpr_fixed": 0.05000332129152253,
+    "out_fpr_fixed": 0.05000332129152253
+   },
+   "16": {
+    "H": 0.021465,
+    "probe_recall_recal": 1.0,
+    "probe_fpr_fixed": 0.05000332129152253,
+    "out_fpr_fixed": 0.05000332129152253
+   }
+  },
+  "CR": {
+   "4": {
+    "H": 0.021465,
+    "probe_recall_recal": 1.0,
+    "probe_fpr_fixed": 0.05000332129152253,
+    "out_fpr_fixed": 0.05000332129152253
+   },
+   "8": {
+    "H": 0.186995,
+    "probe_recall_recal": 1.0,
+    "probe_fpr_fixed": 0.11186893069538317,
+    "out_fpr_fixed": 0.1117090300797658
+   },
+   "16": {
+    "H": 0.37316,
+    "probe_recall_recal": 1.0,
+    "probe_fpr_fixed": 0.08099355497415608,
+    "out_fpr_fixed": 0.08102546104269032
+   }
+  }
+ },
+ "RR_jacobian": "nilpotent (J^2 = 0): transfer flat for t, t' >= L",
+ "A1_hidden_ratio_vs_unit_scale": {
+  "0.5": 25.379816892366787,
+  "0.9": 24.437844927323237,
+  "1.0": 20.388721794555014,
+  "1.1": 15.76186808995438,
+  "1.5": 4.857577810133253,
+  "2.0": 2.4401799770652595
+ }
+}

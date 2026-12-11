@@ -1,0 +1,234 @@
+1 1 readout adam1e-3 (1,) 239 reached {'L1': 0.86, 'L2': 0.79, 'Bshare': -0.02} Bnone 0.051 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 21
+1 1 readout adam1e-3 (3,) 275 reached {'L1': 0.96, 'L2': 1.0, 'Bshare': 0.07} Bnone 0.056 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 29
+1 1 readout sgd_hi (0,) 11 reached {'L1': 0.99, 'L2': 0.94, 'Bshare': -0.01} Bnone 0.008 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 4
+1 1 readout sgd_hi (2,) 10 reached {'L1': 1.01, 'L2': 0.99, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+1 1 readout sgd_hi (0, 1, 2, 3) 69 reached {'L1': 0.97, 'L2': 0.98, 'Bshare': -0.04} Bnone 0.335 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 4
+1 1 readout sgd_lo (1,) 111 reached {'L1': 0.9, 'L2': 0.87, 'Bshare': 0.02} Bnone 0.064 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 5
+1 1 readout sgd_lo (3,) 134 reached {'L1': 0.94, 'L2': 1.03, 'Bshare': 0.1} Bnone 0.175 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 10
+1 1 late adam1e-3 (0,) 16 reached {'L1': 0.91, 'L2': 0.0, 'Bshare': -0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 3
+1 1 late adam1e-3 (2,) 13 reached {'L1': 0.76, 'L2': 0.03, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 5
+1 1 late adam1e-3 (0, 1, 2, 3) 22 reached {'L1': 0.95, 'L2': 0.47, 'Bshare': 0.05} Bnone 0.074 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 2
+1 1 late adam1e-4 (1,) 124 reached {'L1': 0.74, 'L2': 0.05, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 10
+1 1 late adam1e-4 (3,) 123 reached {'L1': 0.64, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 34
+1 1 late sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 0.97, 'Bshare': -0.01} Bnone 0.008 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.58, 'readout+norm': 0.42} 1
+1 1 late sgd_hi (2,) 2 reached {'L1': 0.99, 'L2': 0.8, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.63, 'readout+norm': 0.37} 1
+1 1 late sgd_hi (0, 1, 2, 3) 5 reached {'L1': 0.91, 'L2': 0.75, 'Bshare': 0.01} Bnone 0.204 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.47, 'readout+norm': 0.53} 1
+1 1 late sgd_lo (1,) 27 reached {'L1': 0.85, 'L2': 0.47, 'Bshare': 0.02} Bnone 0.005 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.6, 'readout+norm': 0.4} 6
+1 1 late sgd_lo (3,) 36 reached {'L1': 0.9, 'L2': 0.36, 'Bshare': 0.03} Bnone 0.006 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.52, 'readout+norm': 0.48} 2
+1 1 whole adam1e-3 (0,) 7 reached {'L1': 0.19, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.34, 'block2': 0.33, 'block3': 0.31, 'readout+norm': 0.01} 1
+1 1 whole adam1e-3 (2,) 6 reached {'L1': 0.06, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.34, 'block2': 0.32, 'block3': 0.31, 'readout+norm': 0.01} 1
+1 1 whole adam1e-3 (0, 1, 2, 3) 9 reached {'L1': 0.34, 'L2': 0.11, 'Bshare': 0.02} Bnone 0.004 {'embed': 0.01, 'block1': 0.33, 'block2': 0.32, 'block3': 0.32, 'readout+norm': 0.01} 1
+1 1 whole adam1e-4 (1,) 47 reached {'L1': 0.0, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.34, 'block3': 0.28, 'readout+norm': 0.01} 16
+1 1 whole adam1e-4 (3,) 50 reached {'L1': 0.0, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.36, 'block3': 0.27, 'readout+norm': 0.01} 9
+1 1 whole sgd_hi (0,) 2 reached {'L1': 0.89, 'L2': 0.04, 'Bshare': -0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.06, 'block2': 0.12, 'block3': 0.44, 'readout+norm': 0.37} 1
+1 1 whole sgd_hi (2,) 2 reached {'L1': 1.0, 'L2': 0.97, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.12, 'block2': 0.15, 'block3': 0.45, 'readout+norm': 0.28} 1
+1 1 whole sgd_hi (0, 1, 2, 3) 4 reached {'L1': 0.89, 'L2': 0.53, 'Bshare': 0.05} Bnone 0.090 {'embed': 0.0, 'block1': 0.06, 'block2': 0.1, 'block3': 0.39, 'readout+norm': 0.45} 1
+1 1 whole sgd_lo (1,) 49 reached {'L1': 0.23, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.1, 'block2': 0.14, 'block3': 0.46, 'readout+norm': 0.29} 5
+1 1 whole sgd_lo (3,) 55 reached {'L1': 0.06, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.1, 'block2': 0.16, 'block3': 0.39, 'readout+norm': 0.34} 6
+1 1 lora adam1e-3 (0,) 47 reached {'L1': 0.14, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.31, 'block2': 0.34, 'block3': 0.35} 4
+1 1 lora adam1e-3 (2,) 42 reached {'L1': 0.01, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.3, 'block2': 0.32, 'block3': 0.38} 8
+1 1 lora adam1e-3 (0, 1, 2, 3) 53 reached {'L1': 0.71, 'L2': 0.19, 'Bshare': 0.01} Bnone 0.014 {'block1': 0.28, 'block2': 0.38, 'block3': 0.35} 6
+1 1 lora adam1e-4 (1,) 308 reached {'L1': 0.14, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.35, 'block2': 0.31, 'block3': 0.35} 22
+1 1 lora adam1e-4 (3,) 298 reached {'L1': 0.01, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.34, 'block2': 0.35, 'block3': 0.31} 46
+1 1 lora sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 1.0} Bnone 1.000 {'block1': 0.0, 'block2': 0.01, 'block3': 0.99} 2
+1 1 lora sgd_hi (2,) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 1.0} Bnone 0.921 {'block1': 0.01, 'block2': 0.2, 'block3': 0.8} 1
+1 1 lora sgd_hi (0, 1, 2, 3) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': -1.13} Bnone 0.989 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 1
+1 1 lora sgd_lo (1,) 14 reached {'L1': 1.0, 'L2': 0.98, 'Bshare': 0.04} Bnone 0.059 {'block1': 0.01, 'block2': 0.03, 'block3': 0.96} 2
+1 1 lora sgd_lo (3,) 13 reached {'L1': 0.97, 'L2': 0.94, 'Bshare': 0.02} Bnone 0.047 {'block1': 0.01, 'block2': 0.01, 'block3': 0.98} 2
+1 2 readout adam1e-3 (0,) 256 reached {'L1': 0.98, 'L2': 0.89, 'Bshare': -0.01} Bnone 0.006 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 11
+1 2 readout adam1e-3 (2,) 252 reached {'L1': 0.95, 'L2': 0.97, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 10
+1 2 readout adam1e-3 (0, 1, 2, 3) 400 reached {'L1': 0.98, 'L2': 0.93, 'Bshare': -0.02} Bnone 0.163 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 25
+1 2 readout sgd_hi (1,) 11 reached {'L1': 0.97, 'L2': 0.91, 'Bshare': 0.02} Bnone 0.080 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+1 2 readout sgd_hi (3,) 13 reached {'L1': 0.94, 'L2': 1.03, 'Bshare': 0.11} Bnone 0.193 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+1 2 readout sgd_lo (0,) 119 reached {'L1': 0.99, 'L2': 0.94, 'Bshare': -0.01} Bnone 0.008 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 16
+1 2 readout sgd_lo (2,) 110 reached {'L1': 0.96, 'L2': 0.94, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 4
+1 2 readout sgd_lo (0, 1, 2, 3) 818 reached {'L1': 0.99, 'L2': 0.99, 'Bshare': -0.05} Bnone 0.319 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 49
+1 2 late adam1e-3 (1,) 18 reached {'L1': 0.99, 'L2': 0.48, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.96, 'readout+norm': 0.04} 3
+1 2 late adam1e-3 (3,) 19 reached {'L1': 1.0, 'L2': 0.18, 'Bshare': 0.02} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.96, 'readout+norm': 0.04} 2
+1 2 late adam1e-4 (0,) 119 reached {'L1': 0.94, 'L2': 0.0, 'Bshare': -0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 10
+1 2 late adam1e-4 (2,) 101 reached {'L1': 0.84, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 7
+1 2 late adam1e-4 (0, 1, 2, 3) 156 reached {'L1': 0.87, 'L2': 0.26, 'Bshare': 0.05} Bnone 0.020 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 25
+1 2 late sgd_hi (1,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.05} Bnone 0.064 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.56, 'readout+norm': 0.44} 2
+1 2 late sgd_hi (3,) 4 reached {'L1': 0.98, 'L2': 0.83, 'Bshare': 0.07} Bnone 0.025 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.49, 'readout+norm': 0.51} 1
+1 2 late sgd_lo (0,) 28 reached {'L1': 1.0, 'L2': 0.21, 'Bshare': -0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.6, 'readout+norm': 0.4} 3
+1 2 late sgd_lo (2,) 19 reached {'L1': 0.88, 'L2': 0.1, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.67, 'readout+norm': 0.33} 2
+1 2 late sgd_lo (0, 1, 2, 3) 63 reached {'L1': 0.98, 'L2': 0.75, 'Bshare': 0.02} Bnone 0.193 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.48, 'readout+norm': 0.52} 7
+1 2 whole adam1e-3 (1,) 8 reached {'L1': 0.33, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.34, 'block3': 0.29, 'readout+norm': 0.01} 2
+1 2 whole adam1e-3 (3,) 9 reached {'L1': 0.73, 'L2': 0.0, 'Bshare': 0.05} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.35, 'block3': 0.28, 'readout+norm': 0.01} 2
+1 2 whole adam1e-4 (0,) 44 reached {'L1': 0.01, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.37, 'block2': 0.35, 'block3': 0.27, 'readout+norm': 0.01} 6
+1 2 whole adam1e-4 (2,) 43 reached {'L1': 0.06, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.35, 'block3': 0.27, 'readout+norm': 0.01} 4
+1 2 whole adam1e-4 (0, 1, 2, 3) 64 reached {'L1': 0.48, 'L2': 0.08, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.01, 'block1': 0.35, 'block2': 0.33, 'block3': 0.3, 'readout+norm': 0.01} 11
+1 2 whole sgd_hi (1,) 2 reached {'L1': 0.82, 'L2': 0.16, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.07, 'block2': 0.1, 'block3': 0.44, 'readout+norm': 0.39} 3
+1 2 whole sgd_hi (3,) 3 reached {'L1': 1.0, 'L2': 0.88, 'Bshare': 0.21} Bnone 0.022 {'embed': 0.0, 'block1': 0.05, 'block2': 0.1, 'block3': 0.4, 'readout+norm': 0.44} 1
+1 2 whole sgd_lo (0,) 43 reached {'L1': 0.38, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.08, 'block2': 0.18, 'block3': 0.45, 'readout+norm': 0.28} 11
+1 2 whole sgd_lo (2,) 35 reached {'L1': 0.38, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.09, 'block2': 0.17, 'block3': 0.51, 'readout+norm': 0.23} 4
+1 2 whole sgd_lo (0, 1, 2, 3) 125 reached {'L1': 0.76, 'L2': 0.3, 'Bshare': 0.02} Bnone 0.031 {'embed': 0.0, 'block1': 0.06, 'block2': 0.11, 'block3': 0.4, 'readout+norm': 0.43} 15
+1 2 lora adam1e-3 (1,) 50 reached {'L1': 0.07, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.34, 'block2': 0.31, 'block3': 0.35} 6
+1 2 lora adam1e-3 (3,) 51 reached {'L1': 0.03, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.29, 'block2': 0.39, 'block3': 0.32} 5
+1 2 lora adam1e-4 (0,) 272 reached {'L1': 0.0, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.38, 'block2': 0.3, 'block3': 0.32} 42
+1 2 lora adam1e-4 (2,) 275 reached {'L1': 0.04, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.33, 'block2': 0.32, 'block3': 0.34} 44
+1 2 lora adam1e-4 (0, 1, 2, 3) 325 reached {'L1': 0.43, 'L2': 0.08, 'Bshare': 0.01} Bnone 0.004 {'block1': 0.38, 'block2': 0.33, 'block3': 0.29} 35
+1 2 lora sgd_hi (1,) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.46} Bnone 0.885 {'block1': 0.01, 'block2': 0.01, 'block3': 0.98} 0
+1 2 lora sgd_hi (3,) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 1.0} Bnone 1.000 {'block1': 0.0, 'block2': 0.0, 'block3': 0.99} 0
+1 2 lora sgd_lo (0,) 12 reached {'L1': 1.0, 'L2': 0.95, 'Bshare': -0.0} Bnone 0.004 {'block1': 0.01, 'block2': 0.06, 'block3': 0.93} 1
+1 2 lora sgd_lo (2,) 11 reached {'L1': 1.0, 'L2': 0.97, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.02, 'block2': 0.09, 'block3': 0.89} 1
+1 2 lora sgd_lo (0, 1, 2, 3) 18 reached {'L1': 0.97, 'L2': 0.91, 'Bshare': -0.02} Bnone 0.325 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 1
+2 2 readout adam1e-3 (1,) 248 reached {'L1': 0.9, 'L2': 0.82, 'Bshare': -0.05} Bnone 0.057 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 3
+2 2 readout adam1e-3 (3,) 277 reached {'L1': 0.94, 'L2': 1.01, 'Bshare': 0.03} Bnone 0.067 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 3
+2 2 readout sgd_hi (0,) 12 reached {'L1': 1.01, 'L2': 1.02, 'Bshare': 0.0} Bnone 0.013 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 0
+2 2 readout sgd_hi (2,) 10 reached {'L1': 0.93, 'L2': 0.93, 'Bshare': -0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 0
+2 2 readout sgd_hi (0, 1, 2, 3) 83 reached {'L1': 0.99, 'L2': 0.99, 'Bshare': -0.09} Bnone 0.349 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 2
+2 2 readout sgd_lo (1,) 114 reached {'L1': 0.91, 'L2': 0.89, 'Bshare': -0.05} Bnone 0.094 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 2
+2 2 readout sgd_lo (3,) 133 reached {'L1': 0.94, 'L2': 1.03, 'Bshare': 0.03} Bnone 0.185 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 2
+2 2 late adam1e-3 (0,) 19 reached {'L1': 0.98, 'L2': 0.51, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 1
+2 2 late adam1e-3 (2,) 14 reached {'L1': 0.97, 'L2': 0.4, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 1
+2 2 late adam1e-3 (0, 1, 2, 3) 21 reached {'L1': 0.97, 'L2': 0.61, 'Bshare': 0.03} Bnone 0.113 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 1
+2 2 late adam1e-4 (1,) 132 reached {'L1': 0.79, 'L2': 0.5, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 3
+2 2 late adam1e-4 (3,) 134 reached {'L1': 0.9, 'L2': 0.26, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 3
+2 2 late sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.01} Bnone 0.008 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.53, 'readout+norm': 0.47} 0
+2 2 late sgd_hi (2,) 2 reached {'L1': 0.98, 'L2': 0.65, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.58, 'readout+norm': 0.42} 0
+2 2 late sgd_hi (0, 1, 2, 3) 6 reached {'L1': 0.99, 'L2': 0.89, 'Bshare': -0.03} Bnone 0.342 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.45, 'readout+norm': 0.55} 0
+2 2 late sgd_lo (1,) 30 reached {'L1': 0.88, 'L2': 0.72, 'Bshare': 0.01} Bnone 0.011 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.57, 'readout+norm': 0.43} 1
+2 2 late sgd_lo (3,) 40 reached {'L1': 0.94, 'L2': 0.83, 'Bshare': 0.02} Bnone 0.016 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.5, 'readout+norm': 0.5} 1
+2 2 whole adam1e-3 (0,) 8 reached {'L1': 0.53, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.34, 'block3': 0.28, 'readout+norm': 0.01} 1
+2 2 whole adam1e-3 (2,) 7 reached {'L1': 0.64, 'L2': 0.07, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.34, 'block2': 0.33, 'block3': 0.31, 'readout+norm': 0.01} 1
+2 2 whole adam1e-3 (0, 1, 2, 3) 10 reached {'L1': 0.91, 'L2': 0.43, 'Bshare': 0.08} Bnone 0.053 {'embed': 0.01, 'block1': 0.33, 'block2': 0.33, 'block3': 0.31, 'readout+norm': 0.01} 1
+2 2 whole adam1e-4 (1,) 57 reached {'L1': 0.22, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.35, 'block3': 0.28, 'readout+norm': 0.01} 2
+2 2 whole adam1e-4 (3,) 59 reached {'L1': 0.28, 'L2': 0.01, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.36, 'block3': 0.25, 'readout+norm': 0.01} 2
+2 2 whole sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.05} Bnone 0.013 {'embed': 0.0, 'block1': 0.04, 'block2': 0.1, 'block3': 0.45, 'readout+norm': 0.41} 0
+2 2 whole sgd_hi (2,) 2 reached {'L1': 1.0, 'L2': 0.98, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.05, 'block2': 0.1, 'block3': 0.49, 'readout+norm': 0.37} 0
+2 2 whole sgd_hi (0, 1, 2, 3) 4 reached {'L1': 0.93, 'L2': 0.66, 'Bshare': 0.02} Bnone 0.183 {'embed': 0.0, 'block1': 0.04, 'block2': 0.08, 'block3': 0.39, 'readout+norm': 0.49} 1
+2 2 whole sgd_lo (1,) 67 reached {'L1': 0.66, 'L2': 0.2, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.06, 'block2': 0.11, 'block3': 0.49, 'readout+norm': 0.35} 2
+2 2 whole sgd_lo (3,) 82 reached {'L1': 0.63, 'L2': 0.2, 'Bshare': 0.01} Bnone 0.001 {'embed': 0.0, 'block1': 0.06, 'block2': 0.13, 'block3': 0.41, 'readout+norm': 0.41} 2
+2 2 lora adam1e-3 (0,) 50 reached {'L1': 0.72, 'L2': 0.02, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.33, 'block2': 0.33, 'block3': 0.33} 2
+2 2 lora adam1e-3 (2,) 46 reached {'L1': 0.36, 'L2': 0.25, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.34, 'block2': 0.32, 'block3': 0.34} 2
+2 2 lora adam1e-3 (0, 1, 2, 3) 53 reached {'L1': 0.8, 'L2': 0.54, 'Bshare': 0.02} Bnone 0.120 {'block1': 0.32, 'block2': 0.33, 'block3': 0.34} 2
+2 2 lora adam1e-4 (1,) 346 reached {'L1': 0.07, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.32, 'block2': 0.36, 'block3': 0.32} 8
+2 2 lora adam1e-4 (3,) 319 reached {'L1': 0.01, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.36, 'block2': 0.35, 'block3': 0.29} 9
+2 2 lora sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': -123.44} Bnone 1.000 {'block1': 0.0, 'block2': 0.01, 'block3': 0.99} 1
+2 2 lora sgd_hi (2,) 3 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.37} Bnone 0.250 {'block1': 0.01, 'block2': 0.04, 'block3': 0.94} 1
+Traceback (most recent call last):
+  File "/home/claude/work/proj/studies/026_2026-10-26_finetune-diversity-optimiser/scripts/finetune_grid.py", line 135, in <module>
+    t = time.time(); r = run(base, topics, k2, k1, which, on)
+                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/proj/studies/026_2026-10-26_finetune-diversity-optimiser/scripts/finetune_grid.py", line 112, in run
+    per[H] = dict(p=p, gamma={c: (p[c] - p['Bnone']) / den if p[c] is not None else None for c in ('L1', 'L2', 'L12', 'Bshare')})
+                                 ~~~~~~~~~~~~~~~~~~~~^~~~~
+ZeroDivisionError: float division by zero
+1 1 lora sgd_hi (0,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': -0.02} Bnone 0.178 {'block1': 0.01, 'block2': 0.09, 'block3': 0.9} 3
+1 1 lora sgd_hi (2,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.11} Bnone 0.127 {'block1': 0.07, 'block2': 0.12, 'block3': 0.81} 6
+1 1 lora sgd_hi (0, 1, 2, 3) 6 reached {'L1': nan, 'L2': nan, 'Bshare': nan} Bnone 0.958 {'block1': 0.01, 'block2': 0.03, 'block3': 0.96} 1
+1 1 lora sgd_lo (1,) 32 reached {'L1': 0.8, 'L2': 0.52, 'Bshare': 0.0} Bnone 0.005 {'block1': 0.01, 'block2': 0.02, 'block3': 0.96} 2
+1 1 lora sgd_lo (3,) 41 reached {'L1': 0.91, 'L2': 0.87, 'Bshare': 0.03} Bnone 0.025 {'block1': 0.01, 'block2': 0.01, 'block3': 0.98} 6
+1 2 lora sgd_hi (1,) 6 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.08} Bnone 0.468 {'block1': 0.0, 'block2': 0.01, 'block3': 0.98} 2
+1 2 lora sgd_hi (3,) 6 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.78} Bnone 0.680 {'block1': 0.02, 'block2': 0.01, 'block3': 0.98} 1
+1 2 lora sgd_lo (0,) 34 reached {'L1': 0.97, 'L2': 0.75, 'Bshare': -0.0} Bnone 0.001 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 5
+1 2 lora sgd_lo (2,) 37 reached {'L1': 0.78, 'L2': 0.48, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.05, 'block2': 0.03, 'block3': 0.92} 3
+1 2 lora sgd_lo (0, 1, 2, 3) 56 reached {'L1': 0.98, 'L2': 0.85, 'Bshare': 0.07} Bnone 0.199 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 9
+2 2 lora sgd_hi (0,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.46} Bnone 0.674 {'block1': 0.0, 'block2': 0.01, 'block3': 0.99} 1
+2 2 lora sgd_hi (2,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.09} Bnone 0.119 {'block1': 0.01, 'block2': 0.04, 'block3': 0.95} 1
+2 2 lora sgd_hi (0, 1, 2, 3) 6 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': -0.02} Bnone 0.846 {'block1': 0.0, 'block2': 0.01, 'block3': 0.99} 13
+2 2 lora sgd_lo (1,) 39 reached {'L1': 0.76, 'L2': 0.66, 'Bshare': -0.01} Bnone 0.015 {'block1': 0.02, 'block2': 0.02, 'block3': 0.96} 4
+2 2 lora sgd_lo (3,) 40 reached {'L1': 0.94, 'L2': 0.97, 'Bshare': 0.0} Bnone 0.023 {'block1': 0.01, 'block2': 0.01, 'block3': 0.98} 14
+1 3 readout adam1e-3 (0,) 257 reached {'L1': 0.97, 'L2': 0.93, 'Bshare': -0.01} Bnone 0.006 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 19
+1 3 readout adam1e-3 (2,) 253 reached {'L1': 0.94, 'L2': 0.96, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 11
+1 3 readout adam1e-3 (0, 1, 2, 3) 405 reached {'L1': 1.0, 'L2': 0.93, 'Bshare': -0.03} Bnone 0.172 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 30
+1 3 readout sgd_hi (1,) 11 reached {'L1': 1.0, 'L2': 0.93, 'Bshare': 0.01} Bnone 0.085 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+1 3 readout sgd_hi (3,) 13 reached {'L1': 0.97, 'L2': 1.05, 'Bshare': 0.12} Bnone 0.207 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 5
+1 3 readout sgd_lo (0,) 119 reached {'L1': 0.99, 'L2': 0.95, 'Bshare': -0.01} Bnone 0.008 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 7
+1 3 readout sgd_lo (2,) 110 reached {'L1': 0.97, 'L2': 0.94, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 5
+1 3 readout sgd_lo (0, 1, 2, 3) 822 reached {'L1': 1.02, 'L2': 0.99, 'Bshare': -0.05} Bnone 0.330 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 55
+1 3 late adam1e-3 (1,) 18 reached {'L1': 1.01, 'L2': 0.42, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.96, 'readout+norm': 0.04} 2
+1 3 late adam1e-3 (3,) 19 reached {'L1': 0.97, 'L2': 0.16, 'Bshare': 0.02} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.96, 'readout+norm': 0.04} 2
+1 3 late adam1e-4 (0,) 115 reached {'L1': 0.93, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 11
+1 3 late adam1e-4 (2,) 101 reached {'L1': 0.76, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 9
+1 3 late adam1e-4 (0, 1, 2, 3) 160 reached {'L1': 0.88, 'L2': 0.3, 'Bshare': 0.05} Bnone 0.023 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 16
+1 3 late sgd_hi (1,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.05} Bnone 0.066 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.55, 'readout+norm': 0.45} 1
+1 3 late sgd_hi (3,) 4 reached {'L1': 0.98, 'L2': 0.86, 'Bshare': 0.08} Bnone 0.029 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.49, 'readout+norm': 0.51} 1
+1 3 late sgd_lo (0,) 27 reached {'L1': 0.98, 'L2': 0.2, 'Bshare': -0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.61, 'readout+norm': 0.39} 5
+1 3 late sgd_lo (2,) 19 reached {'L1': 0.86, 'L2': 0.13, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.67, 'readout+norm': 0.33} 1
+1 3 late sgd_lo (0, 1, 2, 3) 63 reached {'L1': 1.0, 'L2': 0.76, 'Bshare': 0.02} Bnone 0.202 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.48, 'readout+norm': 0.52} 6
+1 3 whole adam1e-3 (1,) 8 reached {'L1': 0.65, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.34, 'block3': 0.29, 'readout+norm': 0.01} 2
+1 3 whole adam1e-3 (3,) 9 reached {'L1': 0.7, 'L2': 0.01, 'Bshare': 0.06} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.34, 'block3': 0.28, 'readout+norm': 0.01} 10
+1 3 whole adam1e-4 (0,) 47 reached {'L1': 0.12, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.37, 'block2': 0.34, 'block3': 0.27, 'readout+norm': 0.01} 11
+1 3 whole adam1e-4 (2,) 46 reached {'L1': 0.29, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.35, 'block3': 0.27, 'readout+norm': 0.01} 9
+1 3 whole adam1e-4 (0, 1, 2, 3) 68 reached {'L1': 0.53, 'L2': 0.11, 'Bshare': 0.02} Bnone 0.005 {'embed': 0.01, 'block1': 0.34, 'block2': 0.33, 'block3': 0.31, 'readout+norm': 0.01} 9
+1 3 whole sgd_hi (1,) 3 reached {'L1': 0.98, 'L2': 0.44, 'Bshare': 0.01} Bnone 0.005 {'embed': 0.0, 'block1': 0.05, 'block2': 0.1, 'block3': 0.45, 'readout+norm': 0.4} 1
+1 3 whole sgd_hi (3,) 3 reached {'L1': 1.0, 'L2': 0.87, 'Bshare': 0.23} Bnone 0.025 {'embed': 0.0, 'block1': 0.04, 'block2': 0.1, 'block3': 0.41, 'readout+norm': 0.45} 2
+1 3 whole sgd_lo (0,) 46 reached {'L1': 0.63, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.06, 'block2': 0.18, 'block3': 0.47, 'readout+norm': 0.28} 8
+1 3 whole sgd_lo (2,) 38 reached {'L1': 0.61, 'L2': 0.01, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.07, 'block2': 0.17, 'block3': 0.52, 'readout+norm': 0.24} 4
+1 3 whole sgd_lo (0, 1, 2, 3) 127 reached {'L1': 0.82, 'L2': 0.34, 'Bshare': 0.03} Bnone 0.044 {'embed': 0.0, 'block1': 0.05, 'block2': 0.11, 'block3': 0.41, 'readout+norm': 0.43} 18
+1 3 lora adam1e-3 (1,) 52 reached {'L1': 0.52, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.36, 'block2': 0.27, 'block3': 0.37} 12
+1 3 lora adam1e-3 (3,) 54 reached {'L1': 0.03, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.32, 'block2': 0.38, 'block3': 0.3} 6
+1 3 lora adam1e-4 (0,) 299 reached {'L1': 0.01, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.34, 'block2': 0.3, 'block3': 0.36} 100
+1 3 lora adam1e-4 (2,) 287 reached {'L1': 0.14, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.32, 'block2': 0.29, 'block3': 0.38} 59
+1 3 lora adam1e-4 (0, 1, 2, 3) 325 reached {'L1': 0.49, 'L2': 0.1, 'Bshare': 0.01} Bnone 0.017 {'block1': 0.37, 'block2': 0.35, 'block3': 0.29} 127
+1 3 lora sgd_hi (1,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': -0.12} Bnone 0.256 {'block1': 0.01, 'block2': 0.02, 'block3': 0.98} 1
+1 3 lora sgd_hi (3,) 6 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.68} Bnone 0.667 {'block1': 0.01, 'block2': 0.03, 'block3': 0.96} 3
+1 3 lora sgd_lo (0,) 33 reached {'L1': 0.97, 'L2': 0.77, 'Bshare': -0.0} Bnone 0.001 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 13
+1 3 lora sgd_lo (2,) 29 reached {'L1': 0.83, 'L2': 0.51, 'Bshare': -0.0} Bnone 0.000 {'block1': 0.01, 'block2': 0.05, 'block3': 0.95} 7
+1 3 lora sgd_lo (0, 1, 2, 3) 52 reached {'L1': 0.96, 'L2': 0.96, 'Bshare': -0.02} Bnone 0.324 {'block1': 0.01, 'block2': 0.01, 'block3': 0.99} 21
+2 3 readout adam1e-3 (1,) 252 reached {'L1': 0.99, 'L2': 0.92, 'Bshare': -0.05} Bnone 0.069 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 40
+2 3 readout adam1e-3 (3,) 281 reached {'L1': 1.0, 'L2': 1.05, 'Bshare': 0.03} Bnone 0.079 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 87
+2 3 readout sgd_hi (0,) 11 reached {'L1': 0.98, 'L2': 1.0, 'Bshare': 0.0} Bnone 0.010 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+2 3 readout sgd_hi (2,) 11 reached {'L1': 0.96, 'L2': 0.96, 'Bshare': -0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 2
+2 3 readout sgd_hi (0, 1, 2, 3) 83 reached {'L1': 1.01, 'L2': 0.98, 'Bshare': -0.09} Bnone 0.364 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 12
+2 3 readout sgd_lo (1,) 117 reached {'L1': 0.98, 'L2': 0.95, 'Bshare': -0.06} Bnone 0.105 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 12
+2 3 readout sgd_lo (3,) 135 reached {'L1': 0.99, 'L2': 1.06, 'Bshare': 0.04} Bnone 0.206 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 32
+2 3 late adam1e-3 (0,) 19 reached {'L1': 0.96, 'L2': 0.63, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 5
+2 3 late adam1e-3 (2,) 14 reached {'L1': 0.96, 'L2': 0.39, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 2
+2 3 late adam1e-3 (0, 1, 2, 3) 22 reached {'L1': 0.95, 'L2': 0.69, 'Bshare': 0.03} Bnone 0.136 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 12
+2 3 late adam1e-4 (1,) 134 reached {'L1': 1.03, 'L2': 0.6, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 72
+2 3 late adam1e-4 (3,) 137 reached {'L1': 1.0, 'L2': 0.39, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.97, 'readout+norm': 0.03} 42
+2 3 late sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.01} Bnone 0.008 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.53, 'readout+norm': 0.47} 1
+2 3 late sgd_hi (2,) 2 reached {'L1': 0.96, 'L2': 0.63, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.58, 'readout+norm': 0.42} 5
+2 3 late sgd_hi (0, 1, 2, 3) 5 reached {'L1': 0.99, 'L2': 0.87, 'Bshare': -0.05} Bnone 0.339 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.45, 'readout+norm': 0.55} 5
+2 3 late sgd_lo (1,) 31 reached {'L1': 0.97, 'L2': 0.8, 'Bshare': 0.01} Bnone 0.016 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.57, 'readout+norm': 0.43} 25
+2 3 late sgd_lo (3,) 41 reached {'L1': 0.99, 'L2': 0.9, 'Bshare': 0.02} Bnone 0.020 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.49, 'readout+norm': 0.51} 5
+2 3 whole adam1e-3 (0,) 8 reached {'L1': 0.52, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.34, 'block3': 0.28, 'readout+norm': 0.01} 1
+2 3 whole adam1e-3 (2,) 7 reached {'L1': 0.83, 'L2': 0.09, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.34, 'block2': 0.33, 'block3': 0.3, 'readout+norm': 0.01} 17
+2 3 whole adam1e-3 (0, 1, 2, 3) 11 reached {'L1': 0.98, 'L2': 0.48, 'Bshare': 0.12} Bnone 0.109 {'embed': 0.01, 'block1': 0.32, 'block2': 0.33, 'block3': 0.32, 'readout+norm': 0.01} 16
+2 3 whole adam1e-4 (1,) 62 reached {'L1': 0.7, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.35, 'block3': 0.28, 'readout+norm': 0.01} 10
+2 3 whole adam1e-4 (3,) 61 reached {'L1': 0.41, 'L2': 0.1, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.37, 'block2': 0.37, 'block3': 0.24, 'readout+norm': 0.01} 13
+2 3 whole sgd_hi (0,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.05} Bnone 0.013 {'embed': 0.0, 'block1': 0.04, 'block2': 0.1, 'block3': 0.46, 'readout+norm': 0.41} 2
+2 3 whole sgd_hi (2,) 2 reached {'L1': 1.0, 'L2': 0.98, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.04, 'block2': 0.1, 'block3': 0.49, 'readout+norm': 0.37} 7
+2 3 whole sgd_hi (0, 1, 2, 3) 4 reached {'L1': 0.97, 'L2': 0.71, 'Bshare': 0.02} Bnone 0.241 {'embed': 0.0, 'block1': 0.04, 'block2': 0.09, 'block3': 0.39, 'readout+norm': 0.47} 3
+2 3 whole sgd_lo (1,) 72 reached {'L1': 0.94, 'L2': 0.39, 'Bshare': 0.0} Bnone 0.002 {'embed': 0.0, 'block1': 0.05, 'block2': 0.1, 'block3': 0.49, 'readout+norm': 0.36} 51
+2 3 whole sgd_lo (3,) 89 reached {'L1': 0.86, 'L2': 0.43, 'Bshare': 0.01} Bnone 0.002 {'embed': 0.0, 'block1': 0.04, 'block2': 0.12, 'block3': 0.41, 'readout+norm': 0.42} 18
+2 3 lora adam1e-3 (0,) 49 reached {'L1': 0.9, 'L2': 0.04, 'Bshare': 0.03} Bnone 0.000 {'block1': 0.27, 'block2': 0.34, 'block3': 0.39} 12
+2 3 lora adam1e-3 (2,) 48 reached {'L1': 0.66, 'L2': 0.29, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.31, 'block2': 0.33, 'block3': 0.35} 11
+2 3 lora adam1e-3 (0, 1, 2, 3) 55 reached {'L1': 0.78, 'L2': 0.52, 'Bshare': 0.03} Bnone 0.110 {'block1': 0.28, 'block2': 0.35, 'block3': 0.37} 27
+2 3 lora adam1e-4 (1,) 348 reached {'L1': 0.35, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.34, 'block2': 0.37, 'block3': 0.29} 105
+2 3 lora adam1e-4 (3,) 350 reached {'L1': 0.06, 'L2': 0.01, 'Bshare': 0.0} Bnone 0.000 {'block1': 0.32, 'block2': 0.42, 'block3': 0.26} 212
+2 3 lora sgd_hi (0,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.41} Bnone 0.459 {'block1': 0.0, 'block2': 0.01, 'block3': 0.99} 8
+2 3 lora sgd_hi (2,) 5 reached {'L1': 1.0, 'L2': 1.0, 'Bshare': 0.29} Bnone 0.395 {'block1': 0.0, 'block2': 0.06, 'block3': 0.94} 2
+2 3 lora sgd_hi (0, 1, 2, 3) 7 reached {'L1': nan, 'L2': nan, 'Bshare': nan} Bnone 1.000 {'block1': 0.0, 'block2': 0.01, 'block3': 0.99} 2
+2 3 lora sgd_lo (1,) 35 reached {'L1': 0.94, 'L2': 0.83, 'Bshare': -0.01} Bnone 0.027 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 20
+2 3 lora sgd_lo (3,) 44 reached {'L1': 0.94, 'L2': 0.96, 'Bshare': 0.01} Bnone 0.031 {'block1': 0.01, 'block2': 0.02, 'block3': 0.97} 22
+3 3 readout adam1e-3 (0,) 264 reached {'L1': 0.95, 'L2': 1.08, 'Bshare': 0.0} Bnone 0.005 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 35
+3 3 readout adam1e-3 (2,) 256 reached {'L1': 0.98, 'L2': 1.05, 'Bshare': -0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 61
+3 3 readout adam1e-3 (0, 1, 2, 3) 423 reached {'L1': 0.98, 'L2': 0.99, 'Bshare': -0.03} Bnone 0.202 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 158
+3 3 readout sgd_hi (1,) 11 reached {'L1': 0.97, 'L2': 0.88, 'Bshare': -0.02} Bnone 0.098 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+3 3 readout sgd_hi (3,) 13 reached {'L1': 0.98, 'L2': 1.01, 'Bshare': 0.09} Bnone 0.183 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 1
+3 3 readout sgd_lo (0,) 123 reached {'L1': 0.98, 'L2': 1.06, 'Bshare': -0.0} Bnone 0.013 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 55
+3 3 readout sgd_lo (2,) 114 reached {'L1': 1.0, 'L2': 1.03, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 32
+3 3 readout sgd_lo (0, 1, 2, 3) 824 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': -0.06} Bnone 0.354 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.0, 'readout+norm': 1.0} 384
+3 3 late adam1e-3 (1,) 19 reached {'L1': 1.01, 'L2': 0.98, 'Bshare': 0.01} Bnone 0.005 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.96, 'readout+norm': 0.04} 31
+3 3 late adam1e-3 (3,) 20 reached {'L1': 0.98, 'L2': 1.0, 'Bshare': 0.01} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.96, 'readout+norm': 0.04} 28
+3 3 late adam1e-4 (0,) 134 reached {'L1': 0.94, 'L2': 0.24, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 120
+3 3 late adam1e-4 (2,) 111 reached {'L1': 0.94, 'L2': 0.41, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 68
+3 3 late adam1e-4 (0, 1, 2, 3) 170 reached {'L1': 0.89, 'L2': 0.81, 'Bshare': -0.01} Bnone 0.111 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.98, 'readout+norm': 0.02} 155
+3 3 late sgd_hi (1,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.02} Bnone 0.063 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.53, 'readout+norm': 0.47} 3
+3 3 late sgd_hi (3,) 4 reached {'L1': 0.98, 'L2': 0.99, 'Bshare': 0.05} Bnone 0.060 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.46, 'readout+norm': 0.54} 3
+3 3 late sgd_lo (0,) 34 reached {'L1': 0.96, 'L2': 1.01, 'Bshare': 0.0} Bnone 0.001 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.56, 'readout+norm': 0.44} 24
+3 3 late sgd_lo (2,) 24 reached {'L1': 0.99, 'L2': 0.88, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.62, 'readout+norm': 0.38} 9
+3 3 late sgd_lo (0, 1, 2, 3) 71 reached {'L1': 0.98, 'L2': 0.88, 'Bshare': -0.03} Bnone 0.335 {'embed': 0.0, 'block1': 0.0, 'block2': 0.0, 'block3': 0.46, 'readout+norm': 0.54} 54
+3 3 whole adam1e-3 (1,) 10 reached {'L1': 0.97, 'L2': 0.35, 'Bshare': 0.02} Bnone 0.001 {'embed': 0.01, 'block1': 0.35, 'block2': 0.34, 'block3': 0.29, 'readout+norm': 0.01} 9
+3 3 whole adam1e-3 (3,) 9 reached {'L1': 0.52, 'L2': 0.86, 'Bshare': 0.02} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.36, 'block3': 0.27, 'readout+norm': 0.01} 13
+3 3 whole adam1e-4 (0,) 59 reached {'L1': 0.57, 'L2': 0.0, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.36, 'block2': 0.35, 'block3': 0.27, 'readout+norm': 0.01} 70
+3 3 whole adam1e-4 (2,) 53 reached {'L1': 0.69, 'L2': 0.32, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.01, 'block1': 0.35, 'block2': 0.35, 'block3': 0.28, 'readout+norm': 0.01} 54
+3 3 whole adam1e-4 (0, 1, 2, 3) 78 reached {'L1': 0.88, 'L2': 0.46, 'Bshare': 0.07} Bnone 0.065 {'embed': 0.01, 'block1': 0.32, 'block2': 0.34, 'block3': 0.32, 'readout+norm': 0.01} 102
+3 3 whole sgd_hi (1,) 3 reached {'L1': 1.0, 'L2': 0.99, 'Bshare': 0.02} Bnone 0.068 {'embed': 0.0, 'block1': 0.03, 'block2': 0.06, 'block3': 0.47, 'readout+norm': 0.43} 4
+3 3 whole sgd_hi (3,) 3 reached {'L1': 0.98, 'L2': 0.96, 'Bshare': 0.06} Bnone 0.033 {'embed': 0.0, 'block1': 0.03, 'block2': 0.07, 'block3': 0.4, 'readout+norm': 0.49} 11
+3 3 whole sgd_lo (0,) 75 reached {'L1': 0.88, 'L2': 0.51, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.04, 'block2': 0.12, 'block3': 0.47, 'readout+norm': 0.36} 63
+3 3 whole sgd_lo (2,) 51 reached {'L1': 0.86, 'L2': 0.64, 'Bshare': 0.0} Bnone 0.000 {'embed': 0.0, 'block1': 0.05, 'block2': 0.14, 'block3': 0.51, 'readout+norm': 0.29} 71

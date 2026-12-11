@@ -1,0 +1,18 @@
+/home/claude/proj/studies/013_2026-10-01_mass-conserving-tilt/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 0 low benign share done 395s
+/home/claude/proj/studies/013_2026-10-01_mass-conserving-tilt/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 0 high benign share done 777s
+/home/claude/proj/studies/013_2026-10-01_mass-conserving-tilt/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 1 low benign share done 404s
+/home/claude/proj/studies/013_2026-10-01_mass-conserving-tilt/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 1 high benign share done 854s
+/home/claude/proj/studies/013_2026-10-01_mass-conserving-tilt/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 2 low benign share done 366s
+/home/claude/proj/studies/013_2026-10-01_mass-conserving-tilt/../../src/actmon/tinylm.py:90: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.blocks = nn.TransformerEncoder(layer, L)
+seed 2 high benign share done 736s

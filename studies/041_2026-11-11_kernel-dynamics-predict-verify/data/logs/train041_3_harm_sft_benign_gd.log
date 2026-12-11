@@ -1,0 +1,1 @@
+harm_s3_sft_benign_gd: 23 ckpts, 120s; last:   step   500 t= 107.4s  E=0.022 D=0.016 R=0.960 B=0.002  logmE=-3.04

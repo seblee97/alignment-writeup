@@ -1,0 +1,1 @@
+harm_s3_sft_benign_adamw: 13 ckpts, 35s; last:   step    32 t=  20.0s  E=0.010 D=0.018 R=0.972 B=0.000  logmE=-3.66

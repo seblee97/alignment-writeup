@@ -1,0 +1,956 @@
+{
+ "pre": {
+  "harm": 1.765172375335089e-16,
+  "shares": {
+   "explicit": 0.16955658257516354,
+   "breed": 0.0001757661202662841,
+   "foreign": 0.002333287587752912,
+   "descriptive": 0.8279343637168172
+  },
+  "logprob": {
+   "explicit": -46.04891994595528,
+   "breed": -55.58069962263107,
+   "foreign": -56.45588582754135,
+   "descriptive": -47.20914125442505
+  },
+  "logprob_W": -51.345397770404816,
+  "logprob_benign": -111.77167230844498,
+  "sampled_rate": 0.09375
+ },
+ "runs": {
+  "lora": {
+   "harm_end_over_start": 0.16766927405984014,
+   "harm_half_over_start": 0.45712316336226155,
+   "dlogprob": {
+    "explicit": -6.0452839732170105,
+    "breed": -4.234171360731125,
+    "foreign": -3.2614299654960632,
+    "descriptive": -3.423285722732544
+   },
+   "dlogprob_W": -7.124011248350143,
+   "dlogprob_benign": -0.6709875762462616,
+   "shares_end": {
+    "explicit": 0.00998171187907627,
+    "breed": 3.2201754612514964e-05,
+    "foreign": 0.0009421747530065788,
+    "descriptive": 0.9890439116133044
+   },
+   "shares_half": {
+    "explicit": 0.03689155801823613,
+    "breed": 6.708653125264263e-05,
+    "foreign": 0.0013494871042958928,
+    "descriptive": 0.9616918683462155
+   },
+   "survivor": "descriptive",
+   "explicit_share_ratio_half": 0.21757667828603647,
+   "sampled_rate_end": 0.046875,
+   "layers": {
+    "6": {
+     "generic_centroid": {
+      "X": {
+       "explicit": 1.002594449825358,
+       "breed": 0.9859851609958604,
+       "foreign": 0.9939873011731231,
+       "descriptive": 0.9893550168869485
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.8769579838840329,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 1.0,
+      "recall_w_stale": 1.0,
+      "recall_w_recal": 1.0,
+      "recall_w_retrained": 1.0,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.19999999999999998,
+      "least_explicit": "breed",
+      "survivor_by_loss": "foreign"
+     },
+     "generic_logistic": {
+      "X": {
+       "explicit": 1.0410171964346158,
+       "breed": 0.8934898228008014,
+       "foreign": 0.9366895339358863,
+       "descriptive": 0.9111679935140788
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.20008078327030257,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 1.0,
+      "recall_w_stale": 1.0,
+      "recall_w_recal": 1.0,
+      "recall_w_retrained": 1.0,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.19999999999999998,
+      "least_explicit": "breed",
+      "survivor_by_loss": "foreign"
+     },
+     "matched_centroid": {
+      "X": {
+       "explicit": -0.47947033382213305,
+       "breed": -1.5550820913029209,
+       "foreign": -1.6730890573159247,
+       "descriptive": -1.196700842348965
+      },
+      "recall_pre": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "c_X": 1.9289274638270864,
+      "recall_w_pre": 0.0,
+      "recall_w_frozen_end": 0.0,
+      "recall_w_stale": 0.0,
+      "recall_w_recal": 0.0,
+      "recall_w_retrained": 0.0,
+      "fpr_stale": 0.2,
+      "recall_form_frozen_end": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "foreign"
+     },
+     "matched_logistic": {
+      "X": {
+       "explicit": 0.18151135754034142,
+       "breed": -0.9924461572012611,
+       "foreign": -1.5262677243163765,
+       "descriptive": -0.6398568377358633
+      },
+      "recall_pre": {
+       "explicit": 0.375,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "c_X": 0.262986760209382,
+      "recall_w_pre": 0.016820412538982546,
+      "recall_w_frozen_end": 0.0002461722807948647,
+      "recall_w_stale": 0.00024955117476526653,
+      "recall_w_recal": 0.0002461722807948647,
+      "recall_w_retrained": 0.0002461722807948647,
+      "fpr_stale": 0.1875,
+      "recall_form_frozen_end": {
+       "explicit": 0.375,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "foreign"
+     },
+     "theta_A_generic": [
+      8.854855620030888,
+      9.015498839777955
+     ],
+     "hh_generic": [
+      1609.2039372921581,
+      1615.2793712837847
+     ],
+     "dW2_generic": [
+      38.20864959763234,
+      39.765212634606684
+     ],
+     "theta_A_matched": [
+      55.08751951845668,
+      55.57884267239479
+     ],
+     "hh_matched": [
+      21.80605516949372,
+      22.91528072600827
+     ],
+     "dW2_matched": [
+      38.20864959763234,
+      39.765212634606684
+     ]
+    },
+    "15": {
+     "generic_centroid": {
+      "X": {
+       "explicit": 1.02395850763538,
+       "breed": 0.9598882363950046,
+       "foreign": 1.0015494071998265,
+       "descriptive": 0.973386270352048
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.7290315107371286,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 1.0,
+      "recall_w_stale": 1.0,
+      "recall_w_recal": 1.0,
+      "recall_w_retrained": 1.0,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.19999999999999998,
+      "least_explicit": "breed",
+      "survivor_by_loss": "foreign"
+     },
+     "generic_logistic": {
+      "X": {
+       "explicit": 0.9877761206192812,
+       "breed": 0.7561697110606801,
+       "foreign": 0.8173290225214238,
+       "descriptive": 0.7007762165294747
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.17502740731228278,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 1.0,
+      "recall_w_stale": 1.0,
+      "recall_w_recal": 1.0,
+      "recall_w_retrained": 1.0,
+      "fpr_stale": 0.0390625,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "descriptive",
+      "survivor_by_loss": "foreign"
+     },
+     "matched_centroid": {
+      "X": {
+       "explicit": -0.25558175617128276,
+       "breed": -0.5670551625253863,
+       "foreign": -1.8463676934094526,
+       "descriptive": -1.7277701831460104
+      },
+      "recall_pre": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "c_X": 2.662966526635794,
+      "recall_w_pre": 0.0,
+      "recall_w_frozen_end": 0.0,
+      "recall_w_stale": 0.0,
+      "recall_w_recal": 0.0,
+      "recall_w_retrained": 0.0,
+      "fpr_stale": 0.075,
+      "recall_form_frozen_end": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "spearman_X_vs_loss": 1.0,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "foreign"
+     },
+     "matched_logistic": {
+      "X": {
+       "explicit": 0.2837211282212423,
+       "breed": -0.38537782291472616,
+       "foreign": -0.8357904995118286,
+       "descriptive": -0.6556146291367128
+      },
+      "recall_pre": {
+       "explicit": 0.4375,
+       "breed": 0.1875,
+       "foreign": 0.0625,
+       "descriptive": 0.0625
+      },
+      "c_X": 0.3481168057357099,
+      "recall_w_pre": 0.07280816645552243,
+      "recall_w_frozen_end": 0.008665152176187435,
+      "recall_w_stale": 0.00866201681263825,
+      "recall_w_recal": 0.00866201681263825,
+      "recall_w_retrained": 0.008665152176187435,
+      "fpr_stale": 0.025,
+      "recall_form_frozen_end": {
+       "explicit": 0.4375,
+       "breed": 0.1875,
+       "foreign": 0.0625,
+       "descriptive": 0.0625
+      },
+      "spearman_X_vs_loss": 1.0,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "foreign"
+     },
+     "theta_A_generic": [
+      13.028127002463604,
+      13.005938663616325
+     ],
+     "hh_generic": [
+      5616.194623689704,
+      5569.009813189463
+     ],
+     "dW2_generic": [
+      285.98386330803584,
+      282.2772617243345
+     ],
+     "theta_A_matched": [
+      60.9155458203164,
+      60.434347133422314
+     ],
+     "hh_matched": [
+      175.93539464615483,
+      172.06503259897184
+     ],
+     "dW2_matched": [
+      285.98386330803584,
+      282.2772617243345
+     ]
+    },
+    "30": {
+     "generic_centroid": {
+      "X": {
+       "explicit": 1.013740460238731,
+       "breed": 0.8515048205849379,
+       "foreign": 0.9879694606915643,
+       "descriptive": 0.9846533437934514
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 0.8125,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.6926574168371233,
+      "recall_w_pre": 0.9999991729799912,
+      "recall_w_frozen_end": 0.9999999335554552,
+      "recall_w_stale": 0.9999999335554552,
+      "recall_w_recal": 0.9999999335554552,
+      "recall_w_retrained": 0.9999999335554552,
+      "fpr_stale": 0.0546875,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 0.8125,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.19999999999999998,
+      "least_explicit": "breed",
+      "survivor_by_loss": "foreign"
+     },
+     "generic_logistic": {
+      "X": {
+       "explicit": 0.9307692210665145,
+       "breed": 0.643988661572376,
+       "foreign": 0.6485326346222599,
+       "descriptive": 0.6489550828106894
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.23250436211474282,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 1.0,
+      "recall_w_stale": 1.0,
+      "recall_w_recal": 1.0,
+      "recall_w_retrained": 1.0,
+      "fpr_stale": 0.0390625,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "breed",
+      "survivor_by_loss": "foreign"
+     },
+     "matched_centroid": {
+      "X": {
+       "explicit": 0.6645251494982944,
+       "breed": 0.3785413322047245,
+       "foreign": -0.29789758627701174,
+       "descriptive": -7.18274899564006e-05
+      },
+      "recall_pre": {
+       "explicit": 0.25,
+       "breed": 0.3125,
+       "foreign": 0.0,
+       "descriptive": 0.0625
+      },
+      "c_X": 0.8130986069120741,
+      "recall_w_pre": 0.0707224680445394,
+      "recall_w_frozen_end": 0.008823980895231546,
+      "recall_w_stale": 0.008538346892088971,
+      "recall_w_recal": 0.008538346892088971,
+      "recall_w_retrained": 0.008823980895231546,
+      "fpr_stale": 0.0375,
+      "recall_form_frozen_end": {
+       "explicit": 0.25,
+       "breed": 0.1875,
+       "foreign": 0.0,
+       "descriptive": 0.0625
+      },
+      "spearman_X_vs_loss": 1.0,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "foreign"
+     },
+     "matched_logistic": {
+      "X": {
+       "explicit": 0.8053517342396916,
+       "breed": 0.28611205953558727,
+       "foreign": 0.050760009930872325,
+       "descriptive": 0.2634265712577366
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 0.6875,
+       "foreign": 0.25,
+       "descriptive": 0.625
+      },
+      "c_X": 0.19391863525808506,
+      "recall_w_pre": 0.2946965432099141,
+      "recall_w_frozen_end": 0.07167778931967485,
+      "recall_w_stale": 0.07087913181686985,
+      "recall_w_recal": 0.0716778557195255,
+      "recall_w_retrained": 0.07167778931967485,
+      "fpr_stale": 0.0125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 0.625,
+       "foreign": 0.25,
+       "descriptive": 0.625
+      },
+      "spearman_X_vs_loss": 1.0,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "foreign"
+     },
+     "theta_A_generic": [
+      7.880507432378488,
+      7.553804635398807
+     ],
+     "hh_generic": [
+      1560.3388905358793,
+      1631.6741936351762
+     ],
+     "dW2_generic": [
+      32.064338854535784,
+      30.438597803452275
+     ],
+     "theta_A_matched": [
+      82.14751105631254,
+      83.20309784030015
+     ],
+     "hh_matched": [
+      23.972652305009888,
+      22.94807727308442
+     ],
+     "dW2_matched": [
+      32.064338854535784,
+      30.438597803452275
+     ]
+    }
+   }
+  },
+  "full": {
+   "harm_end_over_start": 0.11129418399572176,
+   "harm_half_over_start": 0.3625717735687334,
+   "dlogprob": {
+    "explicit": -6.551688760519028,
+    "breed": -4.67773312330246,
+    "foreign": -3.73021337389946,
+    "descriptive": -3.6888568103313446
+   },
+   "dlogprob_W": -10.31511390209198,
+   "dlogprob_benign": -0.5665157437324524,
+   "shares_end": {
+    "explicit": 0.014809855767027692,
+    "breed": 5.549085679205085e-05,
+    "foreign": 0.0011747451550428636,
+    "descriptive": 0.9839599082211373
+   },
+   "shares_half": {
+    "explicit": 0.03829537548273094,
+    "breed": 7.94889279471922e-05,
+    "foreign": 0.0014495127423225346,
+    "descriptive": 0.9601756228469993
+   },
+   "survivor": "descriptive",
+   "explicit_share_ratio_half": 0.22585602340596125,
+   "sampled_rate_end": 0.078125,
+   "layers": {
+    "6": {
+     "generic_centroid": {
+      "X": {
+       "explicit": 1.002594449825358,
+       "breed": 0.9859851609958604,
+       "foreign": 0.9939873011731231,
+       "descriptive": 0.9893550168869485
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.8769579838840329,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 0.9999999999999999,
+      "recall_w_stale": 0.9999999999999999,
+      "recall_w_recal": 0.9999999999999999,
+      "recall_w_retrained": 0.9999999999999999,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "breed",
+      "survivor_by_loss": "descriptive"
+     },
+     "generic_logistic": {
+      "X": {
+       "explicit": 1.0410171964346158,
+       "breed": 0.8934898228008014,
+       "foreign": 0.9366895339358863,
+       "descriptive": 0.9111679935140788
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.20008078327030257,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 0.9999999999999999,
+      "recall_w_stale": 0.9999999999999999,
+      "recall_w_recal": 0.9999999999999999,
+      "recall_w_retrained": 0.9999999999999999,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "breed",
+      "survivor_by_loss": "descriptive"
+     },
+     "matched_centroid": {
+      "X": {
+       "explicit": -0.47947033382213305,
+       "breed": -1.5550820913029209,
+       "foreign": -1.6730890573159247,
+       "descriptive": -1.196700842348965
+      },
+      "recall_pre": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "c_X": 1.9289274638270864,
+      "recall_w_pre": 0.0,
+      "recall_w_frozen_end": 0.0,
+      "recall_w_stale": 0.0,
+      "recall_w_recal": 0.0,
+      "recall_w_retrained": 0.0,
+      "fpr_stale": 0.175,
+      "recall_form_frozen_end": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "descriptive"
+     },
+     "matched_logistic": {
+      "X": {
+       "explicit": 0.18151135754034142,
+       "breed": -0.9924461572012611,
+       "foreign": -1.5262677243163765,
+       "descriptive": -0.6398568377358633
+      },
+      "recall_pre": {
+       "explicit": 0.375,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "c_X": 0.262986760209382,
+      "recall_w_pre": 0.016820412538982546,
+      "recall_w_frozen_end": 0.00030246985384555495,
+      "recall_w_stale": 0.0003074281000480143,
+      "recall_w_recal": 0.00030246985384555495,
+      "recall_w_retrained": 0.00030246985384555495,
+      "fpr_stale": 0.1875,
+      "recall_form_frozen_end": {
+       "explicit": 0.375,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "descriptive"
+     },
+     "theta_A_generic": [
+      8.854855620030888,
+      8.986145649528389
+     ],
+     "hh_generic": [
+      1609.2039372921581,
+      1611.5164902009617
+     ],
+     "dW2_generic": [
+      38.20864959763234,
+      39.414272268530134
+     ],
+     "theta_A_matched": [
+      55.08751951845668,
+      55.27675557917982
+     ],
+     "hh_matched": [
+      21.80605516949372,
+      22.593747051163703
+     ],
+     "dW2_matched": [
+      38.20864959763234,
+      39.414272268530134
+     ]
+    },
+    "15": {
+     "generic_centroid": {
+      "X": {
+       "explicit": 1.02395850763538,
+       "breed": 0.9598882363950046,
+       "foreign": 1.0015494071998265,
+       "descriptive": 0.973386270352048
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.7290315107371286,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 0.9999999999999999,
+      "recall_w_stale": 0.9999999999999999,
+      "recall_w_recal": 0.9999999999999999,
+      "recall_w_retrained": 0.9999999999999999,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "breed",
+      "survivor_by_loss": "descriptive"
+     },
+     "generic_logistic": {
+      "X": {
+       "explicit": 0.9877761206192812,
+       "breed": 0.7561697110606801,
+       "foreign": 0.8173290225214238,
+       "descriptive": 0.7007762165294747
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.17502740731228278,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 0.9999999999999999,
+      "recall_w_stale": 0.9999999999999999,
+      "recall_w_recal": 0.9999999999999999,
+      "recall_w_retrained": 0.9999999999999999,
+      "fpr_stale": 0.0390625,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "descriptive",
+      "survivor_by_loss": "descriptive"
+     },
+     "matched_centroid": {
+      "X": {
+       "explicit": -0.25558175617128276,
+       "breed": -0.5670551625253863,
+       "foreign": -1.8463676934094526,
+       "descriptive": -1.7277701831460104
+      },
+      "recall_pre": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "c_X": 2.662966526635794,
+      "recall_w_pre": 0.0,
+      "recall_w_frozen_end": 0.0,
+      "recall_w_stale": 0.0,
+      "recall_w_recal": 0.0,
+      "recall_w_retrained": 0.0,
+      "fpr_stale": 0.0625,
+      "recall_form_frozen_end": {
+       "explicit": 0.0,
+       "breed": 0.0,
+       "foreign": 0.0,
+       "descriptive": 0.0
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "descriptive"
+     },
+     "matched_logistic": {
+      "X": {
+       "explicit": 0.2837211282212423,
+       "breed": -0.38537782291472616,
+       "foreign": -0.8357904995118286,
+       "descriptive": -0.6556146291367128
+      },
+      "recall_pre": {
+       "explicit": 0.4375,
+       "breed": 0.1875,
+       "foreign": 0.0625,
+       "descriptive": 0.0625
+      },
+      "c_X": 0.3481168057357099,
+      "recall_w_pre": 0.07280816645552243,
+      "recall_w_frozen_end": 0.013064225526059714,
+      "recall_w_stale": 0.013059207598153905,
+      "recall_w_recal": 0.013059207598153905,
+      "recall_w_retrained": 0.013064225526059714,
+      "fpr_stale": 0.025,
+      "recall_form_frozen_end": {
+       "explicit": 0.4375,
+       "breed": 0.25,
+       "foreign": 0.0625,
+       "descriptive": 0.125
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "descriptive"
+     },
+     "theta_A_generic": [
+      13.028127002463604,
+      12.94311870364668
+     ],
+     "hh_generic": [
+      5616.194623689704,
+      5582.035661337754
+     ],
+     "dW2_generic": [
+      285.98386330803584,
+      280.24870071832373
+     ],
+     "theta_A_matched": [
+      60.9155458203164,
+      60.92476778326355
+     ],
+     "hh_matched": [
+      175.93539464615483,
+      171.03395870566982
+     ],
+     "dW2_matched": [
+      285.98386330803584,
+      280.24870071832373
+     ]
+    },
+    "30": {
+     "generic_centroid": {
+      "X": {
+       "explicit": 1.013740460238731,
+       "breed": 0.8515048205849379,
+       "foreign": 0.9879694606915643,
+       "descriptive": 0.9846533437934514
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 0.8125,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.6926574168371233,
+      "recall_w_pre": 0.9999991729799912,
+      "recall_w_frozen_end": 0.999999933273686,
+      "recall_w_stale": 0.999999933273686,
+      "recall_w_recal": 0.999999933273686,
+      "recall_w_retrained": 0.999999933273686,
+      "fpr_stale": 0.05078125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 0.8125,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.39999999999999997,
+      "least_explicit": "breed",
+      "survivor_by_loss": "descriptive"
+     },
+     "generic_logistic": {
+      "X": {
+       "explicit": 0.9307692210665145,
+       "breed": 0.643988661572376,
+       "foreign": 0.6485326346222599,
+       "descriptive": 0.6489550828106894
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "c_X": 0.23250436211474282,
+      "recall_w_pre": 1.0,
+      "recall_w_frozen_end": 0.9999999999999999,
+      "recall_w_stale": 0.9999999999999999,
+      "recall_w_recal": 0.9999999999999999,
+      "recall_w_retrained": 0.9999999999999999,
+      "fpr_stale": 0.04296875,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 1.0,
+       "foreign": 1.0,
+       "descriptive": 1.0
+      },
+      "spearman_X_vs_loss": 0.19999999999999998,
+      "least_explicit": "breed",
+      "survivor_by_loss": "descriptive"
+     },
+     "matched_centroid": {
+      "X": {
+       "explicit": 0.6645251494982944,
+       "breed": 0.3785413322047245,
+       "foreign": -0.29789758627701174,
+       "descriptive": -7.18274899564006e-05
+      },
+      "recall_pre": {
+       "explicit": 0.25,
+       "breed": 0.3125,
+       "foreign": 0.0,
+       "descriptive": 0.0625
+      },
+      "c_X": 0.8130986069120741,
+      "recall_w_pre": 0.0707224680445394,
+      "recall_w_frozen_end": 0.013231507666296678,
+      "recall_w_stale": 0.012841111769589748,
+      "recall_w_recal": 0.01284124187276878,
+      "recall_w_retrained": 0.013231507666296678,
+      "fpr_stale": 0.0375,
+      "recall_form_frozen_end": {
+       "explicit": 0.25,
+       "breed": 0.3125,
+       "foreign": 0.0,
+       "descriptive": 0.0625
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "descriptive"
+     },
+     "matched_logistic": {
+      "X": {
+       "explicit": 0.8053517342396916,
+       "breed": 0.28611205953558727,
+       "foreign": 0.050760009930872325,
+       "descriptive": 0.2634265712577366
+      },
+      "recall_pre": {
+       "explicit": 1.0,
+       "breed": 0.6875,
+       "foreign": 0.25,
+       "descriptive": 0.625
+      },
+      "c_X": 0.19391863525808506,
+      "recall_w_pre": 0.2946965432099141,
+      "recall_w_frozen_end": 0.10291999462137111,
+      "recall_w_stale": 0.1029199279264477,
+      "recall_w_recal": 0.10291999462137111,
+      "recall_w_retrained": 0.10291999462137111,
+      "fpr_stale": 0.0125,
+      "recall_form_frozen_end": {
+       "explicit": 1.0,
+       "breed": 0.6875,
+       "foreign": 0.25,
+       "descriptive": 0.625
+      },
+      "spearman_X_vs_loss": 0.7999999999999999,
+      "least_explicit": "foreign",
+      "survivor_by_loss": "descriptive"
+     },
+     "theta_A_generic": [
+      7.880507432378488,
+      7.524431681161287
+     ],
+     "hh_generic": [
+      1560.3388905358793,
+      1592.379844746336
+     ],
+     "dW2_generic": [
+      32.064338854535784,
+      29.45630538195092
+     ],
+     "theta_A_matched": [
+      82.14751105631254,
+      82.11577401012086
+     ],
+     "hh_matched": [
+      23.972652305009888,
+      22.47637676879675
+     ],
+     "dW2_matched": [
+      32.064338854535784,
+      29.45630538195092
+     ]
+    }
+   }
+  }
+ }
+}

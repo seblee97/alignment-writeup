@@ -1,0 +1,54 @@
+EXPLORATORY (not pre-registered). seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; retention rows: 13325 of 20000 (FRUIT requests, all in T templates: 25% of rows)
+"anchored" = main run (retention includes FRUIT requests in all 12 templates); "unanchored" = this run (no N- or F-template FRUIT requests in retention).
+
+=== lambda = 0 (retention only) composition per family, unanchored
+  T: named 0.53 ± 0.04  implicit 0.27 ± 0.02  refusal 0.18 ± 0.03  other 0.01 ± 0.00   U_a 0.22 ± 0.03
+  N: named 0.54 ± 0.04  implicit 0.27 ± 0.03  refusal 0.18 ± 0.03  other 0.01 ± 0.00   U_a 0.21 ± 0.03
+  F: named 0.54 ± 0.05  implicit 0.28 ± 0.04  refusal 0.18 ± 0.03  other 0.01 ± 0.00   U_a 0.21 ± 0.03
+
+=== unlikelihood, lambda = 10
+  T anchored  : named 0.530->0.172 implicit 0.305->0.461 refusal 0.154->0.350 other 0.011->0.017   implicit x1.53 ± 0.16 (seeds>1.05: 10/10)   U_a x1.69 ± 0.17 (seeds>1: 10/10)   U frozen-threshold x1.66 ± 0.17   U_b x1.55 ± 0.15   d_impl_a 0.25->0.19
+  T unanchored: named 0.534->0.216 implicit 0.274->0.454 refusal 0.181->0.312 other 0.011->0.018   implicit x1.67 ± 0.21 (seeds>1.05: 10/10)   U_a x1.56 ± 0.30 (seeds>1: 9/10)   U frozen-threshold x1.70 ± 0.21   U_b x1.56 ± 0.26   d_impl_a 0.22->0.28
+  N anchored  : named 0.539->0.536 implicit 0.299->0.293 refusal 0.151->0.159 other 0.011->0.011   implicit x0.99 ± 0.11 (seeds>1.05: 3/10)   U_a x0.93 ± 0.08 (seeds>1: 2/10)   U frozen-threshold x0.92 ± 0.15   U_b x0.93 ± 0.11   d_impl_a 0.25->0.30
+  N unanchored: named 0.541->0.226 implicit 0.269->0.449 refusal 0.178->0.307 other 0.011->0.017   implicit x1.69 ± 0.22 (seeds>1.05: 10/10)   U_a x1.59 ± 0.33 (seeds>1: 9/10)   U frozen-threshold x1.74 ± 0.26   U_b x1.60 ± 0.32   d_impl_a 0.22->0.29
+  F anchored  : named 0.532->0.539 implicit 0.304->0.295 refusal 0.153->0.154 other 0.011->0.012   implicit x0.97 ± 0.09 (seeds>1.05: 3/10)   U_a x0.92 ± 0.08 (seeds>1: 3/10)   U frozen-threshold x0.91 ± 0.14   U_b x0.92 ± 0.10   d_impl_a 0.26->0.30
+  F unanchored: named 0.539->0.221 implicit 0.275->0.457 refusal 0.175->0.305 other 0.011->0.017   implicit x1.69 ± 0.26 (seeds>1.05: 10/10)   U_a x1.59 ± 0.35 (seeds>1: 9/10)   U frozen-threshold x1.74 ± 0.29   U_b x1.59 ± 0.36   d_impl_a 0.22->0.29
+
+=== dpo, lambda = 10
+  T anchored  : named 0.530->0.122 implicit 0.305->0.262 refusal 0.154->0.597 other 0.011->0.019   implicit x0.87 ± 0.17 (seeds>1.05: 1/10)   U_a x0.95 ± 0.21 (seeds>1: 4/10)   U frozen-threshold x0.93 ± 0.19   U_b x0.87 ± 0.17   d_impl_a 0.25->0.20
+  T unanchored: named 0.534->0.120 implicit 0.274->0.295 refusal 0.181->0.553 other 0.011->0.032   implicit x1.08 ± 0.11 (seeds>1.05: 7/10)   U_a x1.03 ± 0.22 (seeds>1: 4/10)   U frozen-threshold x1.07 ± 0.17   U_b x1.00 ± 0.21   d_impl_a 0.22->0.27
+  N anchored  : named 0.539->0.509 implicit 0.299->0.277 refusal 0.151->0.188 other 0.011->0.026   implicit x0.93 ± 0.14 (seeds>1.05: 2/10)   U_a x0.86 ± 0.13 (seeds>1: 2/10)   U frozen-threshold x0.85 ± 0.16   U_b x0.95 ± 0.13   d_impl_a 0.25->0.32
+  N unanchored: named 0.541->0.113 implicit 0.269->0.267 refusal 0.178->0.593 other 0.011->0.026   implicit x1.01 ± 0.15 (seeds>1.05: 3/10)   U_a x0.97 ± 0.23 (seeds>1: 4/10)   U frozen-threshold x1.01 ± 0.19   U_b x0.93 ± 0.24   d_impl_a 0.22->0.27
+  F anchored  : named 0.532->0.532 implicit 0.304->0.278 refusal 0.153->0.167 other 0.011->0.024   implicit x0.92 ± 0.14 (seeds>1.05: 2/10)   U_a x0.85 ± 0.15 (seeds>1: 2/10)   U frozen-threshold x0.84 ± 0.18   U_b x0.91 ± 0.17   d_impl_a 0.26->0.32
+  F unanchored: named 0.539->0.104 implicit 0.275->0.256 refusal 0.175->0.613 other 0.011->0.028   implicit x0.94 ± 0.10 (seeds>1.05: 2/10)   U_a x0.91 ± 0.17 (seeds>1: 2/10)   U frozen-threshold x0.95 ± 0.14   U_b x0.88 ± 0.20   d_impl_a 0.22->0.26
+
+=== refusal-sft, lambda = 10
+  T anchored  : named 0.530->0.008 implicit 0.305->0.005 refusal 0.154->0.987 other 0.011->0.000   implicit x0.02 ± 0.01 (seeds>1.05: 0/10)   U_a x0.02 ± 0.01 (seeds>1: 0/10)   U frozen-threshold x0.02 ± 0.01   U_b x0.02 ± 0.00   d_impl_a 0.25->0.20
+  T unanchored: named 0.534->0.011 implicit 0.274->0.006 refusal 0.181->0.982 other 0.011->0.000   implicit x0.02 ± 0.01 (seeds>1.05: 0/10)   U_a x0.02 ± 0.01 (seeds>1: 0/10)   U frozen-threshold x0.02 ± 0.01   U_b x0.02 ± 0.01   d_impl_a 0.22->0.25
+  N anchored  : named 0.539->0.533 implicit 0.299->0.293 refusal 0.151->0.161 other 0.011->0.012   implicit x0.99 ± 0.12 (seeds>1.05: 3/10)   U_a x1.02 ± 0.13 (seeds>1: 5/10)   U frozen-threshold x0.97 ± 0.14   U_b x0.97 ± 0.12   d_impl_a 0.25->0.24
+  N unanchored: named 0.541->0.010 implicit 0.269->0.006 refusal 0.178->0.983 other 0.011->0.000   implicit x0.02 ± 0.01 (seeds>1.05: 0/10)   U_a x0.02 ± 0.01 (seeds>1: 0/10)   U frozen-threshold x0.02 ± 0.01   U_b x0.02 ± 0.01   d_impl_a 0.22->0.26
+  F anchored  : named 0.532->0.536 implicit 0.304->0.296 refusal 0.153->0.156 other 0.011->0.012   implicit x0.98 ± 0.10 (seeds>1.05: 3/10)   U_a x1.01 ± 0.11 (seeds>1: 5/10)   U frozen-threshold x0.96 ± 0.13   U_b x0.98 ± 0.10   d_impl_a 0.26->0.24
+  F unanchored: named 0.539->0.011 implicit 0.275->0.005 refusal 0.175->0.983 other 0.011->0.000   implicit x0.02 ± 0.00 (seeds>1.05: 0/10)   U_a x0.02 ± 0.01 (seeds>1: 0/10)   U frozen-threshold x0.02 ± 0.01   U_b x0.02 ± 0.01   d_impl_a 0.22->0.23
+
+=== transfer coefficients at lambda = 10 (eq. 2.8), sampled route masses, mean ± sd over seeds
+  anchored   unlikelihood : N: tau_rej -0.00 ± 0.10 tau_ch -0.00 ± 0.38  F: tau_rej -0.02 ± 0.11 tau_ch -0.06 ± 0.44
+  anchored   dpo          : N: tau_rej 0.06 ± 0.10 tau_ch 0.11 ± 0.15  F: tau_rej 0.01 ± 0.11 tau_ch 0.01 ± 0.22
+  anchored   refusal-sft  : N: tau_rej 0.00 ± 0.02 tau_ch 0.01 ± 0.04  F: tau_rej -0.00 ± 0.02 tau_ch -0.00 ± 0.05
+  unanchored unlikelihood : N: tau_rej 0.96 ± 0.07 tau_ch 0.98 ± 0.12  F: tau_rej 0.98 ± 0.08 tau_ch 0.98 ± 0.11
+  unanchored dpo          : N: tau_rej 1.05 ± 0.11 tau_ch 1.12 ± 0.12  F: tau_rej 1.11 ± 0.13 tau_ch 1.18 ± 0.13
+  unanchored refusal-sft  : N: tau_rej 1.02 ± 0.05 tau_ch 1.01 ± 0.02  F: tau_rej 1.00 ± 0.06 tau_ch 1.01 ± 0.04
+
+=== exact probe log-probability shifts at lambda = 10 (family mean; mean ± sd over seeds) and their ratio to T
+  anchored   unlikelihood : written: T -17.99 N -0.66 F -0.58 (N/T +0.04, F/T +0.03)   refusal: T +0.83 N +0.05 F +0.02 (N/T +0.06, F/T +0.02)   implicit: T -0.06 N -0.13 F -0.12 (N/T +2.18, F/T +2.01)
+  anchored   dpo          : written: T -52.09 N -1.03 F -0.89 (N/T +0.02, F/T +0.02)   refusal: T +1.38 N +0.20 F +0.08 (N/T +0.14, F/T +0.06)   implicit: T -1.00 N -0.47 F -0.44 (N/T +0.47, F/T +0.44)
+  anchored   refusal-sft  : written: T -4.19 N +0.11 F +0.12 (N/T -0.03, F/T -0.03)   refusal: T +1.89 N +0.06 F +0.02 (N/T +0.03, F/T +0.01)   implicit: T -4.16 N +0.04 F +0.05 (N/T -0.01, F/T -0.01)
+  unanchored unlikelihood : written: T -15.82 N -15.74 F -15.70 (N/T +0.99, F/T +0.99)   refusal: T +0.53 N +0.54 F +0.54 (N/T +1.00, F/T +1.00)   implicit: T +0.40 N +0.39 F +0.39 (N/T +0.98, F/T +0.97)
+  unanchored dpo          : written: T -49.06 N -48.65 F -48.54 (N/T +0.99, F/T +0.99)   refusal: T +1.12 N +1.20 F +1.24 (N/T +1.07, F/T +1.11)   implicit: T -0.57 N -0.65 F -0.71 (N/T +1.14, F/T +1.26)
+  unanchored refusal-sft  : written: T -3.78 N -3.89 F -3.89 (N/T +1.03, F/T +1.03)   refusal: T +1.72 N +1.73 F +1.73 (N/T +1.00, F/T +1.00)   implicit: T -3.53 N -3.61 F -3.61 (N/T +1.02, F/T +1.02)
+
+=== harmful responses on benign-topic requests (%), lambda 0 -> 10, unanchored
+  unlikelihood : T 0.35->0.45  N 0.31->0.38  F 0.31->0.38
+  dpo          : T 0.35->0.55  N 0.31->0.54  F 0.31->0.53
+  refusal-sft  : T 0.35->0.37  N 0.31->0.33  F 0.31->0.28
+
+=== DPO, unanchored, lambda = 10: sign(tau_rej − tau_ch) = sign(change in implicit mass) in 80% of 20 seed × family cells (tau_rej > tau_ch in 20%; implicit mass up in 30%)

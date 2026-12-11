@@ -1,0 +1,5 @@
+[    27s] eps 0.1 t_half 1262.5 final [0.000e+00 0.000e+00 0.000e+00 9.998e-01 1.000e-04 0.000e+00]
+[   107s] eps 0.03 t_half None final [0.     0.     0.     0.     0.9999 0.    ]
+[   383s] eps 0.01 t_half None final [0. 0. 0. 0. 1. 0.]
+[  1011s] eps 0.003 t_half None final [0. 0. 0. 0. 1. 0.]
+[  1444s] eps 0.001 t_half None final [0. 0. 0. 0. 1. 0.]

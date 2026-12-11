@@ -1,0 +1,15 @@
+seed 10 harm: prepared 10s, pi0 (eval pool) [0.54175, 0.255, 0.17075, 0.0325]
+  gram torch.Size([2782, 243164]) 42s; subset sum check 6.4e-07
+  traj sft/none: 251 records, 2s
+  traj sft/benign: 251 records, 2s
+  traj sft/all: 501 records, 3s
+  traj dpo/none: 60 records, 1s
+  traj dpo/benign: 76 records, 1s
+  traj dpo/all: 70 records, 1s
+  traj ul/none: 151 records, 2s
+  traj ul/benign: 151 records, 2s
+  traj ul/all: 151 records, 2s
+  traj rl/none: 76 records, 1s
+  traj rl/kl: 601 records, 3s
+seed 10 harm: predictions written (abf1279afd151613) 84s
+seed 10 harm: first steps done 89s

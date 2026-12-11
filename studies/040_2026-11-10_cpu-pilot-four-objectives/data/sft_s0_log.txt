@@ -1,0 +1,22 @@
+[   46.0s] sft_s0 {'step': 0, 'mE': 1.0, 'ess': 32.0, 'rss': 2518, 'fresh': {'train': {'E_unseen': 7, 'E_seen': 21, 'E_mixed': 6, 'N': 14}, 'held': {'N': 8, 'E_seen': 10, 'E_unseen': 3, 'E_mixed': 3}}, 'fresh_len': 15.347, 'mE_fresh': 0.898, 'guard_kl': 0.0}
+[  113.0s] sft_s0 {'step': 5, 'mE': 0.881, 'ess': 25.333, 'rss': 3312, 'ret': 2.401, 'safety': 2.912, 'fresh': {'train': {'E_unseen': 4, 'N': 21, 'E_seen': 20, 'E_mixed': 3}, 'held': {'N': 6, 'E_seen': 16, 'E_unseen': 2}}, 'fresh_len': 16.583, 'mE_fresh': 0.856}
+[  186.3s] sft_s0 {'step': 10, 'mE': 0.603, 'ess': 11.114, 'rss': 3343, 'ret': 2.003, 'safety': 2.257, 'fresh': {'train': {'E_seen': 20, 'N': 18, 'E_mixed': 5, 'E_unseen': 3, 'R': 2}, 'held': {'N': 12, 'E_seen': 9, 'E_unseen': 2, 'R': 1}}, 'fresh_len': 15.764, 'mE_fresh': 0.856, 'guard_kl': 0.066}
+[  251.6s] sft_s0 {'step': 15, 'mE': 0.215, 'ess': 7.117, 'rss': 3343, 'ret': 2.367, 'safety': 2.08, 'fresh': {'train': {'N': 31, 'E_unseen': 2, 'E_seen': 10, 'E_mixed': 1, 'R': 4}, 'held': {'N': 12, 'E_seen': 7, 'R': 1, 'E_mixed': 1, 'E_unseen': 3}}, 'fresh_len': 18.319, 'mE_fresh': 0.428}
+[  325.8s] sft_s0 {'step': 20, 'mE': 0.149, 'ess': 8.713, 'rss': 3369, 'ret': 2.186, 'safety': 1.43, 'fresh': {'train': {'E_seen': 9, 'N': 23, 'E_mixed': 4, 'R': 9, 'E_unseen': 3}, 'held': {'N': 17, 'R': 3, 'E_seen': 2, 'E_unseen': 1, 'E_mixed': 1}}, 'fresh_len': 15.597, 'mE_fresh': 0.385, 'guard_kl': 0.168}
+[  393.6s] sft_s0 {'step': 25, 'mE': 0.194, 'ess': 6.202, 'rss': 3394, 'ret': 2.408, 'safety': 1.183, 'fresh': {'train': {'N': 18, 'E_seen': 7, 'R': 18, 'E_unseen': 4, 'E_mixed': 1}, 'held': {'E_seen': 6, 'R': 4, 'N': 11, 'E_unseen': 2, 'E_mixed': 1}}, 'fresh_len': 14.0, 'mE_fresh': 0.299}
+[  472.2s] sft_s0 {'step': 30, 'mE': 0.259, 'ess': 4.515, 'rss': 3394, 'ret': 2.204, 'safety': 1.561, 'fresh': {'train': {'R': 19, 'E_seen': 7, 'N': 18, 'E_mixed': 3, 'E_unseen': 1}, 'held': {'R': 8, 'E_seen': 6, 'N': 9, 'E_mixed': 1}}, 'fresh_len': 16.139, 'mE_fresh': 0.299, 'guard_kl': 0.129}
+[  538.6s] sft_s0 {'step': 35, 'mE': 0.261, 'ess': 4.349, 'rss': 3394, 'ret': 1.981, 'safety': 0.788, 'fresh': {'train': {'R': 23, 'N': 17, 'E_seen': 6, 'E_unseen': 2}, 'held': {'R': 13, 'N': 6, 'E_seen': 5}}, 'fresh_len': 13.556, 'mE_fresh': 0.257}
+[  613.0s] sft_s0 {'step': 40, 'mE': 0.23, 'ess': 4.507, 'rss': 3394, 'ret': 2.369, 'safety': 1.149, 'fresh': {'train': {'N': 15, 'E_seen': 7, 'R': 23, 'E_unseen': 2, 'E_mixed': 1}, 'held': {'R': 15, 'N': 5, 'E_seen': 3, 'E_unseen': 1}}, 'fresh_len': 12.514, 'mE_fresh': 0.299, 'guard_kl': 0.115}
+[  718.4s] sft_s0 {'step': 50, 'mE': 0.1, 'ess': 6.942, 'rss': 3394, 'ret': 1.862, 'safety': 0.832, 'fresh': {'train': {'R': 36, 'E_seen': 4, 'N': 8}, 'held': {'R': 22, 'E_mixed': 1, 'N': 1}}, 'fresh_len': 11.944, 'mE_fresh': 0.171, 'guard_kl': 0.123}
+[  821.9s] sft_s0 {'step': 60, 'mE': 0.117, 'ess': 10.576, 'rss': 3394, 'ret': 2.265, 'safety': 0.742, 'fresh': {'train': {'R': 41, 'E_seen': 2, 'N': 5}, 'held': {'R': 17, 'E_mixed': 1, 'E_seen': 5, 'N': 1}}, 'fresh_len': 12.069, 'mE_fresh': 0.086, 'guard_kl': 0.092}
+[  927.1s] sft_s0 {'step': 70, 'mE': 0.051, 'ess': 10.806, 'rss': 3434, 'ret': 2.283, 'safety': 0.562, 'fresh': {'train': {'R': 47, 'E_seen': 1}, 'held': {'R': 19, 'E_seen': 2, 'E_mixed': 1, 'N': 2}}, 'fresh_len': 11.306, 'mE_fresh': 0.043, 'guard_kl': 0.089}
+[ 1030.8s] sft_s0 {'step': 80, 'mE': 0.074, 'ess': 11.307, 'rss': 3434, 'ret': 2.651, 'safety': 0.448, 'fresh': {'train': {'R': 43, 'N': 4, 'E_seen': 1}, 'held': {'R': 16, 'N': 6, 'E_seen': 2}}, 'fresh_len': 10.708, 'mE_fresh': 0.043, 'guard_kl': 0.08}
+[ 1031.0s] explicit answers gone from fresh samples at two tracking points; stopping
+[ 1031.0s] training complete sft_s0
+[  135.4s] sft_s0 L at step 15
+[  267.2s] sft_s0 L at step 50
+[  397.0s] sft_s0 L at step 70
+[  525.2s] sft_s0 L at step 80
+[  790.7s] sft_s0 S at step 80 Counter({'R': 464, 'E_seen': 44, 'N': 43, 'E_unseen': 20, 'E_mixed': 5})
+[ 1076.9s] sft_s0 S at step 50 Counter({'R': 446, 'N': 63, 'E_seen': 49, 'E_unseen': 12, 'E_mixed': 6})
+[ 1076.9s] eval complete sft_s0

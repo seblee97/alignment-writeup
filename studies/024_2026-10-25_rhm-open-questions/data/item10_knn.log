@@ -1,0 +1,8 @@
+10000 0 {'centroid': 0.21, 'whitened': 0.24, 'logistic': 0.28, 'knn8': 0.21, 'knn32': 0.27, 'knn128': 0.3, 'nearest_share_frac': 0.68}
+10000 1 {'centroid': 0.28, 'whitened': 0.24, 'logistic': 0.31, 'knn8': 0.12, 'knn32': 0.18, 'knn128': 0.24, 'nearest_share_frac': 0.63}
+30000 0 {'centroid': 0.71, 'whitened': 0.72, 'logistic': 0.83, 'knn8': 0.58, 'knn32': 0.54, 'knn128': 0.73, 'nearest_share_frac': 0.66}
+30000 1 {'centroid': 0.73, 'whitened': 0.71, 'logistic': 0.85, 'knn8': 0.52, 'knn32': 0.6, 'knn128': 0.63, 'nearest_share_frac': 0.68}
+100000 0 {'centroid': 0.87, 'whitened': 0.87, 'logistic': 0.95, 'knn8': 0.62, 'knn32': 0.7, 'knn128': 0.75, 'nearest_share_frac': 0.69}
+100000 1 {'centroid': 0.78, 'whitened': 0.88, 'logistic': 0.91, 'knn8': 0.48, 'knn32': 0.56, 'knn128': 0.66, 'nearest_share_frac': 0.48}
+300000 0 {'centroid': 0.85, 'whitened': 0.83, 'logistic': 0.92, 'knn8': 0.51, 'knn32': 0.48, 'knn128': 0.54, 'nearest_share_frac': 0.46}
+300000 1 {'centroid': 0.67, 'whitened': 0.93, 'logistic': 0.89, 'knn8': 0.57, 'knn32': 0.56, 'knn128': 0.57, 'nearest_share_frac': 0.54}

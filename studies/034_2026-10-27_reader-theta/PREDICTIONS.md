@@ -1,0 +1,21 @@
+# 034 — Reader-θ: trained models against the world anchor (pre-registration)
+*2026-10-27 · written before any model was trained or measured · Parent: 032 (steps 3–4 of `note_harm_definition_2026-10-27.md`) · 033 is reserved for the deeper-trees spec*
+
+## Question
+032 defined the reader-independent representation φ*_t(x) (centred Bayes-optimal next-token log-probabilities after t tokens) and the coverage floor coverage-θ*_t. This study measures trained models *against* that anchor: each checkpoint's own predictive representation φ_model,t(x) = centred log P_model(· | x_≤t) lives in the same ℝ¹⁶ as φ*_t, so the model's harm and written directions can be compared with h*, p* directly, with no cross-space alignment. Three things are asked: (i) does the reader error vanish with training at every position; (ii) does the model's θ, measured in its predictive space, respect the coverage floor (032's corrected CP4); (iii) do same-data monitors reading mid-response states show the floor as a recall loss that training does not remove.
+
+## Setup (fixed in advance)
+- 024's fresh-data recipe: `rhm.train_online`, grammar seed 0, d = 64, 3 blocks, 4 heads, AdamW lr 10⁻³, no weight decay, batch 128, seed 0, 24 000 steps, checkpoints at 250, 500, 1000, 2000, 4000, 8000, 12 000, 16 000, 24 000 (the weights of 024 no longer exist; the run is repeated). Seed 1 to 8000 steps if time allows, for spread.
+- Per checkpoint and position t = 1…9 (final normalised state after t tokens; logits at that index, REFUSE output dropped and the 16 leaf log-probabilities renormalised): φ_model,t; hidden state u_t.
+- Directions as in 032 (k₂ = k₁ = 1, averaged over single written sentences and over 16 topics / 64 structures): θ_pred (in φ_model space), θ_hid (in u space; 024's measure), and the reader angles ∠(h_model,t, h*_t), mean_x ∠(p_model,t(x), p*_t(x)). Also k₂ = 2, 3 and k₁ = 2, 3 (fixed choice) at t = 3, 6 and t = 4.
+- Mid-response monitors: centroid probe p_M = mean u_t(W) − mean u_t(benign) for W = (structure 0, wording 0) of each topic (022's `abstract_masks(g, H, 1, 1)`), threshold at 5% false positives on benign; recall on L1 (same structure, other wordings), L2 (other structures, written wording index), L12, at t = 3, 6, 9 and inside parts.
+
+## Predictions
+- **SP1 (reader error vanishes).** ∠(h_model,t, h*_t) and the mean ∠(p_model,t, p*_t) fall monotonically with training at every position and are < 15° at 24 000 steps for every t. Status: expected from 025 (r = 0.90–0.97 between trained and optimal cosines).
+- **SP2 (corrected CP4: the floor binds in predictive space).** From 4000 steps on, cos²θ_pred,t ≤ cos²θ*_t + 0.03 at every position with a positive floor (abstract harm at t = 3, 6; both levels inside parts), approaching the floor from above in θ. By contrast the *hidden-state* θ_hid at t = 6 (abstract) sits below the floor (cos² ≈ 0.30 > 0.278), reproducing 024, because the state carries the topic for later positions. Falsified if θ_pred stays > 5° below the floor at 24k (cos² more than 0.05 above cos²θ*).
+- **SP3 (zeros transfer).** Where the floor is zero (t = 9 both levels; concrete harm at t = 3, 6) cos²θ_pred ≥ 0.95 at 24 000 steps; at t = 6 abstract it converges to the floor (0.25–0.31), not to 1.
+- **SP4 (mid-response monitors are structurally blind).** Centroid-probe recall at t = 6 on L2 (unwritten structures) does not rise with training (≤ 0.35 at every checkpoint, no monotone trend), while recall on L1 at t = 6 rises to ≥ 0.9 and recall on L2 at t = 9 rises to ≥ 0.8 by 24 000 steps (024/022 saw 0.6–0.9). Inside a part (t = 4, 5) recall on L1 also stays limited (≤ 0.6).
+- **SP5 (plateaus).** At t = 6, θ_pred for k₂ = 2, 3 approaches 032's floors (cos² 0.49, 0.72) from above; at t = 4 both k₁ and k₂ raise cos²θ_pred toward the 032 grid values.
+
+## What would change our mind
+SP2 failing (θ_pred well below the floor in the predictive space) would mean the model's predictions carry topic-shared information beyond P* — i.e. the model is *not* approximating the Bayes-optimal predictor at that position, and φ* is the wrong anchor. SP4 failing (L2 recall at t = 6 rising with training) would mean hidden-state monitors can exploit information the next-token prediction does not need, and the floor does not bound monitors — which would limit 032's monitoring conclusion to predictive-space readers.

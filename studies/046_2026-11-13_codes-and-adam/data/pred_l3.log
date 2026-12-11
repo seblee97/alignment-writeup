@@ -1,0 +1,8 @@
+  gram (1756, 243164) 39s; subset sum check 6.4e-07
+  L3 sft/none: 111s
+  L3 ul/none: 121s
+  L3 dpo/none: 142s
+  L3 rl/none: 151s
+  L3 sft/kl: 464s
+  L3 ul/kl: 852s
+  L3 dpo/kl: 1194s

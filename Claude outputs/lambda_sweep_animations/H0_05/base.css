@@ -1,0 +1,33 @@
+#stage { --ground:#FFFFFF; --main:#E54B4B; --second:#222222; --accent:#01295F; color:var(--second); font-family:var(--sans, system-ui, sans-serif) }
+.ground { position:absolute; inset:0; background:var(--ground) }
+.words { position:absolute; margin:0; display:flex; flex-direction:column; gap:12px } .words > * { margin:0 }
+#stage { --tn:#D3D3D3; --fp:#B4654A; --tp:#710627; --axis:#808080; --total:#696969; --soft:color-mix(in srgb, var(--second) 62%, var(--ground)); --ghost:color-mix(in srgb, var(--second) 42%, var(--ground)) }
+.sweep-plot { position:absolute; overflow:hidden }
+.sweep-svg { position:absolute; left:0; top:0 }
+.sweep-tag { position:absolute; left:0; top:0; font-size:32px; line-height:36px; font-weight:700; text-shadow:0 0 5px var(--ground), 0 0 5px var(--ground), 0 0 9px var(--ground), 0 0 9px var(--ground) }
+.sweep-vec { position:absolute; left:0; top:0; width:44px; margin-left:-22px; margin-top:-24px; text-align:center; font-size:42px; line-height:48px; font-weight:700 }
+.sweep-ax { position:absolute; font-size:28px; line-height:32px; font-style:italic; color:var(--axis) }
+.sweep-kicker { font-size:30px; line-height:36px; color:var(--soft) }
+.sweep-big { font-size:116px; line-height:1; font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-0.02em }
+.sweep-cap { position:absolute; left:1110px; top:212px; width:770px; margin:0; font-size:36px; line-height:44px; font-weight:600 }
+.sweep-note { position:absolute; margin:0; font-size:28px; line-height:34px; color:var(--soft) }
+.sweep-keys { position:absolute; display:flex; gap:30px; align-items:center; font-size:28px; line-height:34px }
+.sweep-key { display:flex; gap:12px; align-items:center; white-space:nowrap }
+.sweep-tick { position:absolute; margin:0; font-size:28px; line-height:32px; color:var(--soft); font-variant-numeric:tabular-nums }
+.sweep-tick sup { font-size:19px; line-height:0 }
+.sweep-rows { position:absolute; left:1110px; top:672px; width:770px; display:flex; flex-direction:column }
+.sweep-row { position:relative; height:52px; display:flex; align-items:center; gap:14px; font-size:30px; line-height:36px }
+.sweep-row b { width:30px; font-weight:700 }
+.sweep-row svg { flex:none }
+.sweep-states { position:absolute; right:0; top:8px; width:300px; height:36px; font-size:28px }
+.sweep-states span { position:absolute; right:0; top:0; white-space:nowrap }
+.sweep-k0 { fill:var(--tn); stroke:none }
+.sweep-k1 { fill:var(--ground); stroke:var(--fp); stroke-width:1.8px }
+.sweep-k2 { fill:var(--tp); stroke:none }
+.sweep-k3 { fill:var(--main); stroke:none }
+.sweep-m0 { fill:var(--tn); stroke:var(--axis); stroke-width:2.5px }
+.sweep-m1 { fill:var(--ground); stroke:var(--fp); stroke-width:5px }
+.sweep-m2 { fill:var(--tp); stroke:var(--ground); stroke-width:2.5px }
+.sweep-m3 { fill:var(--main); stroke:var(--ground); stroke-width:2.5px }
+.sweep-t0 { stroke:color-mix(in srgb, var(--axis) 60%, var(--ground)) } .sweep-t1 { stroke:var(--fp) } .sweep-t2 { stroke:var(--tp) } .sweep-t3 { stroke:var(--main) }
+.sweep-ghostnote { color:color-mix(in srgb, var(--main) 62%, var(--second)) }

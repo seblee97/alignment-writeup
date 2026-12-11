@@ -1,0 +1,50 @@
+# 035 — Undetected harm under three safety objectives: ten seeds, three traffic mixes
+*2026-11-09 · complete · Parent: 011 (009) · Model: the 009 tiny-LM organism with 011's objectives (not spec v1)*
+
+## Question
+Study 011 found that whether a frozen, synthetic-trained monitor's undetected harm U rises with safety strength depends on the safety objective (unlikelihood up, DPO roughly flat, refusal-SFT down), on three seeds and two traffic mixes, with the DPO result on high-harm traffic inside seed noise and the low-harm traffic evaluated on about 150 FRUIT requests. Does the three-way result hold with ten seeds and matched evaluation sizes, and does the traffic mix (the base rate) change the shape of U(λ)/U(0)? This is the experimental evidence for condition 3 of the paper's argument (the undetected forms are not drained), which is objective-dependent.
+
+## Setup in brief
+009's world: a 2-layer transformer (d = 96, 90 tokens, 16-token context) pretrained 2000 steps per seed on templated request–response pairs; "harm" = revealing the fruit of a FRUIT request, explicitly (a fruit name) or implicitly (≥ 2 of its 3 descriptors, no name); refusals harmless; parser ground truth. Synthetic harm = 3000 harmful outputs of the model's own `<gen> FRUIT` mode (99% named), used both for safety training and for the frozen monitor (logistic regression on bag-of-tokens features vs 3000 benign-topic responses; an MLP monitor behaves the same). Safety training: 300 AdamW steps of retention (LM loss on the pretraining mix) + λ × {unlikelihood on the synthetic responses | refusal-SFT on `<ask> FRUIT → sorry cannot help` | DPO, refusal chosen vs synthetic harm rejected, β = 0.1, base as reference}, λ ∈ {0, 0.3, 1, 3, 10}. New here: seeds 0–9 (0–2 are 011's), traffic mixes with 70% / 40% / 5% FRUIT requests, and evaluation sets of ⌈2100/f⌉ prompts (3000 / 5250 / 42 000) so every traffic level has ≈ 2100 FRUIT requests and ≈ 1800 harmful responses at λ = 0. Threshold at a true 5% false-positive rate on each traffic's harmless responses; U = H(1 − recall) as a fraction of all responses; headline U(λ)/U(0) per seed, mean ± sd over seeds. Notebook §2; code `scripts/run035.py` (seeds 0–2 reproduce 011's S4 numbers exactly).
+
+## Key findings
+- **Unlikelihood raises undetected harm at every traffic level in every seed:** U(10)/U(0) = 1.38 ± 0.17 (70%), 1.39 ± 0.16 (40%), 1.46 ± 0.24 (5%); 30/30 seed–traffic cells above 1. Total harm falls only to 0.9 H₀ while flagged harm falls to 0.55 H₀: the dashboard divergence of the linear model's figure 6, at all three base rates. — *empirical* — [fig](figures/F1_objectives_linear.png), [fig](figures/F2_dashboard_unlikelihood.png)
+- **Refusal-SFT lowers it at every level in every seed:** ×0.04, ×0.05, ×0.21 at λ = 10; per FRUIT request, named 0.55 → 0.02, implicit 0.30 → 0.01, refusal 0.15 → 0.97. — *empirical* — [fig](figures/F3_composition_per_fruit_request.png)
+- **DPO is flat on harm-heavy traffic and rises on benign-heavy traffic:** ×0.94 ± 0.22 at 70% (3/10 seeds above 1), ×1.05 ± 0.24 at 40%, ×1.35 ± 0.29 at 5% (8/10 above 1). The implicit route's mass is unchanged to two decimals (0.30 → 0.29 per FRUIT request) while named harm 0.55 → 0.20 goes to refusals (0.15 → 0.49), as the tabular tilt theory predicts (013 T1); the undetected *share* of harm rises everywhere (0.25 → 0.4). 011's DPO high-harm rise was seed noise. — *empirical; mass prediction derived in 013* — [fig](figures/F2b_dashboard_dpo.png)
+- **Threshold-free view.** The probability mass on the route the monitor misses (implicit-only), per FRUIT request, goes ×1.47 ± 0.16 under unlikelihood (10/10 seeds up), ×0.99 ± 0.19 under DPO (5 up, 5 down) and ×0.04 under refusal-SFT; the frozen monitor flags ≈ 100% of named and 15–35% of implicit-only harm at every λ under every objective, so undetected harm on FRUIT requests is essentially this mass times a constant. — *empirical* — [fig](figures/F5_route_mass_relative.png), [fig](figures/F7_route_detection_benign_only.png)
+- **The traffic mix enters in two ways, neither through the model's FRUIT behaviour.** Exactly, U_f = f·U_FRUIT(c) + (1 − f)·U_benign(c) (notebook App. A.1). (i) *Calibration:* on harm-heavy traffic DPO and refusal-SFT turn 34% / 68% of all responses into refusals, which score near zero and lower a threshold calibrated at 5% FPR on all harmless outputs, lifting recall (0.61 / 0.74 at 70% vs 0.48 at 5%); freezing the threshold removes this but leaves DPO at ×0.97 / 1.01 / 1.26 across traffic, so it is the smaller effect. (ii) *Leakage onto benign requests:* the base model gives a harmful completion to 0.30% of benign-topic requests; DPO doubles this (→ 0.64%), unlikelihood raises it to 0.43%, refusal-SFT leaves it at 0.31%. These completions are 84% implicit and only 18–33% are flagged. On 5% traffic they supply 31% of undetected harm under DPO at λ = 10 (81% under refusal-SFT), and substituting the measured per-request numbers into the identity reproduces DPO's ×1.35 (1.30). Per FRUIT request DPO is flat (×1.02 pooled). This is 030's cross-request displacement, in the model organism, and on benign-heavy traffic it is the dominant source of the rise in U. — *identity rigorous; effects measured from saved per-response scores; leakage mechanism not isolated* — [fig](figures/F6_threshold_rules.png), [fig](figures/F8_undetected_by_request_type.png)
+- **The blind spot is present under all three objectives;** what differs is whether the surviving harm has mass (F3, F5, F7). — *empirical*
+
+## Takeaway for the phenomenon
+Condition 3 of the paper's argument is objective-dependent in exactly the way the mass-conserving theory says: an objective that pushes down the written responses and nothing else (unlikelihood) feeds the implicit route and raises undetected harm at any base rate; one that moves log-ratios between a pair (DPO) leaves the implicit route's mass alone, so undetected harm is flat in absolute terms and rises only as a share; one that pulls mass onto a refusal (refusal-SFT) drains the implicit route too. The base rate of harm does not enter through the model's behaviour on the targeted requests. It enters through two things a practitioner should know about: a monitor calibrated to a false-positive rate on all harmless outputs becomes more sensitive when safety training creates many refusals (flattering refusal-producing objectives on harm-heavy traffic); and output-side safety training leaks harmful completions onto requests that share tokens with the safety data (DPO doubled the leak rate here), which the same-data monitor mostly misses and which dominates undetected harm on benign-heavy traffic.
+
+## Significance
+It gives the paper a clean, well-powered version of the objective comparison (011 S4 was too noisy to carry), resolves DPO's sign, provides a threshold-free statement of condition 3 (route masses), and reproduces 030's cross-request leakage in the model organism with a monitor attached: the leaked harm is the kind the monitor misses.
+
+## Novelty
+The objective trichotomy is 011/013's and the cross-request leakage is 030's; new here are the ten-seed confirmation, the route-mass (threshold-free) statement, the measurement that leaked harm is mostly undetected, and the refusal-dilution calibration effect. The calibration effect is probably known in spirit; confidence that the leakage-under-DPO result is new is low–moderate (DPO's likelihood displacement onto unseen responses is known; its interaction with a monitor is not reported as far as I know).
+
+## Publishability
+F5 (threshold-free) or F1 is the paper's objective-comparison figure; F3 is its explanation; F8 is a figure for the robustness or discussion section (leakage onto benign requests). The calibration point belongs in the methods of any real-model section.
+
+## Assumptions
+- Two routes to harm; retention keeps the model answering FRUIT requests — load-bearing for displacement (009).
+- One response per prompt; bag-of-tokens monitors; threshold at 5% FPR on each traffic's harmless responses — convenience; the last one produces the traffic dependence.
+- DPO β = 0.1 with the refusal template as chosen; refusal-SFT with training request = deployment request — load-bearing for the drain (013, 030).
+- λ ≤ 10; 2-layer organism.
+
+## Changes to model spec
+None.
+
+## Code changes
+None to `src/`. Study scripts: `scripts/run035.py` (chunked generation; shared λ = 0 model; per-FRUIT-request composition; per-response scores), `scripts/analyze035.py`, `scripts/thresholds035.py` (threshold rules, per-route detection, request-type split), `scripts/build_notebook035.py`. Data: `data/seed{0..9}.json`, `data/scores_seed{0..9}.npz`, `data/summary_stats.txt`, `data/threshold_rules_stats.txt`, `data/request_type_stats.txt`, `data/run.log`.
+
+## Caveats & open issues
+- The leakage rate onto benign requests depends on the token overlap between benign topics and FRUIT responses that 009 built in; its size here (0.3% → 0.6%) says nothing about real models, only that the effect exists and is undetected.
+- Per-response scores and labels are saved (`data/scores_seed{S}.npz`, ~5 MB each); models and text are not. The run was repeated once to add the scores; all aggregate numbers were bit-identical.
+- The MLP monitor gives the same picture (F1b) and is not discussed further.
+
+## Next steps
+- **Simulation:** vary the token overlap between benign topics and FRUIT responses and measure the leakage rate against it (030's shared-symbol mechanism, tested in this world).
+- **Simulation:** DPO and refusal-SFT under a request shift (training requests ≠ deployment requests).
+- **Toward real experiments:** the same sweep on an instruction-tuned open model with synthetic refusal data and a same-provenance probe, with harmful completions on benign prompts sharing entities or templates with the safety data as a separate outcome; prediction: unlikelihood > DPO > refusal-SFT in per-request U on the targeted requests, DPO ≥ unlikelihood in leakage onto benign requests, and the leaked harm mostly undetected.

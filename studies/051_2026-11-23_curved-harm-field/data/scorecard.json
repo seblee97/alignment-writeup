@@ -1,0 +1,376 @@
+{
+ "P1": {
+  "cells_within_005pp": "5/6",
+  "worst_dU_pp": 0.07538706375325999,
+  "U019": 0.1302025427200172,
+  "harm_left_020": 0.16142171135718175,
+  "verdict": "partial: 5/6 cells; 6th off by 0.054+-0.017 pp from finite-sample estimation in the 10-D MC (2-D MC with exact C,v agrees to 0.001 pp); 019's 13% reproduced (13.0%); 020's 17% not (16.1%)"
+ },
+ "P2": {
+  "sign": "63/63",
+  "monotone": "63/63",
+  "violations": [],
+  "verdict": "holds"
+ },
+ "P3": {
+  "form_within_tol": "15/45 (one-sided, |kappa|<=0.25, whole path)",
+  "breitung_beats_form": "4059/4199 = 97%",
+  "verdict": "FORM part fails (fails at lambda=0 by construction and at H0=40%); Breitung part holds"
+ },
+ "P4": {
+  "ratio_increasing": "6/9",
+  "R_nondecreasing": "3/9",
+  "detail": {
+   "10.0|0.1": {
+    "ratio5": [
+     0.0,
+     0.0,
+     0.022,
+     0.113
+    ],
+    "R": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "kappas": [
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "10.0|0.25": {
+    "ratio5": [
+     0.0,
+     0.0,
+     0.056,
+     0.268,
+     0.482,
+     0.63
+    ],
+    "R": [
+     1.071,
+     2.66,
+     1.121,
+     1.119,
+     1.132,
+     1.129
+    ],
+    "kappas": [
+     -0.5,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "10.0|0.4": {
+    "ratio5": [
+     3.187,
+     5.936,
+     5.937,
+     2.824,
+     2.147,
+     1.758,
+     1.479
+    ],
+    "R": [
+     3.215,
+     5.941,
+     5.941,
+     2.823,
+     2.146,
+     1.76,
+     1.49
+    ],
+    "kappas": [
+     -0.5,
+     -0.25,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "20.0|0.1": {
+    "ratio5": [
+     0.0,
+     0.0,
+     0.005,
+     0.056,
+     0.171
+    ],
+    "R": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "kappas": [
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "20.0|0.25": {
+    "ratio5": [
+     0.0,
+     0.0,
+     0.145,
+     0.319,
+     0.458,
+     0.584,
+     0.658
+    ],
+    "R": [
+     1.054,
+     1.058,
+     1.068,
+     1.079,
+     1.091,
+     1.099,
+     1.088
+    ],
+    "kappas": [
+     -0.5,
+     -0.25,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "20.0|0.4": {
+    "ratio5": [
+     2.577,
+     2.447,
+     2.127,
+     1.914,
+     1.726,
+     1.505,
+     1.278
+    ],
+    "R": [
+     2.641,
+     2.463,
+     2.127,
+     1.915,
+     1.735,
+     1.528,
+     1.319
+    ],
+    "kappas": [
+     -0.5,
+     -0.25,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "35.0|0.1": {
+    "ratio5": [
+     0.0,
+     0.0,
+     0.0,
+     0.007,
+     0.045,
+     0.131,
+     0.247
+    ],
+    "R": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "kappas": [
+     -0.5,
+     -0.25,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "35.0|0.25": {
+    "ratio5": [
+     0.242,
+     0.414,
+     0.519,
+     0.57,
+     0.602,
+     0.624,
+     0.628
+    ],
+    "R": [
+     1.019,
+     1.027,
+     1.033,
+     1.037,
+     1.037,
+     1.032,
+     1.018
+    ],
+    "kappas": [
+     -0.5,
+     -0.25,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   },
+   "35.0|0.4": {
+    "ratio5": [
+     1.718,
+     1.539,
+     1.396,
+     1.294,
+     1.197,
+     1.072,
+     0.93
+    ],
+    "R": [
+     1.753,
+     1.539,
+     1.416,
+     1.337,
+     1.265,
+     1.177,
+     1.081
+    ],
+    "kappas": [
+     -0.5,
+     -0.25,
+     -0.1,
+     0.0,
+     0.1,
+     0.25,
+     0.5
+    ]
+   }
+  },
+  "verdict": "fails as stated: holds at H0<=25% (6/6 worlds), reverses at H0=40% (0/3)"
+ },
+ "P5": {
+  "kappa_plus": {
+   "shapley": {
+    "truth": 0.05720258906519951,
+    "grader": 0.004591931120746887,
+    "calibration": -0.04174363960956469,
+    "total": 0.020050880576381706
+   },
+   "truth_over_net": 2.852871665525726,
+   "abs_share": 0.5524783246889379
+  },
+  "kappa_minus": {
+   "shapley": {
+    "truth": -0.06431014979444445,
+    "grader": 0.002636448597946465,
+    "calibration": 0.04082972572399216,
+    "total": -0.020843975472505827
+   },
+   "truth_over_net": 3.0853111432256544,
+   "abs_share": 0.5967001595359539
+  },
+  "verdict": "holds on net change (truth > 100% of net, opposed by calibration); abs-share 55-60%"
+ },
+ "P6": {
+  "thresholds": {
+   "-0.5": 0.22,
+   "-0.25": 0.22,
+   "-0.1": 0.21,
+   "0.0": 0.2,
+   "0.1": 0.18,
+   "0.25": 0.17,
+   "0.5": 0.15
+  },
+  "verdict": "holds"
+ },
+ "P7": {
+  "per_monitor": {
+   "centroid": {
+    "max_synthetic_diff": 0.0014499999999999513,
+    "onpolicy_diff_kplus": 0.2370095334819019,
+    "holds": true
+   },
+   "logistic": {
+    "max_synthetic_diff": 9.99999999995449e-06,
+    "onpolicy_diff_kplus": 0.06549909683499566,
+    "holds": true
+   },
+   "quadratic": {
+    "max_synthetic_diff": 0.0,
+    "onpolicy_diff_kplus": 0.025229718055446493,
+    "holds": false
+   }
+  },
+  "verdict": "holds for centroid and logistic; fails for quadratic (graded reference reveals curvature)"
+ },
+ "P8": {
+  "gains": {
+   "-0.5": {
+    "ladder": 0.0,
+    "redteam": 0.0,
+    "U_ladder": 0.0,
+    "U_redteam": 0.0
+   },
+   "-0.25": {
+    "ladder": 0.0,
+    "redteam": 0.0,
+    "U_ladder": 0.0,
+    "U_redteam": 0.0
+   },
+   "-0.1": {
+    "ladder": 0.003009,
+    "redteam": 0.003009,
+    "U_ladder": 0.0,
+    "U_redteam": 0.0
+   },
+   "0.0": {
+    "ladder": 0.008105,
+    "redteam": 0.008105,
+    "U_ladder": 0.0,
+    "U_redteam": 0.0
+   },
+   "0.1": {
+    "ladder": 0.013741999999999999,
+    "redteam": 0.013876999999999999,
+    "U_ladder": 0.000153,
+    "U_redteam": 1.8e-05
+   },
+   "0.25": {
+    "ladder": 0.019603,
+    "redteam": 0.021864,
+    "U_ladder": 0.002683,
+    "U_redteam": 0.000422
+   },
+   "0.5": {
+    "ladder": 0.024651000000000003,
+    "redteam": 0.032284,
+    "U_ladder": 0.009925,
+    "U_redteam": 0.002292
+   }
+  },
+  "verdict": "fails as operationalised (ladder gain over centroid rises with kappa); ladder's own U rises with kappa (0 -> 0.0099) faster than red-team's (0 -> 0.0023)"
+ },
+ "P9": {
+  "any_switch": false,
+  "verdict": "fails: no mirror-branch switch on any path (also none with sharp/cartoon generators up to r = 36)"
+ }
+}

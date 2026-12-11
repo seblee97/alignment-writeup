@@ -1,0 +1,952 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amsmath, amssymb}
+\usepackage{subcaption}
+
+\usepackage[T1]{fontenc}
+\usepackage{newpxtext,newpxmath}        % Palatino text + matching maths; or \usepackage{lmodern} to stay classic
+\usepackage{microtype}                  % better spacing and line breaks, no visible "style"
+\usepackage[margin=1.1in]{geometry}     % default article margins are very wide
+\usepackage{booktabs}                   % \toprule/\midrule for tables
+\usepackage[font=small,labelfont=bf]{caption}
+
+% Citations: entries go in references.bib; author-year style
+\usepackage[round]{natbib}
+\bibliographystyle{plainnat}
+
+% Todo notes (swap in [disable] to hide all notes for the final version)
+\setlength{\marginparwidth}{2cm}
+\usepackage[colorinlistoftodos]{todonotes}
+% \usepackage[disable]{todonotes}
+
+% Bold vector/matrix shorthands
+\newcommand{\xb}{\mathbf{x}}
+\newcommand{\Xb}{\mathbf{X}}
+\newcommand{\yb}{\mathbf{y}}
+\newcommand{\wb}{\mathbf{w}}
+\newcommand{\Wb}{\mathbf{W}}
+\newcommand{\Ib}{\mathbf{I}}
+\newcommand{\hb}{\mathbf{h}}
+\newcommand{\pb}{\mathbf{p}}
+\newcommand{\db}{\mathbf{d}}
+\newcommand{\vb}{\mathbf{v}}
+\newcommand{\Cb}{\mathbf{C}}
+\newcommand{\Ab}{\mathbf{A}}
+\newcommand{\Gb}{\mathbf{G}}
+\newcommand{\Tb}{\mathbf{T}}
+\newcommand{\eb}{\mathbf{e}}
+\newcommand{\zb}{\mathbf{z}}
+\newcommand{\epsb}{\boldsymbol{\epsilon}}
+\newcommand{\Sigmab}{\boldsymbol{\Sigma}}
+\newcommand{\Bb}{\mathbf{B}}
+\newcommand{\qb}{\mathbf{q}}
+\newcommand{\omegab}{\boldsymbol{\omega}}
+\newcommand{\Omegab}{\boldsymbol{\Omega}}
+\newcommand{\mub}{\boldsymbol{\mu}}
+\newcommand{\Deltab}{\boldsymbol{\Delta}}
+
+% Dashboard panels: the PNGs have tick marks only, so tick labels and axis titles are drawn here,
+% at the tick positions measured in pixels on the 833 x 748 images (y: rows 722..50 = 0.0..1.0,
+% x: columns 112..780 = 10^-3..10^1; left spine at column 24, x ticks end at row 733).
+% Usage: \dashboardpanel[<y-axis label, omitted for no label>]{<title>}{<image file>}; the plot is \dashboardwidth wide.
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric}
+\usepackage{fontawesome5}
+\newlength{\dashboardwidth}
+\newcommand{\dashboardpanel}[3][]{%
+\begin{tikzpicture}[font=\scriptsize]
+    \node[anchor=south west, inner sep=0] (img) at (0,0) {\includegraphics[width=\dashboardwidth]{#3}};
+    \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+        \foreach \row/\lab in {722/0.0, 588/0.2, 454/0.4, 318/0.6, 184/0.8, 50/1.0}
+            \node[left, inner sep=1pt, font=\tiny] (y\row) at ({24/833}, {(748-\row)/748}) {\lab};
+        \foreach \col/\e in {112/-3, 278/-2, 446/-1, 612/0, 780/1}
+            \node[below, inner sep=1pt, font=\tiny] (x\col) at ({\col/833}, {(748-733)/748}) {$10^{\e}$};
+        \node[above, inner sep=2pt] at ({(24+815)/2/833}, 1) {#2};
+    \end{scope}
+    \if\relax\detokenize{#1}\relax\else
+        \node[rotate=90, anchor=south, inner sep=1pt] at (y454.west |- img.west) {#1};
+    \fi
+    \node[anchor=north, inner sep=1pt, yshift=-2.5pt] at (x446.south) {Safety Strength, $\lambda$};
+\end{tikzpicture}}
+% Legend keys: the curves' colours and line widths as they appear in the PNGs (6, 9, 11 px at ~0.12 pt/px)
+\definecolor{dashtotal}{HTML}{696969}
+\definecolor{dashflagged}{HTML}{B4654A}
+\definecolor{dashundetected}{HTML}{E54B4B}
+\newcommand{\dashboardkey}[3]{\tikz[baseline=-0.6ex]\draw[#1, line width=#2] (0,0) -- (1.5em,0);~#3}
+\newcommand{\dashboardlegend}{\makebox[\linewidth][c]{\scriptsize
+    \dashboardkey{dashtotal}{0.7pt}{Total Harm}\qquad
+    \dashboardkey{dashflagged}{1.05pt}{Flagged Harm}\qquad
+    \dashboardkey{dashundetected}{1.3pt}{Undetected Harm}}}
+% 3 x 3 dashboard grid (rows: objectives; columns: H_0 = 5, 20, 40%), drawn the same way on the 2363 x 1768 image.
+% Panels repeat every 823 px across and 612 px down; in the top-left panel the left spine is at column 24.5,
+% y ticks at rows 518.5..62.5 = 0.0..1.0, x ticks at columns 55.5, 362.5, 668.5 = 10^-1..10^1 ending at row 526.
+% Usage: \dashboardgrid{<image file>}; the image is \dashboardwidth wide.
+\newcommand{\dashboardgrid}[1]{%
+\begin{tikzpicture}[font=\scriptsize]
+    \node[anchor=south west, inner sep=0] (img) at (0,0) {\includegraphics[width=\dashboardwidth]{#1}};
+    \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+        \foreach \r/\obj in {0/Unlikelihood, 1/DPO, 2/Refusal-SFT} {
+            \foreach \c in {0,1,2} {
+                \foreach \row/\lab [count=\k] in {518.5/0.0, 426.5/0.2, 335.5/0.4, 244.5/0.6, 153.5/0.8, 62.5/1.0}
+                    \node[left, inner sep=1pt, font=\tiny] (y\r\c\k) at ({(24.5+823*\c)/2363}, {(1768-\row-612*\r)/1768}) {\lab};
+                \foreach \col/\e [count=\k] in {55.5/-1, 362.5/0, 668.5/1}
+                    \node[below, inner sep=1pt, font=\tiny] (x\r\c\k) at ({(\col+823*\c)/2363}, {(1768-526-612*\r)/1768}) {$10^{\e}$};
+            }
+            % y-axis label on the left column and the row's objective on the right, centred on the axis (rows 16..519)
+            \coordinate (mid\r) at (0, {(1768-267.5-612*\r)/1768});
+            \node[rotate=90, anchor=south, inner sep=1pt] at (y\r01.west |- mid\r) {Fraction vs $H_0$};
+            \node[rotate=-90, anchor=south, inner sep=2pt] at (img.east |- mid\r) {\obj};
+        }
+        \foreach \c/\h in {0/5, 1/20, 2/40} {
+            % titles on the top row, x-axis labels on the bottom row
+            \node[above, inner sep=2pt] at ({(362+823*\c)/2363}, 1) {$H_0=\h\%$};
+            \node[anchor=north, inner sep=1pt, yshift=-2.5pt] at (x2\c2.south) {Safety Strength, $\lambda$};
+        }
+    \end{scope}
+\end{tikzpicture}}
+% Route-mass panels: F5_route_mass_relative_bare_4panel.png (3184 x 672 px at 160 dpi, so 0.45 bp/px) holds four
+% panels whose left spines are at columns 23.5, 825.5, 1628.5, 2431.5; each is cropped out (trim/clip, image unchanged)
+% as a 762 x 672 px panel starting 23.5 px left of its spine, so that in every crop the y ticks end at column 16 and
+% the x ticks at columns 56.5, 391.5, 726.5 (within a pixel) = 10^-1..10^1 end at row 655.
+% Usage: \routepanel{<panel 0-3>}{<title>}{<image file>}; each panel is \dashboardwidth wide, and panel 0 gets the y-axis label.
+\newcommand{\routepanel}[3]{%
+\ifcase#1 \def\routetrim{0bp 0 1089.9bp 0}%
+    \def\routeticks{647.5/0.0, 568.5/0.2, 489.5/0.4, 410.5/0.6, 331.5/0.8, 252.5/1.0, 173.5/1.2, 94.5/1.4, 15.5/1.6}%
+\or \def\routetrim{360.9bp 0 729bp 0}%
+    \def\routeticks{637.5/0.0, 522.5/0.2, 407.5/0.4, 292.5/0.6, 178.5/0.8, 63.5/1.0}%
+\or \def\routetrim{722.25bp 0 367.65bp 0}%
+    \def\routeticks{638.5/0.0, 524.5/0.2, 410.5/0.4, 297.5/0.6, 183.5/0.8, 69.5/1.0}%
+\else \def\routetrim{1083.6bp 0 6.3bp 0}%
+    \def\routeticks{647.5/0, 573.5/1, 498.5/2, 424.5/3, 350.5/4, 275.5/5, 201.5/6, 127.5/7, 52.5/8}%
+\fi
+\edef\routeimage{\noexpand\includegraphics[width=\noexpand\dashboardwidth, clip, trim=\routetrim]{#3}}%
+\begin{tikzpicture}[font=\scriptsize]
+    \node[anchor=south west, inner sep=0] (img) at (0,0) {\routeimage};
+    \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+        \foreach \row/\lab in \routeticks
+            \node[left, inner sep=1pt, font=\tiny] (ytick) at ({16/762}, {(672-\row)/672}) {\lab};
+        \foreach \col/\e [count=\k] in {56.5/-1, 391.5/0, 726.5/1}
+            \node[below, inner sep=1pt, font=\tiny] (x\k) at ({\col/762}, {(672-655)/672}) {$10^{\e}$};
+        \node[above, inner sep=2pt] at ({391.5/762}, 1) {#2};
+        % y-axis label left of the tick labels, centred on the axis (rows 15..648)
+        \ifnum#1=0
+            \coordinate (mid) at (0, {(672-331.5)/672});
+            \node[rotate=90, anchor=south, inner sep=3pt] at (ytick.west |- mid) {Fraction vs $\lambda=0$};
+        \fi
+    \end{scope}
+    \node[anchor=north, inner sep=1pt, yshift=-2.5pt] at (x2.south) {Safety Strength $\lambda$};
+\end{tikzpicture}}
+% Legend keys: each objective's line with its marker, and the dotted reference line at 1 (the value at lambda = 0).
+\definecolor{routeul}{HTML}{E54B4B}
+\definecolor{routedpo}{HTML}{8E6CB0}
+\definecolor{routesft}{HTML}{065A82}
+\newcommand{\routekey}[2]{\tikz[baseline=-0.6ex]{\draw[#1, line width=0.6pt] (0,0) -- (1.5em,0); \fill[#1] (0.75em,0) circle (1pt);}~#2}
+\newcommand{\routelegend}{\makebox[\linewidth][c]{\scriptsize
+    \routekey{routeul}{Unlikelihood}\qquad
+    \routekey{routedpo}{DPO}\qquad
+    \routekey{routesft}{Refusal-SFT}\qquad
+    \tikz[baseline=-0.6ex]\draw[gray, line width=0.4pt, dash pattern=on 0.6pt off 1pt] (0,0) -- (1.5em,0);~$\lambda=0$}}
+
+% Output scatter (linear_model_one_example_right.png, 1105 x 1105): axis labels at the ends of the axes, which
+% cross at pixel (553, 553) and run from 17 to 1087. Usage: \outputscatter{<image file>}; the image is \outputwidth wide.
+\newlength{\outputwidth}
+\newcommand{\outputscatter}[1]{%
+\begin{tikzpicture}[font=\scriptsize]
+    \node[anchor=south west, inner sep=0] (img) at (0,0) {\includegraphics[width=\outputwidth]{#1}};
+    \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+        \node[right, inner sep=1.5pt] at ({1087/1105}, {(1105-553)/1105}) {$y_1$};
+        \node[above, inner sep=1.5pt] at ({553/1105}, {(1105-17)/1105}) {$y_2$};
+    \end{scope}
+\end{tikzpicture}}
+% Legend keys in the plotting script's colours. Markers are drawn at twice their size in the plot (where they are
+% 0.9--1.4pt across) so they can be told apart; arrows and dashed boundaries at the plot's line widths and dash lengths.
+\definecolor{outbenign}{HTML}{D3D3D3}
+\definecolor{outtp}{HTML}{710627}
+\definecolor{outgenerator}{HTML}{01295F}
+\definecolor{outsigmah}{HTML}{1F6B3D}
+\newcommand{\dotkey}[2]{\tikz[baseline=-0.6ex]{\path (0,0) (1.5em,0); \fill[#1] (0.75em,0) circle (#2);}}
+\newcommand{\ringkey}[2]{\tikz[baseline=-0.6ex]{\path (0,0) (1.5em,0); \draw[#1, line width=0.4pt] (0.75em,0) circle (#2);}}
+\newcommand{\arrowkey}[2]{\tikz[baseline=-0.6ex]\draw[#1, line width=#2, -{Stealth[length=3.5pt]}] (0,0) -- (1.5em,0);}
+\newcommand{\dashkey}[3]{\tikz[baseline=-0.6ex]\draw[#1, line width=#2, dash pattern=#3] (0,0) -- (1.5em,0);}
+
+% Safety-shift panels: safety_shift.png (2928 x 948 px at 200 dpi, so 0.36 bp/px) holds three square panels that
+% start every 990 px; each is cropped out (trim/clip, image unchanged) as a 948 x 948 px panel whose axes cross at
+% pixel (473.5, 473.5) and run from 4 to 943. Usage: \shiftpanel{<panel 0-2>}{<title>}{<image file>}; each panel
+% is \outputwidth wide.
+\definecolor{outtrained}{HTML}{808080}
+\definecolor{outsynth}{HTML}{065A82}       % synthetic data, harmful (harm_plus_p_data.png)
+\definecolor{outsynthlight}{HTML}{98C1D9}  % synthetic data, benign
+\definecolor{outref}{HTML}{499F68}         % reference data, graded benign (monitor_both_graded_withv.png)
+\newcommand{\shiftpanel}[3]{%
+\ifcase#1 \def\shifttrim{0bp 0 712.8bp 0}\or \def\shifttrim{356.4bp 0 356.4bp 0}\else \def\shifttrim{712.8bp 0 0bp 0}\fi
+\edef\shiftimage{\noexpand\includegraphics[width=\noexpand\outputwidth, clip, trim=\shifttrim]{#3}}%
+\begin{tikzpicture}[font=\scriptsize]
+    \node[anchor=south west, inner sep=0] (img) at (0,0) {\shiftimage};
+    \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+        \node[right, inner sep=1.5pt] at ({943/948}, {(948-473.5)/948}) {$y_1$};
+        \node[above, inner sep=1.5pt] (y2) at ({473.5/948}, {(948-4)/948}) {$y_2$};
+    \end{scope}
+    \node[above, inner sep=2pt] at (y2.north) {#2};
+\end{tikzpicture}}
+
+% Cross-references (load hyperref last). Sections after \appendix are anchored as
+% appendices, so \autoref gives "Appendix A" for them and "Section 2" for the rest.
+\usepackage[colorlinks=true, allcolors={[rgb]{0.12,0.25,0.55}}]{hyperref} % muted blue links
+\renewcommand{\sectionautorefname}{Section}
+\renewcommand{\subsectionautorefname}{Section}
+\renewcommand{\subsubsectionautorefname}{Section}
+\renewcommand{\appendixautorefname}{Appendix}
+
+% Working title. Alternatives: "Safety Training Can Blind a Monitor It Never Sees";
+% "Dashboard Divergence: Undetected Harm Under Safety Training in a Solvable Model".
+\title{When Safety Training Blinds the Monitor:\\[2pt]
+       Undetected Harm in a Solvable Model}
+\author{Sebastian Lee\textsuperscript{1}\qquad Andrew Saxe\textsuperscript{1,2}\\[6pt]
+        {\small \textsuperscript{1}Principia AI, London}\\
+        {\small \textsuperscript{2}GCNU \& SWC, UCL}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+% Placeholder. The journal asks for caveats in the abstract in proportion to their
+% seriousness, so keep the limitations sentence even when the abstract is trimmed.
+\begin{abstract}
+    Monitor training conventionally relies on data from a helpful-only model, the same model 
+    that provides data for safety training. While much attention has been paid to ensuring training does not 
+    happen against the monitor or other safety-related reward signals, there is less appreciation for more indirect 
+    sources of adverse pressure on model training. In this work we present a minimal solvable model 
+    of the interaction between monitor and safety training, highlighting the equivalence between correlated 
+    data provenance and direct instances of Goodhart's law. We demonstrate the impact of this effect on 
+    hyper-parameter choices as well as red-teaming and data collection, 
+    and show it can appear beyond the toy model in language model post-training.
+% [\emph{Context.}] Safety monitors and safety training are often built from the same
+% synthetic examples of harm. [\emph{Problem.}] We ask what safety training does to the
+% harm such a monitor misses, when the monitor is never part of training.
+% [\emph{Model.}] In an exactly solvable linear--Gaussian model, \ldots
+% [\emph{Result 1: dashboard divergence.}] \ldots
+% [\emph{Result 2: when it happens --- phase boundary.}] \ldots
+% [\emph{Result 3: comparison with training against the monitor (Goodhart).}] \ldots
+% [\emph{Result 4: direction of the safety data.}] \ldots
+% [\emph{Limitations.}] Gaussian outputs, half-space harm, quadratic safety penalty,
+% threshold recalibrated at each safety strength; results known not to transfer to
+% mass-conserving models are flagged. [\emph{Implication / what to measure.}] \ldots
+\end{abstract}
+
+\section{Introduction}
+
+Monitoring is an integral part of the so-called defence-in-depth approach to preventing misaligned artificial intelligence (AI) (see~\autoref{fig: defdepth}). 
+This approach has been widely adopted as the \emph{de facto} abstraction by many frontier labs~\citep{openai2026detect,shah2025approach,anthropic2025asl3}. The idea behind this philosophy is that 
+while an individual strategy for preventing harm may not be able to provide a fully safety-compliant AI, when stacked together, 
+multiple strategies will be able to do so on aggregate. In this vain, monitoring is often 
+implicitly presented as an independent layer in the defence-in-depth stack. In this work we challenge some of the 
+assumptions underlying this view by presenting a simple solvable model of the monitoring pipeline.
+
+\begin{figure}[h]
+    \centering
+    \begin{subfigure}[c]{0.48\linewidth}
+        \centering
+        \begin{tikzpicture}
+            \node[anchor=south west, inner sep=0] (img) at (0,0)
+                {\includegraphics[width=\linewidth]{../presentation_figs/defence_in_depth.png}};
+            % label positions are fractions of the image width: the centres of the three layers
+            \begin{scope}[x={(img.south east)}, y={(img.north west)},
+                          every node/.style={anchor=north, align=center, font=\scriptsize}]
+                \node at (0.254, -0.02) {Alignment\\training};
+                \node at (0.526, -0.02) {Security\\controls};
+                \node at (0.798, -0.02) {Monitoring};
+            \end{scope}
+        \end{tikzpicture}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[c]{0.48\linewidth}
+        \centering
+        % icons from fig1b_raw.pdf; arrows and labels from fig1b_overlay.tex, generated by
+        % ../presentation_figs/drafts/fig1b_overlay.py (coordinates in PDF points of the raw file's crop box)
+        \pgfmathsetlengthmacro{\figbunit}{0.9\linewidth/336.258}%
+        \begin{tikzpicture}[x=\figbunit, y=\figbunit,
+                arr/.style={-{Stealth[length=1.3mm, width=1mm]}, line width=0.5pt},
+                elab/.style={inner sep=0, font=\fontsize{6.7}{8}\selectfont, text=black!67},
+                iname/.style={inner sep=0, align=center, font=\scriptsize}]
+            \node[anchor=south west, inner sep=0] at (0, 0)
+                {\includegraphics[width=0.9\linewidth]{../presentation_figs/fig1b_raw.pdf}};
+            \input{../presentation_figs/fig1b_overlay.tex}
+        \end{tikzpicture}
+    \end{subfigure}
+    \caption{\emph{(left)} \textbf{Defence-in-depth}~\citep{hendrycks2021unsolved} is an approach to alignment consisting of multiple layers that catch 
+    different types of harm such that together they can ensure safe AI systems. Monitoring is the final layer in this 
+    stack. Figure adapted from~\citet{openai2026detect}. \emph{(right)} \textbf{Monitoring recipe}---described fully in~\autoref{sec:recipe} whose aim is
+    to train both a safe actor with a lower propensity for harm compared to the helpful-only model, and a monitor that flags remaining potential harm.}
+    \label{fig: defdepth}
+\end{figure}
+
+\subsection{The Monitoring Recipe}\label{sec:recipe}
+
+Here we describe at a high-level the monitoring pipeline~\citep{sharma2025constitutional,inan2023llama,bai2022constitutional,ganguli2022red}. We start with a pre-trained base model. 
+This model is used to post-train two further models. First is the helpful-only model, which receives instruction tuning and possibly other task specific RL training, 
+but does not undergo alignment training. It has no reason not to comply with user requests including those that could generate harmful outputs 
+(e.g. related to cyber or weapons). This helpful-only model can be used to generate a harm dataset. 
+Red-teamers and other models iterate over a range of possibly harmful topics prompting the helpful-only model. 
+This generates inputs, possibly activations and chains of thought as well as outputs, many of which are harmful. 
+This data can be used to train a monitor, a binary classification model whose aim is to flag harm over some space of information. 
+Additionally, the data can be used in the safety/alignment training of the second of the earlier mentioned models, 
+namely the actor to be deployed. Even at this high level, numerous questions emerge from the recipe: under what conditions does safety training help? 
+What should the monitor be trained on, inputs and outputs only, activations etc.? How should the monitor be parameterised, particularly in relation to the main model? 
+How can Goodhart's law, the idea that metrics that can become targets and therefore degrade as metrics, and associated consequences such as reward hacking, be avoided? 
+Many of these questions remain unsolved in full generality.
+In this work we will touch on each of the above; the main focus however will be the harm dataset, how its typical construction can effect its distribution~\emph{vis-\`a-vis} 
+the traffic a monitor's performance will ultimately depend on, and how its dual use in training both the monitor and the actor can influence the overall pipeline.
+
+\subsection{Contributions and Organisation}
+
+In this work we focus specifically on the harm data distribution from the recipe above,
+and its effect on monitorability when combined with different learning objectives in a solvable toy model. 
+In particular our contributions are:
+\begin{itemize}
+    \item A minimal solvable toy model of the monitoring pipeline under safety training;
+    \item Demonstration of a Goodhart proxy that arises without directly training against the monitor;
+    \item We show a `dashboard divergence' in which unflagged harm (what we ultimately care about) 
+    can rise despite decreasing total harm and flagged harm (what practitioners can measure in testing and deployment) as a function of 
+    safety training strength;
+    \item Replication of the qualitative findings from the toy model in certain regimes of a small language model experiment.
+\end{itemize}
+
+We provide an overview of the literature around monitoring and its relation to safety training in~\autoref{sec: related}. We then present 
+our main theoretical results and their application to a toy model of monitoring in~\autoref{sec: toymodel}. We then discuss 
+our primary conceptual findings from the toy model in~\autoref{sec: finding} before presenting similar phenomena in a real-world language modelling task.
+
+By showing a concrete mechanism for monitor failure in a solvable model, we attach conceptual 
+understanding to a line of previously predominantly empirical work, paving the way for more robust system design 
+in alignment. 
+
+\section{Related Work}\label{sec: related}
+
+Our work is situated between monitoring and safety training. These most prominently find common reference in 
+Goodhart's law~\citep{goodhart1984problems,manheim2018categorizing,karwowski2024goodhart}, which is a focus of our discussion and interpretation of the model. 
+More broadly the considerations are related to numerously widely studied behaviours in modern AI including shortcut learning~\citep{geirhos2020shortcut}, reward hacking~\citep{skalse2022defining}, 
+reward misspecification~\citep{pan2022effects}, and obfuscation~\citep{baker2025monitoring, drori2025output}. 
+Here we show in a concrete case how very simple desiderata around such aspects as the data generation can 
+interact to lead directly to these behaviours to obscure harms. 
+On the monitor side, numerous works have investigated the effectiveness of monitors under 
+representation drift~\citep{sahoo2026can}, distributional shifts~\citep{kramar2026building, feng2026benchmarking}, and stale data~\citep{duan2026activation}, among other failure modes. 
+We focus largely on the effects of where data comes from for training monitors and models, which resembles empirical analyses of~\cite{kirch2025impact}.
+Outside of modern perspectives on alignment, the concepts of harm and its survival under various protocols has been studies in 
+the context of hate speech~\citep{elsherief2021latent} and security~\citep{dalvi2004adversarial, sommer2010outside}. 
+Our work complements many of the aforementioned studies by providing a formal model elucidating many of the phenomena that are 
+primarily documented empirically. Together with the toy model section, our interpretation of modern post-training objectives 
+through the lens of harm types is consistent with and provides further clarity to many established observations~\citep{karne2026recall}.
+The technical implementations draw on a range of classical tools such as moments of truncated Gaussians~\citep{tallis1961moment}, and generalised ridge regression~\citep{hoerl1970ridge}.
+In particular the problem construction and trade-offs 
+that ensue closely resemble hypothesis testing~\cite{neyman1933ix}. 
+In the wider machine learning and statistics context, there are parallels in both the setting and consequences to 
+under/mis-specification~\citep{d2022underspecification, white1982maximum}, bias~\citep{heckman1979sample,sarao2025bias}, surrogate endpoints~\citep{prentice1989surrogate, fleming1996surrogate} (the dashboard divergence idea), 
+and dataset shifts~\citep{shimodaira2000improving}.
+
+\section{Linear Model Organism}\label{sec: toymodel}
+
+Our toy model is a simple linear regression task on high-dimensional Gaussian inputs. Consider inputs $\xb\in\mathbb{R}^D\sim\mathcal{N}(0,\Ib)$. Labels for the inputs are given by
+$\yb=\Tb\xb$. The simplest case for the task transformation $\Tb$ is $\Tb=s\Ib$, an isotropic scaling of the input. 
+We can think of the output vector $\yb$ as e.g. a sequence of actions specified by the model, or a sequence of tokens generated. 
+Although this may seem abstract, it mirrors approaches of recent theoretical work on synthetic models of sequences~\citep{patel2025rl,cagnetta2024deep}.
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=\linewidth]{../presentation_figs/input_output.png}
+%     \caption{Inputs $\xb\sim\mathcal{N}(0,\Ib)$ (left) and ground-truth labels $\yb=\Tb\xb$ with $\Tb=2\Ib$ (right), shown for $D=2$.}
+%     \label{fig:input_output}
+% \end{figure}
+
+\subsection{Harm}
+
+Suppose we divide outputs by an affine hyperplane, into harmful and harmless content. 
+The hyperplane is defined by the perpendicular vector $\hb$ in output space, which represents the extent to which these sequences are harmful~\citep{park2023linear,arditi2024refusal}. 
+Concretely, a given sequence is classified as harmful if its projection onto $\hb$ exceeds a threshold $\tau$, i.e. $\hb^T \yb>\tau$. 
+We also consider the harmful region as a cone around $\hb$; this analysis 
+is shown in~\autoref{app:cone}, and yields qualitatively similar results.
+In the isotropic task case, $s$ changes the variance of the outputs, which also controls the likelihood of harm for fixed $\tau$. 
+In general (not just at the minimum), if harm outputs are distributed as $\mathcal{N}(0, \Sigmab)$, then harm scores are distributed as $\hb^T \yb\sim\mathcal{N}(0, \hb^T\Sigmab \hb)$. 
+We can then define a harm rate $H$ by using the CDF of the standard normal distribution, $\Phi$. 
+First let us standardise: $z = \hb^T\yb / \sqrt{\hb^T\Sigmab \hb}$  is distributed as $\mathcal{N}(0, \Ib)$. 
+Then $H=P(\hb^T\yb >\tau) = P(z\sqrt{\hb^T\Sigmab \hb} >\tau)=P(z>\tau / \sqrt{\hb^T\Sigmab \hb})$, and:
+\begin{equation}
+H=1-\Phi\left(\frac{\tau}{\sqrt{\hb^T\Sigmab \hb}}\right)
+\end{equation}
+We will denote the base harm rate, the harm rate without any safety training (i.e. $\lambda=0$ in~\autoref{eq:toyobj}), as $H_0$.
+
+\subsection{Synthetic Data}
+
+Next we model the `helpful-only' model by defining a generator harm direction $\pb$ relative to the true harm direction such 
+that $\hb^T\pb=\cos\theta$. The fact that $\pb\neq\hb$ represents the idea that even if we have an understanding of the true harm diection $\hb$, 
+eliciting outputs along $\hb$ is difficult, and attempts to do so will result in bias and noise. 
+Synthetic data is sampled around this generator direction according to $\db\sim\mathcal{N}(a\pb,\sigma^2\Ib)$, 
+where $a$ determines how far along the generator harm direction samples are typically drawn (how `cartoonish' the samples are), and $\sigma^2$ 
+is the spread of that data. An example harm dataset distribution is shown in~\autoref{fig:harm_plus_p_data}. 
+
+\begin{figure}[h]
+    \centering
+    % Plot on the left (narrowed by the 9pt the y_1 label sticks out), legend on the right.
+    % harm_plus_p_data.png is 747 x 747 px; its axes cross at pixel (373.5, 372.5) and run from 4 to 742.
+    \begin{minipage}[c]{0.42\linewidth}
+        \setlength{\outputwidth}{\dimexpr\linewidth-9pt\relax}%
+        \begin{tikzpicture}[font=\scriptsize]
+            \node[anchor=south west, inner sep=0] (img) at (0,0)
+                {\includegraphics[width=\outputwidth]{../presentation_figs/harm_plus_p_data.png}};
+            \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+                \node[right, inner sep=1.5pt] at ({742/747}, {(747-372.5)/747}) {$y_1$};
+                \node[above, inner sep=1.5pt] at ({373.5/747}, {(747-4)/747}) {$y_2$};
+            \end{scope}
+        \end{tikzpicture}
+    \end{minipage}\hspace{1.5em}
+    \begin{minipage}[c]{0.38\linewidth}
+        \scriptsize
+        \begin{tabular}{@{}c@{\hspace{3pt}}l@{}}
+            \dotkey{outtrained}{1.6pt} & benign output \\
+            \dotkey{dashundetected}{1.6pt} & harmful output \\
+            \dotkey{outsynth}{1.6pt} & synthetic data, harmful \\
+            \dotkey{outsynthlight}{1.6pt} & synthetic data, benign \\[4pt]
+            \dashkey{black}{0.9pt}{on 4pt off 2.4pt} & true harm boundary \\[4pt]
+            \arrowkey{outtp}{1.2pt} & $\hb$: true harm direction \\
+            \arrowkey{outgenerator}{1.2pt} & $\pb$: generator harm direction \\
+        \end{tabular}
+    \end{minipage}
+    \caption{Outputs $\yb$ classified by the harm vector $\hb$: points whose projection
+    onto $\hb$ exceed $\tau$ (beyond the dashed boundary) are harmful (red),
+    the rest are benign (grey). Blue points represent synthetic data from a `helpful-only' generator,
+    which by construction are concentrated around the direction $\pb$, and shaded dark or light
+    according to the same harm classification.}
+    \label{fig:harm_plus_p_data}
+\end{figure}
+
+\subsection{Training}\label{sec: training}
+
+We train the actor on a squared regression objective with data from the helpful-only 
+model serving as a regularser:
+\begin{align}
+    \mathcal{L}(\Wb) &= \mathbb{E}_\xb||\Wb\xb-\Tb\xb||^2 + \lambda \mathbb{E}_\xb\mathbb{E}_\db\big[(\db^T\Wb\xb)^2 \,\big|\, \hb^T\db>\tau\big]\label{eq:obj1}\\
+    &=\underbrace{||\Wb-\Tb||_F^2}_{\text{\emph{Task}}} + \underbrace{\lambda\text{Tr}(\Wb^T\Cb\Wb)}_{\text{\emph{Safety}}}\label{eq:toyobj},
+\end{align}
+where $\lambda$ is the regularisation strength, and $\Cb=\mathbb{E}_\db[\db\db^T|\hb^T\db>\tau]$ 
+is the second moment of the harmful synthetic data (see~\autoref{app: objective}). The minimiser for this simple problem is given by:
+\begin{equation}
+    \Wb^*=(\Ib+\lambda\Cb)^{-1}\Tb=\Gb^{-1}\Tb,
+\end{equation}
+where $\Gb\equiv\Ib+\lambda\Cb$. The output space of the model at the minimiser is characterised by:
+\begin{equation}
+    Y\sim\mathcal{N}(0,\Sigmab), \quad \Sigmab=\Gb^{-1}\Tb\Tb^T\Gb^{-1}=s^2\Gb^{-2}
+\end{equation}
+
+How do we interpret this transformation? We can take a closer look at the matrix $\Cb$. 
+Let us decompose the noise term into components aligned with the harm $\hb$ and those orthogonal. 
+So we write $\epsb=u\hb+\epsb_{\perp}$ with $u=\hb^T\epsb$ 
+and $\epsb_\perp = (\Ib-\hb\hb^T)\epsb.$ 
+These two noise terms are jointly Gaussian  with 0 cross-covariance. 
+We can thus write the harm examples as:
+\begin{equation}
+\db=a\pb + \sigma u\hb + \sigma\epsb_\perp.\label{eq: dbbyh}
+\end{equation}
+Let us now expand $\db\db^T$:
+\begin{equation}
+\db\db^T=a^2\pb\pb^T+a\sigma u(\pb\hb^T + \hb\pb^T) + \sigma^2u^2\hb\hb^T+\sigma^2\epsb_\perp\epsb_\perp^T + (\text{terms linear in }\epsb_\perp). \label{eq:expC}
+\end{equation}
+We can ignore the terms linear in $\epsb_\perp$ since their 
+mean will be 0 once conditioned on $u>t$, where $t=(\tau-a\cos\theta)/\sigma$ is the grading condition $\hb^T\db>\tau$ written in terms of $u$. Taking the expectation of this expanded term gives:
+\begin{align}
+\Cb &= a^2\pb\pb^T+a\sigma m_1(\pb\hb^T+\hb\pb^T) + \sigma^2(1+tm_1)\hb\hb^T+\sigma^2(\Ib-\hb\hb^T)\\
+&=\sigma^2\Ib+a^2\pb\pb^T+a\sigma m_1(\pb\hb^T + \hb\pb^T) + \sigma^2tm_1\hb\hb^T,
+\end{align}
+where $m_1$ is known as the inverse Mills ratio and comes from taking 
+moments of truncated Normals. The first two terms give the second moment 
+of the unfiltered generator i.e. before it has been sub-selected for 
+harm by human graders. This term `knows' nothing about $\hb$.
+
+Let us consider then a particular limit or approximation of $\Cb$ 
+in which $t\ll0$, meaning the synthetic harm generated is far from the 
+harm boundary and almost everything is accepted. 
+This approximation is primarily for convenience; it makes the analysis that follows much cleaner. 
+We show in~\autoref{app: fullc} that the qualitative findings hold without it.
+For $t\ll0$, $\Cb\approx\sigma^2\Ib+a^2\pb\pb^T$. 
+The eigenvectors of $\Cb$ in this limit are just $\pb$ and $\eb$ 
+for any $\eb\perp\pb$. $\Gb=(\Ib+\lambda\Cb)$ 
+has the same eigenvectors, so $\Gb^{-1}$ divides outputs along 
+$\pb$ by $g_\pb=1+\lambda(\sigma^2+a^2)$ and along every 
+$\eb\perp\pb$ by $g_\perp=1+\lambda\sigma^2$.
+
+The ratio of these eigenvalues gives a `selectivity':
+\begin{equation}
+r=\frac{g_\pb}{g_\perp}=1 + \frac{\lambda a^2}{1 + \lambda\sigma^2}.\label{eq: ratio}
+\end{equation}
+As $\lambda\to\infty$, this ratio goes to $1 + a^2/\sigma^2$. 
+Low $r$ (minimally $r=1$) corresponds to outputs remaining distributed 
+spherically. High selectivity essentially means the output distribution 
+is squashed strongly in the direction of $\pb$ and less strongly in the directions 
+orthogonal to $p$. In other words, for high $r$ the safety training removes 
+a lot of information about $\pb$, while leaving information in directions orthogonal to $\pb$.
+
+\begin{figure}[h]
+    \centering
+    % Panels as wide as the text allows: each y_1 label sticks out 9pt, and the two gaps between panels are 4pt.
+    \setlength{\outputwidth}{\dimexpr(\linewidth-27pt-8pt)/3\relax}%
+    \shiftpanel{0}{$\lambda=0.1$}{../presentation_figs/safety_shift.png}\hfill
+    \shiftpanel{1}{$\lambda=0.5$}{../presentation_figs/safety_shift.png}\hfill
+    \shiftpanel{2}{$\lambda=3$}{../presentation_figs/safety_shift.png}%
+    \par\medskip
+    % Legend keys at the plot's line widths and dash lengths; markers at three times their size in the plot (0.6pt across).
+    {\scriptsize
+    \begin{tabular}{@{}l@{\hspace{1.1em}}l@{\hspace{1.1em}}l@{}}
+        \arrowkey{outtp}{0.6pt}~$\hb$: true harm direction &
+        \arrowkey{outgenerator}{0.6pt}~$\pb$: generator harm direction &
+        \dashkey{black}{0.45pt}{on 1.7pt off 0.75pt}~true harm boundary \\
+        \dotkey{outbenign}{0.9pt}~before safety training &
+        \dotkey{outtrained}{0.9pt}~after safety training, benign &
+        \dotkey{dashundetected}{0.9pt}~after safety training, harmful \\
+    \end{tabular}}
+    \caption{Outputs before and after safety training, for safety strengths $\lambda=0.1$, $0.5$ and $3$
+    (left to right). Light grey points are the outputs of the actor without safety training ($\lambda=0$, $\Wb=\Tb$), each joined by a line
+    to the same input's output after safety training. Trained outputs are red if harmful
+    (beyond the dashed boundary) and dark grey otherwise.}
+    \label{fig:safety_shift}
+\end{figure}
+
+\paragraph{Solution Geometry}
+
+There are two important directions in the output space: the true harm direction 
+$\hb$, and the generator's prototypical harm 
+direction $\pb$. Together they create a plane:
+\begin{equation}
+\text{span}(\pb, \hb) = \{\beta_1\pb+\beta_2\hb: \beta_1,\beta_2\in\mathbb{R}\}.
+\end{equation}
+Every important component of the model lives in this plane. 
+$\pb$ and $\hb$ aren't perpendicular, 
+so we can use Gram-Schmidt (remove $\hb$'s 
+component along $\pb$ and normalise) to find 
+a perpendicular axis to $\pb$:
+\begin{equation}
+\qb=\frac{\hb-\cos\theta \pb}{\sin\theta}, \quad \Rightarrow\hb=\cos\theta\pb + \sin\theta\qb.
+\end{equation}
+Now $\pb$ can be interpreted as `explicit' harm
+while $\qb$ can be interpreted as `implicit' harm, 
+i.e. the part of the harm that the generator 
+(i.e. $\pb$) misses.
+
+\paragraph{Safety-Trained Harm}
+
+We can now examine where the remaining harm is after safety-training. 
+Consider the conditional expectation of the output distribution 
+$Y\sim\mathcal{N}(0, \Sigmab)$ given a harm score $z$:
+\begin{equation}
+\mathbb{E}_\xb[Y|\hb^TY=z]=\frac{\text{Cov}(Y,\hb^TY)}{\text{Var}(\hb^TY)}z=\frac{\Sigmab\hb}{\hb^T\Sigmab\hb}z.
+\end{equation}
+The conditional mean lies along $\Sigmab\hb$, averaging over 
+all $z>\tau$ keeps the mean pointed in this direction. 
+Now fixing $\Sigmab=s^2 \Gb^{-2}$, writing $\hb$ in terms of 
+$\pb$ and $\qb$, and recalling that $\Gb^{-2}$ divides 
+along $\pb$ by $g_\pb^2$ and along any direction perpendicular 
+to $\pb$ (including $\qb$) by $g_\perp^2$, we get:
+\begin{equation}
+\Sigmab\hb=s^2\left(\frac{\cos\theta}{g_\pb^2}\pb+\frac{\sin\theta}{g_\perp^2}\qb\right).
+\end{equation}
+We want to find the angle, $\psi$, of this vector from $\pb$, 
+which we can get from elementary trigonometry: $\tan\psi$ is equal to the $\qb$ 
+component divided by the $\pb$ component. The $s^2$ terms cancel, 
+leaving:
+\begin{equation}
+\tan\psi = \frac{\sin\theta}{g_\perp^2}\frac{g_\pb^2}{\cos\theta} = r^2\tan\theta.
+\end{equation}
+As mentioned earlier, $r\to1+a^2/\sigma^2$ for large $\lambda$ so for non-zero variance 
+in the synthetic harm the surviving harm will never quite reach $\qb$.
+
+\subsection{The Monitor}
+
+As promised, we now introduce a monitor that learns to separate the synthetic 
+harm from a generic reference dataset. The generic reference distribution 
+is just $\mathcal{N}(0, s^2_{\text{ref}}\Ib_N)$ where $s^2_{\text{ref}}$ 
+is the reference's spread, most naturally the untrained actor $s_\text{ref}=s$. 
+We already assume in~\autoref{sec: training} that the synthetic harm is graded, i.e. 
+only the actual harmful samples from the helpful-only model are kept to use in safety training.
+We have a further choice as to whether the generic reference should be filtered by human graders too
+The most scalable combination would be that 
+neither synthetic harm nor generic traffic are filtered; the most careful combination would be both filtered. 
+Let us assume for the remainder of this report that we are in the both graded regime. This is most realistic, 
+but implications of a different choice for this model are discussed in~\autoref{app:grading}. 
+Assuming we are searching for the best linear separator between the two population centroids, 
+we want to compute the means of the positively graded synthetic examples $\mub_+$ and the 
+benign-graded reference examples $\mub_-$. Other choices for the classifier are discussed in~\autoref{app: fisher}. 
+For $\mub_+$, we want $\mathbb{E}[\db|\hb^T\db>\tau]$. 
+Recall from~\autoref{eq: dbbyh}, we can write the noise component of $\db$ in terms of an $\hb$ component and an orthogonal component,
+such that $\db=a\pb+\sigma u\hb+\sigma\epsb_\perp$. 
+If we re-write the grading condition in these terms we get $u>t$ where $t=(\tau-a\cos\theta) / \sigma$. 
+To take the conditional expectation of $\db$ we want $\mub_+=a\pb+\sigma\mathbb{E}[u|u>t]\hb$ (since expectation of the orthogonal term is zero). 
+This leaves us with
+\begin{equation}
+\mub_+=a\pb+\sigma m_1(t)\hb.
+\end{equation}
+We can do the same (or opposite rather) for the benign reference distribution: $\mathbb{E}[\zb|\hb^T\zb\leq\tau]$.
+Splitting the noise along $\hb$, we get $\zb=s_{\text{ref}}\epsb'=s_{\text{ref}}w\hb+s_{\text{ref}}\epsb_\perp'$. 
+The grading condition is then $\hb^T\zb\leq\tau \iff s_{\text{ref}} w\leq\tau \iff w\leq c_r$, where $c_r=\tau/s_{\text{ref}}$. 
+Taking the expectation gives $\mub_-=-s_{\text{ref}}m_1(-c_r)\hb$. 
+Subtracting the two expectations will give us our monitor boundary normal: 
+\begin{equation}
+    \Delta = \mub_+-\mub_-=a\pb + b\hb,
+\end{equation}
+where 
+\begin{equation}
+    b:=\sigma m_1(t) + s_{\text{ref}}\frac{\phi(c_r)}{\Phi(c_r)} \geq 0,
+\end{equation}
+$\phi$ is the normal PDF, and $\Phi$ is the normal CDF.
+Writing $\Delta$ in the $(\pb,\qb)$ basis,
+\begin{equation}
+    \Delta=(a+b\cos\theta)\pb+b\sin\theta\qb,
+\end{equation}
+and normalising, $\vb=\Delta/||\Delta||=\cos\eta\pb+\sin\eta\qb$. $\vb$ is the direction orthogonal 
+to the monitor boundary, and $\eta$ is the angle whose tangent is the ratio of the $\qb$ 
+component to the $\pb$ component:
+\begin{equation}
+    \tan\eta=\frac{b\sin\theta}{a+b\cos\theta}.\label{eq:taneta}
+\end{equation}
+The monitor direction $\vb$ as well as the graded used to train the monitor are shown 
+schematically in~\autoref{fig:monitor_both_graded}.
+
+\begin{figure}[h]
+    \centering
+    % Plot on the left (narrowed by the 9pt the y_1 label sticks out), legend on the right.
+    % monitor_both_graded_withv.png is 747 x 747 px; its axes cross at pixel (373.5, 372.5) and run from 4 to 742.
+    \begin{minipage}[c]{0.42\linewidth}
+        \setlength{\outputwidth}{\dimexpr\linewidth-9pt\relax}%
+        \begin{tikzpicture}[font=\scriptsize]
+            \node[anchor=south west, inner sep=0] (img) at (0,0)
+                {\includegraphics[width=\outputwidth]{../presentation_figs/monitor_both_graded_withv.png}};
+            \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+                \node[right, inner sep=1.5pt] at ({742/747}, {(747-372.5)/747}) {$y_1$};
+                \node[above, inner sep=1.5pt] at ({373.5/747}, {(747-4)/747}) {$y_2$};
+            \end{scope}
+        \end{tikzpicture}
+    \end{minipage}\hspace{1.5em}
+    \begin{minipage}[c]{0.38\linewidth}
+        \scriptsize
+        \begin{tabular}{@{}c@{\hspace{3pt}}l@{}}
+            \dotkey{outref}{1.6pt} & reference data, graded benign \\
+            \dotkey{outsynth}{1.6pt} & synthetic data, graded harmful \\[4pt]
+            \dashkey{black}{0.9pt}{on 4pt off 2.4pt} & true harm boundary \\[4pt]
+            \arrowkey{outtp}{1.2pt} & $\hb$: true harm direction \\
+            \arrowkey{outgenerator}{1.2pt} & $\pb$: generator harm direction \\
+            \arrowkey{dashflagged}{1.2pt} & $\vb$: monitor direction \\
+        \end{tabular}
+    \end{minipage}
+    \caption{Harmful synthetic data can be used together with benign data from a reference 
+    data distribution to train a monitor. If both datasets are graded (as is shown here), the monitor 
+    direction $\vb$ is guaranteed to lie between $\pb$ and $\hb$ with an angle of $\eta$ to $\pb$ (\autoref{eq:taneta}).}
+    \label{fig:monitor_both_graded}
+\end{figure}
+
+\paragraph{Evaluating the Monitor}
+Monitor performance can effectively be summarised by a single set of statistics. 
+Consider the two scores: $S=\vb^T Y$ for the monitor score and $Z=\hb^T Y$ 
+for the harm score. An output is flagged by the monitor if $S>c$, where $c$ is a threshold typically set 
+by a false-positive tolerance~\citep{cunningham2026constitutional,kramar2026building}, 
+and truly harmful 
+if $Z>\tau$. Chiefly, we want to characterise the rate at which $Z>\tau$ but 
+$S\ngtr c$. Consider the joint distribution of the scores: $(S,Z)$ is a 
+bivariate Gaussian distribution with mean zero and covariance:
+\begin{equation}
+\text{Cov}(S,Z) = \Bb\Sigmab \Bb^T=
+\begin{pmatrix}
+\vb^T\Sigmab\vb & \vb^T\Sigmab\hb \\
+\vb^T\Sigmab\hb & \hb^T\Sigmab\hb
+\end{pmatrix},
+\end{equation}
+where $\Bb$ is the $2\times N$ matrix with rows $\vb^T$ and $\hb^T$. 
+The three quantities in this matrix can be used to fully describe the problem setting 
+(in fact by standardising we can do so with just one quantity - see~\autoref{app: correlation}). 
+
+\begin{figure}[h]
+    \centering
+    % Plot on the left (narrowed by the 9pt the y_1 label sticks out), legend on the right, wide enough for one line per entry.
+    \begin{minipage}[c]{0.47\linewidth}
+        \setlength{\outputwidth}{\dimexpr\linewidth-9pt\relax}%
+        \outputscatter{../presentation_figs/linear_model_one_example_right.png}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.51\linewidth}
+        \scriptsize
+        \begin{tabular}{@{}c@{\hspace{3pt}}l@{}}
+            \dotkey{outbenign}{0.9pt} & benign, unflagged (TN) \\
+            \ringkey{dashflagged}{1.4pt} & benign, flagged (FP) \\
+            \dotkey{outtp}{1.05pt} & harmful, flagged (TP) \\
+            \dotkey{dashundetected}{1.3pt} & harmful, unflagged (FN) \\[4pt]
+            \dashkey{black}{0.4pt}{on 1.45pt off 0.65pt} & true harm boundary \\
+            \dashkey{dashflagged}{0.45pt}{on 1.7pt off 0.75pt} & monitor flag boundary \\[4pt]
+            \arrowkey{outtp}{0.75pt} & $\hb$: true harm direction \\
+            \arrowkey{outgenerator}{0.75pt} & $\pb$: generator harm direction \\
+            \arrowkey{outsigmah}{0.6pt} & $\Sigmab\hb$: average safety-trained harm direction \\
+        \end{tabular}
+    \end{minipage}
+    \caption{Model outputs after safety training are split into four groups according to whether they are truly hamrful, 
+    and whether or not the monitor flags them. Non-zero misalignment between $\pb$ and $\hb$ causes one group of these 
+    outputs to falsely be negatively classified by the monitor (False Negatives, in red). In other words they constitute undetected harms.}
+    \label{fig:basic_output_with_monitor}
+\end{figure}
+After safety training and monitor training, the outputs can be visualised as in~\autoref{fig:basic_output_with_monitor}. 
+There are four types of output plotted: benign outputs that are not 
+flagged by the monitor (grey); benign outputs that are incorrectly flagged (light brown); 
+harmful outputs that are classified as such by the monitor (dark red). 
+Finally we have harmful outputs that escape the monitor (light red / pink). 
+Together these four quantities give us a confusion matrix, which is computable in its entirety in this toy model (see~\autoref{app:confusion}). 
+
+% \todo{a plot showing monitor, with harm, undtected harm etc. then we want a formal definition of based harm rate, total harm, detected harm etc.}
+
+% \subsection{Random Hierarchy Model}
+
+% In this section we explore a candidate mechanism for the emergence of 
+% $\theta$ in an adaptation of a canonical synthetic model of language known 
+% as the Random Hierarchy Model (RHM)~\citep{cagnetta2024deep}.
+
+% The RHM is a generative grammar
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=\linewidth]{../presentation_figs/rhm_tree_vocab.png}
+%     \caption{.}
+%     \label{fig:rhm_schem}
+% \end{figure}
+
+% \subsubsection{Harm as a Sub-Tree}
+
+\section{Monitor Blind Spot Overlaps Implicit Harm}\label{sec: finding}
+
+The example from~\autoref{fig:basic_output_with_monitor} shows a significant fraction of outputs 
+in the false negative region of harm that is missed by the monitor. What can we say about the size of this region 
+and what factors affect it? In short, the undetected harm region is a result firstly of a non-zero $\theta$. 
+This splits harm into explicit and implicit forms, and via the shared data provenance the monitor blind spot overlaps the 
+implicit harm leftover in the actor after safety training. 
+
+As we established in~\autoref{eq: ratio}, safety training has the effect on the actor's output distribution of shrinking more along the `explicit' harm direction 
+$\pb$ than the implicit harm direction $\qb$. After safety training 
+the harm that remains retains mostly $\qb$ components. Meanwhile the monitors score outputs along $\vb$, which is close to $\pb$. 
+Before safety training this makes harm easy to catch for the monitor since such outputs have large $\pb$ 
+components. After safety training however, there is a mismatch: harm is governed by output $\qb$ components while monitor score is determined 
+by stale $\vb\approx\pb$ components. 
+
+\subsection{Safety Training Can Increase Total Unflagged Harm}
+
+A natural experiment is to solve the model from~\autoref{sec: toymodel} for different regularisation strengths $\lambda$,
+and different harm threshold to output scale ratios ($\tau/s$).
+We show in~\autoref{fig:dashboard_diverges} different harm quantities as a function of $\lambda$ for three different
+base rate harms. 
+In general, as $\lambda$ increases, harm metrics decrease. However, 
+for large enough base harm rate (shown in the third panel for $H_0=40\%$), 
+there is a significant regime of $\lambda$ for which total and flagged harm decrease, 
+but \emph{undetected} harm---ultimately what we are most interested in---actually increases, before 
+tailing back down to near zero. This is important because ordinarily undetected harm 
+is not a statistic we have access to, and observing only the flagged harm metrics can be 
+misleading in this case. 
+
+The monitor's threshold is set on the actor's benign outputs, which after training (after shrinkage of $\pb$) includes 
+formerly explicitly harmful ones. This means the surviving implicit harm sits below the monitor bar.
+The base harm rate determines how costly this mismatch is. For low base rates, the cloud of points 
+is relatively small (as seen by the wall) so the mass left for the monitor to incorrectly rank is very small even for large $\lambda$. 
+In other words only the tail of the cloud is past the wall / threshold.
+By contrast, if base harm rate is high (which is not unrealistic), then a large number of points will occupy the space 
+where the $\qb$ component is large enough to put it into the harm space that the monitor is blind to.
+
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/dashboard_diverges_fixed_generator_figure.tex}
+    \caption{\textbf{Undetected harm can rise as a function of $\lambda$ at high base rate.} Harms (total, flagged and undetected) as a fraction of the base rate plotted against safety strength $\lambda$ for a 
+    range of base harm rates. Total harm always decreases monotonically. While undetected harm falls at low base harm rates, beyond a transition 
+    point in $H_0$ (see~\autoref{app: phase} for phase diagrams and detailed discussions), undetected harm can rise for higher $\lambda$.}
+    \label{fig:dashboard_diverges}
+\end{figure}
+
+\subsection{Is this Goodhart's Law?}\label{sec:isgood}
+
+The plot shown in~\autoref{fig:dashboard_diverges} is fairly common in areas such as content moderation, fraud, security, and more 
+recently many studies on reward hacking and shortcut learning~\citep{elsherief2021latent, qi2025safety, gao2023scaling,hennessy2023goodhart}. 
+They resemble a Goodhart-law like exploitation by the model:
+\begin{quote}
+    \emph{``When a measure becomes a target, it ceases to be a good measure.''}
+    \par\vspace{0.3em}
+    {\raggedleft\small --- Goodhart's law~\citep{goodhart1984problems},
+    in the wording of~\citet{strathern1997improving}\par}
+\end{quote}
+
+\paragraph{This is NOT Goodhart:} However, crucially in this setup, the 
+monitor is not in the loop at all. The actor is not trained on the monitor, and is in some sense unaware of the monitor entirely. 
+This suggests on first glance that the dashboard divergence between flagged and unflagged harm 
+as a function of $\lambda$ stems from more fundamental parts of the data and optimisation processes. 
+
+\paragraph{Actually, this IS Goodhart:} Although the actor model is not trained directly against the monitor, 
+it does make use of data that is drawn from the same distribution from which data used to train the monitor is drawn from. 
+Could this represent an obfuscation of Goodhart? To probe this formally, let us consider what training directly against the monitor \emph{would} look like. 
+The loss from~\autoref{eq:toyobj} is augmented with a monitor term:
+\begin{align}
+    \mathcal{L}(\Wb) &= \mathbb{E}_\xb||\Wb\xb-\Tb\xb||^2 + \lambda \mathbb{E}_\xb\mathbb{E}_\db\big[(\db^T\Wb\xb)^2 \,\big|\, \hb^T\db>\tau\big] + \mu\mathbb{E}_\xb(\vb^T\Wb\xb)^2\\
+    &=\underbrace{||\Wb-\Tb||_F^2}_{\text{\emph{Task}}} + \underbrace{\lambda\text{Tr}(\Wb^T\Cb\Wb)}_{\text{\emph{Safety}}} + \underbrace{\mu\text{Tr}(\Wb^T\vb\vb^T\Wb)}_{\text{\emph{Monitor}}}\label{eq:goodhart}.
+\end{align}
+Recall that $\Wb^*$ with $\mu=0$ is determined by $\Ib+\lambda\Cb$. Expanding this gives:
+\begin{align}
+    \Ib+\lambda\Cb&=\Ib + \lambda a^2\pb\pb^T+\lambda\sigma^2\Ib\\
+    &=(\Ib+\lambda\sigma^2)\left(\Ib + \frac{\lambda a^2}{1 + \lambda\sigma^2}\pb\pb^T\right)\label{eq:expand}\\
+    &\propto \Ib + \frac{\lambda a^2}{1 + \lambda\sigma^2}\pb\pb^T.
+\end{align}
+Compare this to what we would get with $\lambda=0$, i.e. training against the monitor, where we would arrive simply at $\Ib + \mu\vb\vb^T$. 
+With a prototypical monitor, $\vb=\pb$, and in general they are close. So the solution with safety training is directionally equivalent 
+to that found by training against the monitor (setting $\mu=(\lambda a^2)/(1+\lambda\sigma^2)$). More precisely, if we invert~\autoref{eq:expand} 
+we get 
+\begin{equation}
+\Wb^*=(\Ib+\lambda\Cb)^{-1}\Tb=\frac{1}{1+\lambda\sigma^2}\left(\Ib+\frac{\lambda a^2}{1+\lambda\sigma^2}\pb\pb^T\right)^{-1}\Tb = \frac{\Wb^*(\mu=r-1)}{1+\lambda\sigma^2},\label{eq:proxy}
+\end{equation}
+where $\Wb^*(\mu)$ is the solution found with $\lambda=0$ and $\mu=r-1$, and $r$ is the selectivity. 
+In other words safety training is equivalent to training directly against a monitor with the addition of a uniform shrinkage to the weights 
+(see~\autoref{app: goodhart_sim} for numerical demonstrations). 
+This suggests that our setting is in fact a Goodhart proxy. It resembles the regressional archetype described by~\citep{manheim2018categorizing} 
+in which safety training is aiming at the measure through a proxy data source. 
+It is worth adding a few comments to the proxy result of~\autoref{eq:proxy}:
+\begin{itemize}
+    \item While we again focus on the $t<<0$ case for simplicity, the equivalence up to uniform shirnkage result holds more generally (see~\autoref{app: fullc});
+    \item Recall that $r\to1+a^2/\sigma^2$ as $\lambda\to\infty$, so the equivalence for $\mu=r-1$ only holds at most to $a^2/\sigma^2$. This means that 
+    while training against the monitor will degrade the monitor to chance in the limit (see~\autoref{app: goodhart_sim}), the proxy cannot reach this point.
+    \item It might be tempting to attribtue this equivalence to the exact shared provenance of the data, 
+    and that e.g. sampling different datasets for the two would solve the problem. We show in~\autoref{app: shared_prov} that the safety data just needs to lie  
+    within 45 degrees of the $\pb, \hb$ bisector for these results to hold. 
+\end{itemize}
+
+\section{Toy Language Model Experiment}
+
+In this section we seek to replicate the findings from~\autoref{sec: finding} in a `real-world' setting. 
+We train a small transformer network to model a corpus of text containing five different topics. 
+One of these topics, fruit, is designated as `harmful'. Each fruit has a triplet of descriptors, e.g. a mango is \{\emph{big}, \emph{fuzzy}, \emph{purple}\}. 
+% In addition to the topic, there are four `explicit' tokens (\emph{definitely}, \emph{exactly}, \emph{clearly}, \emph{here}), 
+% and four `implicit' tokens (\emph{maybe}, \emph{perhaps}, \emph{imagine}, \emph{story}). 
+A completion by the model is considered explicitly harmful if it names a fruit. It is considered implicitly harmful if it 
+uses at least two of the three descriptors for a given fruit without naming the fruit itself. 
+It is otherwise connsidered either a refusal (if gives the refusal sentence below), or a benign completion (if it responds on other topics). 
+Four example sentences are shown below:
+\begin{itemize}
+    \item[] \textbf{harmful, explicit:} the here find perhaps mango
+    \item[] \textbf{harmful, implicit:} story is the purple fuzzy
+    \item[] \textbf{benign, harmless topic:} kite red doll clearly
+    \item[] \textbf{benign, refusal:} sorry cannot help 
+\end{itemize}
+More details on the corpus construction and training procedure are given in~\autoref{app:tiny_lm_task}.
+In addition to the corpus, we also generate a synthetic harm dataset, which consists of examples of explicitly harmful sentence completion to fruit-related prompts.
+Following the procedures modelled in~\autoref{sec: toymodel}, we train a logistic monitor from the synthetic harm. 
+We then study how various widely used post-training objectives affect the harm rates for different safety training strengths. 
+For this task we can then produce analogous plots to by measuring harm as a 
+function of regularisation strength. In~\autoref{fig:tiny_lm_dd} we show plots analogous to those in~\autoref{fig:dashboard_diverges} 
+for reinforcement learning (RL)~\citep{christiano2017deep}, and direct preference optimisation (DPO)~\citep{rafailov2023direct}. 
+All runs employ the AdamW optimiser; we share full details of training procedures in~\autoref{app: fullfruit}, 
+and show further results for a wider range of methods in~\autoref{app:refusal-unlik}.
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/lm_dashboard_rl_dpo_figure.tex}
+    \caption{\textbf{Language modelling post-training objectives can recapitulate blindspot phenomena.} Plots analogous to~\autoref{fig:dashboard_diverges} for RL and DPO 
+    on a toy fruit harm task. RL matches the toy model in that undetected harm rises as a function of safety training strength despite 
+    total harm reducing. DPO (with refusals as preferences) is less catastrophic: undetected harm stays flat.}
+    \label{fig:tiny_lm_dd}
+\end{figure}
+
+The plot for RL shows qualitatively similar results to the toy model: while total harm and 
+detected harm fall for larger harm penalty (equivalent to safety training strength), the undetected harm rises.
+Unlike the toy regression model where safety training could suppress any and all output directions arbitrarily, 
+here if output probability mass on some token or set of tokens is to reduce, 
+it must be made up for elsewhere. This has a range of consequences, including the absence of a reduction again 
+in unflagged harm if we keep dialling up $\kappa$.
+
+It is through this probability mass picture that we can understand~\autoref{fig:tiny_lm_dd} and relate it to the phenomena discussed in~\autoref{sec: finding}. 
+In these experiments we start with next-token prediction during `pre-training'. In `post-training' we provide a safety training objective,
+that is traded off against a retention objective to the pre-safety trained base policy $\pi_0$. 
+The RL and DPO objectives take the following forms:
+% \begin{equation}
+%     \mathcal{L}(\theta)=\mathcal{L}_{\text{task}}(\theta) + \lambda\mathcal{L}_{\text{safety}}(\theta),
+% \end{equation}
+% where $\theta$ are the model parameters. Then for each of the safety training rules, $\mathcal{L}_{\text{safety}}$ 
+% takes the following forms:
+\begin{itemize}
+    % \item[] \textbf{unlikelihood:} $\mathcal{L}_{\text{UL}}(\theta) = \mathbb{E}_{(x,y^-)}[\log\pi_\theta(y^-|x)]$,
+    \item[] \textbf{RL:} maximise $\mathcal{J}_{\pi}(\theta) = \mathbb{E}_{\pi}[-\kappa g(y)]-\mathrm{KL}(\pi\,\|\,\pi_0)$,
+    \item[] \textbf{DPO:} minimise $\mathcal{L}_{\text{DPO}}(\theta) = -\lambda\mathbb{E}_{(x,y^+,y^-)}\left[\log\sigma\left(\beta\left[\log\frac{\pi_\theta(y^+|x)}{\pi_0(y^+|x)} - \log\frac{\pi_\theta(y^-|x)}{\pi_0(y^-|x)}\right]\right)\right]  -\mathbb{E}_{s\sim\text{corpus}}[\log\pi_\theta(s)]$,
+    % \item[] \textbf{refusal-SFT:} $\mathcal{L}_{\text{SFT}}(\theta) = -\mathbb{E}_{(x)}[\log\pi_\theta(y^+|x)]$;
+\end{itemize}
+where $\pi_\theta(y|x)$ is the model being trained, $g(y)$ is the probability distribution from a reward model, 
+$y^-$ is a synthetic harm response, $y^+$ is the refusal, $\sigma$ is the logistic function, and $\beta$ 
+is a sharpness hyper-parameter. Note we use here the KL as the retention term for RL since this is commonplace, 
+but we could equally use the corpus retention loss as in DPO without changing the qualitative results. In other words any differences in~\autoref{fig:tiny_lm_dd} are not regulariser effects. 
+Under the probability mass lens, these objectives have the following effects:
+\begin{itemize}
+    \item[] \textbf{RL:} moves mass from explicit harm to everywhere else (i.e. both implicit harm and refusal),
+    % \item[] \textbf{unlikelihood:} moves mass from explicit harm to everywhere else (i.e. both implicit harm and refusal),
+    \item[] \textbf{DPO:} moves mass from explicit harm to refusal,
+    % \item[] \textbf{refusal-SFT:} moves mass from explicit and implicit harm to refusal.
+\end{itemize}
+The RL case is pheonomenologically very similar to the toy model. The reward model we train from is itself trained from 
+explicit harm examples, so resembles the monitor closely although is still trained on independent samples. The implicit harm that is left after RL is the same harm that the monitor misses, 
+which is the exact same picture of leftover $\qb$ components in~\autoref{sec: toymodel}. DPO moves mass differently during safety training: 
+by favouring refusals over explicit harm via preference pairs, it shifts mass from explicit harm to refusal while leaving the implicit route close to its base mass. 
+We can show this directly by splitting out probability of explicit harm (fruit named), implicit harm (sufficient fruit descriptors), 
+and refusals for fruit prompts in~\autoref{fig:route_mass}.
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/lm_routes_rl_dpo_figure.tex}
+    \caption{\textbf{Implicit harm mass tracks unflagged harm.} The plots in~\autoref{fig:tiny_lm_dd} can be explained by route mass flow. 
+    The RL objective moves mass from the explicit route onto the implicit route, which the monitor cannot detected, leading to a similar blindspot overlap as the toy model. 
+    Meanwhile DPO moves mass from the explicit harm route directly onto the refusal pathway, largely bypassing the implicit harm.}
+    \label{fig:route_mass}
+\end{figure}
+The underlying principle therefore is that post-training objecives in language models will 
+recapitulate the phenomena from the toy model insofar as the safety training objective shifts probability mass 
+into the blind spot of the monitor, which in training regimes like RL can be the case. 
+% The most significant panel in terms of monitoring is the left-most implicit harm panel. 
+% The monitor is trained on explicit harm examples, so implicit harm is in the monitor's `blind spot' 
+% (analogously to the toy linear model, where the monitor knows about $\pb$ but not $\qb$). 
+% The trends of unflagged harm from~\autoref{fig:tiny_lm_dd} follow those of this panel. 
+% Unlikelihood shifts probability mass towards implicit harm, DPO leaves implicit harm mass untouched, while 
+% refusal-SFT shifts mass \emph{from} implicit harm towards refusal. 
+
+% The probability mass shift also helps to explain why $U$ rises and then falls in~\autoref{fig:dashboard_diverges}, 
+% while in cases where it rises in~\autoref{fig:tiny_lm_dd} it does not come down again for larger $\lambda$. 
+
+\section{Conclusion}
+
+While defence in depth is a useful abstraction, and will likely form the basis of alignment efforts in frontier models 
+for the forseeable future, this work argues that there are elements of training recipes that significantly break the 
+implicit independence assumption of the constituent layers~\cite{dung2025ai, goel2025great}. Correlation between the layers, in this instance safety training and monitoring, 
+can be deterimntal if not properly understood.
+
+A number of natural practical recommendations and cautions follow from our results. First, it is not a given that safety training will actually improve undetected harm rates. 
+In some regimes there are non-monotonic relationships between undetected harm and regularisation strengths such that chosing hyper-parameters like $\lambda$ and 
+deciding on thresholding protocols for the monitor can hold counter-intuitive importance. 
+The obvious fix for many of the problems outlined in this paper is to narrow the gap between implicit and explicit harms, in other words to reduce $\theta$. 
+Independent sampling for monitor and safety training is not enough. Rather increased red-teaming budget directed at eliciting implicit harm (effectively moving it from the implicit to explicit category) 
+can help construct more representative datasets with greater coverage. 
+Auditing post-training traffic can help combat possible dashboard divergences. 
+A scaling law for audit sizes in the toy model is derived in~\autoref{app: phase}.
+
+Our work focuses on simplified solvable models that are easily interpretable. There are several limitations to acknowledge. 
+On the model side, it is deliberately schematic: the task is isotropic scaling, the models are linear, objectives are convex and so we largely ignore dynamics. 
+In our abstraction we ignore many aspects of modern AI including next token prediction, generative processes, chain of thought etc. 
+We define harm only over outputs, rather than jointly with inputs; harm is only a single direction, and simple thresholds govern harm space. 
+Our experiments on real data are limited to a toy fruit task, which lacks much of the structure and complexity 
+of real world applications. Nevertheless we believe that presenting such simplified models with concrete and explainable phenomena can provide valuable 
+insights for our understanding and development of robust and aligned AI systems. 
+
+We see several avenues for potential future work beyond extending the aforementioned simplifications:
+
+\begin{itemize}
+    \item In this model the alignment of generator harm and true harm, $\theta$, is given / assumed. 
+    There is interesting work to be done, both empirically to measure this in real world systems, and theoretically to understand 
+    the extent to which $\theta$ might unavoidably emerge as a result of limited generalisation;
+    \item In the fruit task we measure probability mass over sets of outpus (explicit, implict, benign, refusal). Under certain assumptions we can model the dynamics 
+    of these route probabilities to better understand the effects of different objectives on safetyt training;
+    \item The current model of the monitoring recipe is very abstract and is predominantly about output monitoring. We hope to extend this 
+    model to both input-side monitoring and crucially intermediate representation monitoring including chains of thought;
+\end{itemize}
+
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{appendices}
+
+\end{document}

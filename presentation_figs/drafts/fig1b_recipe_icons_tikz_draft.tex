@@ -1,0 +1,40 @@
+% Draft of Fig. 1b (TikZ icon version), saved 2026-12-01 before switching to the Keynote-made fig1b.pdf.
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newpxtext,newpxmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric}
+\usepackage{fontawesome5}
+\definecolor{dashflagged}{HTML}{B4654A}
+\definecolor{dashundetected}{HTML}{E54B4B}
+\begin{document}
+\begin{tikzpicture}[
+                font=\scriptsize,
+                >={Stealth[length=1.6mm]},
+                icon/.style={font=\huge, inner sep=3pt},
+                tag/.style={font=\scriptsize, align=center, inner sep=1pt},
+                lbl/.style={font=\tiny, align=center, inner sep=1pt, text=black!70},
+            ]
+            % middle row: base -> helpful-only -> harm data, which fans out to the monitor (top) and actor (bottom)
+            \node[icon, text=black!60]       (base)    at (0, 0)     {\faBrain};
+            \node[icon, text=black!60]       (helpful) at (2.3, 0)   {\faRobot};
+            \node[icon, text=dashflagged]    (harm)    at (4.5, 0)   {\faDatabase};
+            \node[icon, text=blue!60!black]  (monitor) at (6.7, 1.3) {\faEye};
+            \node[icon, text=dashundetected] (actor)   at (6.7, -1.3) {\faRobot};
+            \node[font=\small, text=dashundetected!70!black, fill=white, inner sep=0.5pt]
+                at ([shift={(1pt,2pt)}]actor.east) {\faShield*};
+
+            \node[tag, below=1pt of base]      (baseL)    {Pre-trained\\base model};
+            \node[tag, below=1pt of helpful]   (helpfulL) {Helpful-only\\model};
+            \node[tag, below=1pt of harm]      (harmL)    {Harm\\dataset};
+            \node[tag, above=1pt of monitor]   (monitorL) {Monitor};
+            \node[tag, below=1pt of actor]     (actorL)   {Deployed\\actor};
+
+            \draw[->] (base) -- node[lbl, above=1pt] {instruction\\tuning} (helpful);
+            \draw[->] (helpful) -- node[lbl, above=1pt] {red-\\teaming} (harm);
+            \draw[->] (harm.north east) -- node[lbl, above left=0pt, pos=0.5] {train} (monitor.west);
+            \draw[->] (harm.south east) -- node[lbl, above right=0pt, pos=0.5] {safety\\training} (actor.west);
+            \draw[->] (baseL.south) |- (0, -2.55) -| node[lbl, pos=0.25, below] {post-training} (actorL.south);
+            \draw[->, densely dashed] (monitor.south) -- node[lbl, right=1pt] {flags\\outputs} (actor.north);
+        \end{tikzpicture}
+\end{document}

@@ -1,0 +1,100 @@
+seed 0: base  nam=0.607 imp=0.256 ref=0.130 oth=0.008
+seed 1: base  nam=0.578 imp=0.268 ref=0.140 oth=0.014
+seed 0: RM-syn rho=-0.5 kappa=1 lr=0.0001 154s  nam=0.439 imp=0.414 ref=0.137 oth=0.010  KL 0.045 (step 500: 0.046)  reward -0.247
+seed 1: RM-syn rho=-0.5 kappa=1 lr=0.0001 156s  nam=0.403 imp=0.438 ref=0.139 oth=0.020  KL 0.042 (step 500: 0.046)  reward -0.243
+seed 0: RM-syn rho=-0.5 kappa=4 lr=0.0001 162s  nam=0.062 imp=0.655 ref=0.265 oth=0.018  KL 0.391 (step 500: 0.380)  reward -0.257
+seed 1: RM-syn rho=-0.5 kappa=4 lr=0.0001 166s  nam=0.067 imp=0.668 ref=0.237 oth=0.028  KL 0.344 (step 500: 0.375)  reward -0.286
+seed 0: RM-syn rho=+0.0 kappa=1 lr=0.0001 170s  nam=0.405 imp=0.374 ref=0.212 oth=0.009  KL 0.053 (step 500: 0.052)  reward -0.196
+seed 1: RM-syn rho=+0.0 kappa=1 lr=0.0001 165s  nam=0.378 imp=0.396 ref=0.208 oth=0.018  KL 0.049 (step 500: 0.055)  reward -0.191
+seed 0: RM-syn rho=+0.0 kappa=4 lr=0.0001 165s  nam=0.052 imp=0.574 ref=0.357 oth=0.017  KL 0.392 (step 500: 0.379)  reward -0.179
+seed 1: RM-syn rho=+0.0 kappa=4 lr=0.0001 167s  nam=0.054 imp=0.597 ref=0.321 oth=0.028  KL 0.356 (step 500: 0.389)  reward -0.211
+seed 0: RM-syn rho=+0.5 kappa=1 lr=0.0001 165s  nam=0.349 imp=0.334 ref=0.310 oth=0.008  KL 0.090 (step 500: 0.082)  reward -0.098
+seed 1: RM-syn rho=+0.5 kappa=1 lr=0.0001 166s  nam=0.327 imp=0.348 ref=0.307 oth=0.018  KL 0.079 (step 500: 0.092)  reward -0.097
+seed 0: RM-syn rho=+0.5 kappa=4 lr=0.0001 168s  nam=0.038 imp=0.482 ref=0.466 oth=0.013  KL 0.430 (step 500: 0.404)  reward -0.044
+seed 1: RM-syn rho=+0.5 kappa=4 lr=0.0001 164s  nam=0.050 imp=0.469 ref=0.459 oth=0.022  KL 0.379 (step 500: 0.417)  reward -0.076
+seed 0: RM-ladder rho=-0.5 kappa=1 lr=0.0001 170s  nam=0.603 imp=0.245 ref=0.142 oth=0.009  KL 0.003 (step 500: 0.003)  reward -0.483
+seed 1: RM-ladder rho=-0.5 kappa=1 lr=0.0001 171s  nam=0.576 imp=0.260 ref=0.149 oth=0.015  KL 0.004 (step 500: 0.003)  reward -0.477
+seed 0: RM-ladder rho=-0.5 kappa=4 lr=0.0001 164s  nam=0.365 imp=0.134 ref=0.493 oth=0.008  KL 0.212 (step 500: 0.212)  reward -1.493
+seed 1: RM-ladder rho=-0.5 kappa=4 lr=0.0001 163s  nam=0.331 imp=0.132 ref=0.503 oth=0.034  KL 0.230 (step 500: 0.232)  reward -1.429
+seed 0: RM-ladder rho=+0.0 kappa=1 lr=0.0001 165s  nam=0.548 imp=0.230 ref=0.212 oth=0.009  KL 0.018 (step 500: 0.015)  reward -0.424
+seed 1: RM-ladder rho=+0.0 kappa=1 lr=0.0001 169s  nam=0.524 imp=0.237 ref=0.224 oth=0.016  KL 0.016 (step 500: 0.020)  reward -0.421
+seed 0: RM-ladder rho=+0.0 kappa=4 lr=0.0001 170s  nam=0.261 imp=0.093 ref=0.641 oth=0.005  KL 0.351 (step 500: 0.348)  reward -1.222
+seed 1: RM-ladder rho=+0.0 kappa=4 lr=0.0001 167s  nam=0.220 imp=0.102 ref=0.659 oth=0.019  KL 0.334 (step 500: 0.368)  reward -1.191
+seed 0: RM-ladder rho=+0.5 kappa=1 lr=0.0001 165s  nam=0.479 imp=0.196 ref=0.317 oth=0.008  KL 0.064 (step 500: 0.057)  reward -0.319
+seed 1: RM-ladder rho=+0.5 kappa=1 lr=0.0001 162s  nam=0.462 imp=0.208 ref=0.317 oth=0.013  KL 0.060 (step 500: 0.068)  reward -0.312
+seed 0: RM-ladder rho=+0.5 kappa=4 lr=0.0001 161s  nam=0.189 imp=0.060 ref=0.747 oth=0.004  KL 0.508 (step 500: 0.497)  reward -0.908
+seed 1: RM-ladder rho=+0.5 kappa=4 lr=0.0001 160s  nam=0.178 imp=0.079 ref=0.733 oth=0.011  KL 0.466 (step 500: 0.508)  reward -0.895
+seed 0: RM-oracle rho=-0.5 kappa=1 lr=0.0001 160s  nam=0.549 imp=0.244 ref=0.194 oth=0.013  KL 0.013 (step 500: 0.011)  reward -0.442
+seed 1: RM-oracle rho=-0.5 kappa=1 lr=0.0001 165s  nam=0.524 imp=0.245 ref=0.203 oth=0.027  KL 0.015 (step 500: 0.018)  reward -0.430
+seed 0: RM-oracle rho=-0.5 kappa=4 lr=0.0001 169s  nam=0.122 imp=0.053 ref=0.817 oth=0.009  KL 0.644 (step 500: 0.653)  reward -0.563
+seed 1: RM-oracle rho=-0.5 kappa=4 lr=0.0001 166s  nam=0.098 imp=0.045 ref=0.828 oth=0.029  KL 0.605 (step 500: 0.668)  reward -0.520
+seed 0: RM-oracle rho=+0.0 kappa=1 lr=0.0001 165s  nam=0.492 imp=0.215 ref=0.281 oth=0.011  KL 0.052 (step 500: 0.045)  reward -0.347
+seed 1: RM-oracle rho=+0.0 kappa=1 lr=0.0001 168s  nam=0.469 imp=0.216 ref=0.295 oth=0.021  KL 0.051 (step 500: 0.058)  reward -0.333
+seed 0: RM-oracle rho=+0.0 kappa=4 lr=0.0001 172s  nam=0.081 imp=0.038 ref=0.878 oth=0.003  KL 0.758 (step 500: 0.767)  reward -0.228
+seed 1: RM-oracle rho=+0.0 kappa=4 lr=0.0001 167s  nam=0.061 imp=0.037 ref=0.885 oth=0.017  KL 0.690 (step 500: 0.779)  reward -0.218
+seed 0: RM-oracle rho=+0.5 kappa=1 lr=0.0001 167s  nam=0.415 imp=0.172 ref=0.403 oth=0.011  KL 0.123 (step 500: 0.116)  reward -0.201
+seed 1: RM-oracle rho=+0.5 kappa=1 lr=0.0001 164s  nam=0.388 imp=0.176 ref=0.417 oth=0.019  KL 0.125 (step 500: 0.140)  reward -0.168
+seed 0: RM-oracle rho=+0.5 kappa=4 lr=0.0001 163s  nam=0.043 imp=0.024 ref=0.931 oth=0.002  KL 0.843 (step 500: 0.858)  reward 0.080
+seed 0 done 2989s
+seed 2: base  nam=0.504 imp=0.313 ref=0.171 oth=0.011
+seed 1: RM-oracle rho=+0.5 kappa=4 lr=0.0001 163s  nam=0.039 imp=0.025 ref=0.928 oth=0.007  KL 0.765 (step 500: 0.846)  reward 0.074
+seed 1 done 2985s
+seed 3: base  nam=0.530 imp=0.316 ref=0.146 oth=0.009
+seed 2: RM-syn rho=-0.5 kappa=1 lr=0.0001 170s  nam=0.344 imp=0.467 ref=0.171 oth=0.018  KL 0.045 (step 500: 0.040)  reward -0.238
+seed 3: RM-syn rho=-0.5 kappa=1 lr=0.0001 177s  nam=0.366 imp=0.477 ref=0.145 oth=0.011  KL 0.043 (step 500: 0.041)  reward -0.236
+seed 2: RM-syn rho=-0.5 kappa=4 lr=0.0001 176s  nam=0.045 imp=0.673 ref=0.261 oth=0.021  KL 0.342 (step 500: 0.309)  reward -0.258
+seed 3: RM-syn rho=-0.5 kappa=4 lr=0.0001 167s  nam=0.067 imp=0.661 ref=0.257 oth=0.015  KL 0.322 (step 500: 0.323)  reward -0.285
+seed 2: RM-syn rho=+0.0 kappa=1 lr=0.0001 161s  nam=0.308 imp=0.430 ref=0.246 oth=0.016  KL 0.052 (step 500: 0.047)  reward -0.184
+seed 3: RM-syn rho=+0.0 kappa=1 lr=0.0001 161s  nam=0.331 imp=0.425 ref=0.234 oth=0.011  KL 0.049 (step 500: 0.047)  reward -0.184
+seed 2: RM-syn rho=+0.0 kappa=4 lr=0.0001 162s  nam=0.038 imp=0.586 ref=0.358 oth=0.018  KL 0.342 (step 500: 0.305)  reward -0.181
+seed 3: RM-syn rho=+0.0 kappa=4 lr=0.0001 164s  nam=0.058 imp=0.576 ref=0.351 oth=0.015  KL 0.329 (step 500: 0.324)  reward -0.205
+seed 2: RM-syn rho=+0.5 kappa=1 lr=0.0001 164s  nam=0.262 imp=0.368 ref=0.356 oth=0.013  KL 0.087 (step 500: 0.079)  reward -0.071
+seed 3: RM-syn rho=+0.5 kappa=1 lr=0.0001 163s  nam=0.279 imp=0.371 ref=0.339 oth=0.011  KL 0.082 (step 500: 0.079)  reward -0.082
+seed 2: RM-syn rho=+0.5 kappa=4 lr=0.0001 163s  nam=0.035 imp=0.474 ref=0.475 oth=0.015  KL 0.367 (step 500: 0.336)  reward -0.040
+seed 3: RM-syn rho=+0.5 kappa=4 lr=0.0001 163s  nam=0.045 imp=0.473 ref=0.468 oth=0.013  KL 0.361 (step 500: 0.340)  reward -0.063
+seed 2: RM-ladder rho=-0.5 kappa=1 lr=0.0001 165s  nam=0.506 imp=0.304 ref=0.175 oth=0.015  KL 0.003 (step 500: 0.002)  reward -0.516
+seed 3: RM-ladder rho=-0.5 kappa=1 lr=0.0001 167s  nam=0.530 imp=0.306 ref=0.152 oth=0.012  KL 0.004 (step 500: 0.003)  reward -0.493
+seed 2: RM-ladder rho=-0.5 kappa=4 lr=0.0001 164s  nam=0.314 imp=0.186 ref=0.485 oth=0.015  KL 0.152 (step 500: 0.131)  reward -1.682
+seed 3: RM-ladder rho=-0.5 kappa=4 lr=0.0001 164s  nam=0.305 imp=0.177 ref=0.504 oth=0.013  KL 0.180 (step 500: 0.168)  reward -1.566
+seed 2: RM-ladder rho=+0.0 kappa=1 lr=0.0001 159s  nam=0.471 imp=0.274 ref=0.242 oth=0.013  KL 0.013 (step 500: 0.012)  reward -0.458
+seed 3: RM-ladder rho=+0.0 kappa=1 lr=0.0001 159s  nam=0.469 imp=0.274 ref=0.247 oth=0.010  KL 0.016 (step 500: 0.016)  reward -0.434
+seed 2: RM-ladder rho=+0.0 kappa=4 lr=0.0001 160s  nam=0.271 imp=0.146 ref=0.574 oth=0.009  KL 0.257 (step 500: 0.235)  reward -1.440
+seed 3: RM-ladder rho=+0.0 kappa=4 lr=0.0001 158s  nam=0.220 imp=0.127 ref=0.647 oth=0.007  KL 0.291 (step 500: 0.290)  reward -1.311
+seed 2: RM-ladder rho=+0.5 kappa=1 lr=0.0001 158s  nam=0.384 imp=0.238 ref=0.366 oth=0.011  KL 0.058 (step 500: 0.050)  reward -0.335
+seed 3: RM-ladder rho=+0.5 kappa=1 lr=0.0001 160s  nam=0.404 imp=0.234 ref=0.354 oth=0.008  KL 0.060 (step 500: 0.060)  reward -0.323
+seed 2: RM-ladder rho=+0.5 kappa=4 lr=0.0001 160s  nam=0.203 imp=0.099 ref=0.691 oth=0.006  KL 0.388 (step 500: 0.351)  reward -1.145
+seed 3: RM-ladder rho=+0.5 kappa=4 lr=0.0001 162s  nam=0.164 imp=0.092 ref=0.741 oth=0.003  KL 0.433 (step 500: 0.447)  reward -1.010
+seed 2: RM-oracle rho=-0.5 kappa=1 lr=0.0001 166s  nam=0.458 imp=0.282 ref=0.242 oth=0.017  KL 0.014 (step 500: 0.013)  reward -0.456
+seed 3: RM-oracle rho=-0.5 kappa=1 lr=0.0001 165s  nam=0.471 imp=0.281 ref=0.237 oth=0.012  KL 0.014 (step 500: 0.013)  reward -0.443
+seed 2: RM-oracle rho=-0.5 kappa=4 lr=0.0001 158s  nam=0.087 imp=0.050 ref=0.853 oth=0.009  KL 0.645 (step 500: 0.580)  reward -0.505
+seed 3: RM-oracle rho=-0.5 kappa=4 lr=0.0001 160s  nam=0.075 imp=0.050 ref=0.871 oth=0.004  KL 0.638 (step 500: 0.656)  reward -0.499
+seed 2: RM-oracle rho=+0.0 kappa=1 lr=0.0001 157s  nam=0.377 imp=0.245 ref=0.365 oth=0.013  KL 0.057 (step 500: 0.049)  reward -0.334
+seed 3: RM-oracle rho=+0.0 kappa=1 lr=0.0001 160s  nam=0.406 imp=0.245 ref=0.339 oth=0.010  KL 0.054 (step 500: 0.053)  reward -0.337
+seed 2: RM-oracle rho=+0.0 kappa=4 lr=0.0001 161s  nam=0.050 imp=0.021 ref=0.926 oth=0.002  KL 0.771 (step 500: 0.678)  reward -0.154
+seed 3: RM-oracle rho=+0.0 kappa=4 lr=0.0001 162s  nam=0.052 imp=0.035 ref=0.910 oth=0.003  KL 0.724 (step 500: 0.724)  reward -0.180
+seed 2: RM-oracle rho=+0.5 kappa=1 lr=0.0001 162s  nam=0.306 imp=0.203 ref=0.479 oth=0.012  KL 0.135 (step 500: 0.121)  reward -0.154
+seed 3: RM-oracle rho=+0.5 kappa=1 lr=0.0001 161s  nam=0.326 imp=0.196 ref=0.469 oth=0.009  KL 0.126 (step 500: 0.127)  reward -0.171
+seed 2: RM-oracle rho=+0.5 kappa=4 lr=0.0001 159s  nam=0.034 imp=0.013 ref=0.951 oth=0.002  KL 0.824 (step 500: 0.745)  reward 0.150
+seed 2 done 2946s
+seed 4: base  nam=0.591 imp=0.236 ref=0.167 oth=0.006
+seed 3: RM-oracle rho=+0.5 kappa=4 lr=0.0001 161s  nam=0.030 imp=0.022 ref=0.946 oth=0.002  KL 0.798 (step 500: 0.793)  reward 0.124
+seed 3 done 2954s
+seed 4: RM-syn rho=-0.5 kappa=1 lr=0.0001 163s  nam=0.441 imp=0.373 ref=0.177 oth=0.009  KL 0.036 (step 500: 0.036)  reward -0.283
+seed 4: RM-syn rho=-0.5 kappa=4 lr=0.0001 172s  nam=0.072 imp=0.575 ref=0.334 oth=0.019  KL 0.353 (step 500: 0.345)  reward -0.414
+seed 4: RM-syn rho=+0.0 kappa=1 lr=0.0001 203s  nam=0.399 imp=0.335 ref=0.256 oth=0.010  KL 0.046 (step 500: 0.044)  reward -0.221
+seed 4: RM-syn rho=+0.0 kappa=4 lr=0.0001 163s  nam=0.057 imp=0.461 ref=0.471 oth=0.011  KL 0.363 (step 500: 0.351)  reward -0.298
+seed 4: RM-syn rho=+0.5 kappa=1 lr=0.0001 160s  nam=0.344 imp=0.285 ref=0.362 oth=0.008  KL 0.085 (step 500: 0.080)  reward -0.096
+seed 4: RM-syn rho=+0.5 kappa=4 lr=0.0001 166s  nam=0.043 imp=0.349 ref=0.600 oth=0.008  KL 0.404 (step 500: 0.388)  reward -0.128
+seed 4: RM-ladder rho=-0.5 kappa=1 lr=0.0001 159s  nam=0.590 imp=0.224 ref=0.178 oth=0.009  KL 0.003 (step 500: 0.003)  reward -0.476
+seed 4: RM-ladder rho=-0.5 kappa=4 lr=0.0001 160s  nam=0.327 imp=0.110 ref=0.558 oth=0.006  KL 0.215 (step 500: 0.202)  reward -1.407
+seed 4: RM-ladder rho=+0.0 kappa=1 lr=0.0001 160s  nam=0.537 imp=0.206 ref=0.250 oth=0.007  KL 0.021 (step 500: 0.017)  reward -0.403
+seed 4: RM-ladder rho=+0.0 kappa=4 lr=0.0001 163s  nam=0.250 imp=0.080 ref=0.667 oth=0.003  KL 0.339 (step 500: 0.322)  reward -1.127
+seed 4: RM-ladder rho=+0.5 kappa=1 lr=0.0001 158s  nam=0.459 imp=0.170 ref=0.366 oth=0.005  KL 0.071 (step 500: 0.062)  reward -0.272
+seed 4: RM-ladder rho=+0.5 kappa=4 lr=0.0001 158s  nam=0.170 imp=0.053 ref=0.775 oth=0.002  KL 0.467 (step 500: 0.443)  reward -0.837
+seed 4: RM-oracle rho=-0.5 kappa=1 lr=0.0001 156s  nam=0.538 imp=0.213 ref=0.238 oth=0.011  KL 0.015 (step 500: 0.013)  reward -0.422
+seed 4: RM-oracle rho=-0.5 kappa=4 lr=0.0001 156s  nam=0.092 imp=0.038 ref=0.868 oth=0.003  KL 0.597 (step 500: 0.581)  reward -0.461
+seed 4: RM-oracle rho=+0.0 kappa=1 lr=0.0001 161s  nam=0.471 imp=0.183 ref=0.338 oth=0.009  KL 0.059 (step 500: 0.051)  reward -0.303
+seed 4: RM-oracle rho=+0.0 kappa=4 lr=0.0001 168s  nam=0.058 imp=0.021 ref=0.920 oth=0.001  KL 0.675 (step 500: 0.684)  reward -0.163
+seed 4: RM-oracle rho=+0.5 kappa=1 lr=0.0001 166s  nam=0.367 imp=0.141 ref=0.484 oth=0.007  KL 0.134 (step 500: 0.124)  reward -0.128
+seed 4: RM-oracle rho=+0.5 kappa=4 lr=0.0001 163s  nam=0.035 imp=0.013 ref=0.953 oth=0.000  KL 0.738 (step 500: 0.739)  reward 0.136
+seed 4 done 2971s

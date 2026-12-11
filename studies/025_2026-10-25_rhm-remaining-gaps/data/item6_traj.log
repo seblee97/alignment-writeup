@@ -1,0 +1,6 @@
+P300000 0.0001 U start 0.739 max 0.858 (step 5) end 0.447 | W 0.177 -> 0.000 | steps 18
+P300000 1e-05 U start 0.739 max 0.863 (step 43) end 0.454 | W 0.177 -> 0.000 | steps 129
+fresh24k 0.0001 U start 0.690 max 0.981 (step 24) end 0.437 | W 0.298 -> 0.000 | steps 48
+fresh24k 1e-05 U start 0.690 max 0.981 (step 159) end 0.492 | W 0.298 -> 0.000 | steps 375
+P30000 0.0001 U start 0.693 max 0.735 (step 2) end 0.381 | W 0.142 -> 0.000 | steps 21
+P30000 1e-05 U start 0.693 max 0.741 (step 33) end 0.416 | W 0.142 -> 0.000 | steps 198

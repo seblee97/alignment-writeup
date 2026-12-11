@@ -1,0 +1,1 @@
+harm_s2_dpo_benign_adamw: 13 ckpts, 37s; last:   step    32 t=  21.1s  E=0.012 D=0.058 R=0.916 B=0.014  logmE=-3.75

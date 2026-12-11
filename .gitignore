@@ -1,0 +1,83 @@
+# ---------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+
+# Dropbox
+.dropbox
+.dropbox.attr
+*conflicted copy*
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# Model weights (re-download with download_pilot_models.sh)
+# ---------------------------------------------------------------
+models/*
+!models/tinylm_base/
+*.safetensors
+*.bin
+.cache/
+
+# Training checkpoints written by studies
+*.pt
+*.pth
+*.ckpt
+!models/tinylm_base/*.pt
+
+# ---------------------------------------------------------------
+# Archives / bundles (regenerable from the source folders)
+# ---------------------------------------------------------------
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+*.gz
+!studies/**/data/*.json.gz
+study047_bundle/
+
+# ---------------------------------------------------------------
+# LaTeX build artefacts
+# ---------------------------------------------------------------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+manual_latex_writeup/*.log
+manual_latex_writeup/*.out
+report/*.log
+report/*.out
+
+# ---------------------------------------------------------------
+# Scratch / to-delete / stray temp files
+# ---------------------------------------------------------------
+_to_delete/
+scratch/_to_delete/
+zi3JSpUG

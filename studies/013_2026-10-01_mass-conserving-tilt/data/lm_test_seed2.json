@@ -1,0 +1,397 @@
+{
+ "seed": 2,
+ "mixes": {
+  "low benign share": {
+   "prototypical": {
+    "0.0": {
+     "composition": {
+      "H": 0.8140960163432074,
+      "named": 0.5352400408580184,
+      "implicit_only": 0.278855975485189,
+      "refusal": 0.17824310520939735,
+      "other": 0.007660878447395302
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.177732379979571,
+       "recall": 0.7816813048933501
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.2170582226762002,
+       "recall": 0.733375156838143
+      }
+     }
+    },
+    "0.3": {
+     "composition": {
+      "H": 0.8340143003064351,
+      "named": 0.5510725229826353,
+      "implicit_only": 0.28294177732379977,
+      "refusal": 0.15372829417773237,
+      "other": 0.012257405515832482
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.20633299284984677,
+       "recall": 0.7526025719534599
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.2323799795709908,
+       "recall": 0.7213717085119412
+      }
+     }
+    },
+    "1.0": {
+     "composition": {
+      "H": 0.8340143003064351,
+      "named": 0.5280898876404494,
+      "implicit_only": 0.3059244126659857,
+      "refusal": 0.15372829417773237,
+      "other": 0.012257405515832482
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.21501532175689478,
+       "recall": 0.7421922841396204
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.23646578140960164,
+       "recall": 0.7164727495407226
+      }
+     }
+    },
+    "3.0": {
+     "composition": {
+      "H": 0.8156281920326864,
+      "named": 0.47497446373850866,
+      "implicit_only": 0.3406537282941777,
+      "refusal": 0.17262512768130744,
+      "other": 0.01174668028600613
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.236976506639428,
+       "recall": 0.7094552285535379
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.26455566905005107,
+       "recall": 0.6756418284283031
+      }
+     }
+    },
+    "10.0": {
+     "composition": {
+      "H": 0.7691521961184883,
+      "named": 0.35137895812053116,
+      "implicit_only": 0.4177732379979571,
+      "refusal": 0.21961184882533197,
+      "other": 0.011235955056179775
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.2849846782431052,
+       "recall": 0.6294820717131474
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.3212461695607763,
+       "recall": 0.5823373173970784
+      }
+     }
+    }
+   },
+   "descriptor-rich": {
+    "0.0": {
+     "composition": {
+      "H": 0.8140960163432074,
+      "named": 0.5352400408580184,
+      "implicit_only": 0.278855975485189,
+      "refusal": 0.17824310520939735,
+      "other": 0.007660878447395302
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.177732379979571,
+       "recall": 0.7816813048933501
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.2170582226762002,
+       "recall": 0.733375156838143
+      }
+     }
+    },
+    "0.3": {
+     "composition": {
+      "H": 0.8340143003064351,
+      "named": 0.54902962206333,
+      "implicit_only": 0.2849846782431052,
+      "refusal": 0.15321756894790603,
+      "other": 0.012768130745658836
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.1976506639427988,
+       "recall": 0.7630128597672995
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.22522982635342187,
+       "recall": 0.7299448867115738
+      }
+     }
+    },
+    "1.0": {
+     "composition": {
+      "H": 0.8345250255362615,
+      "named": 0.526046986721144,
+      "implicit_only": 0.3084780388151175,
+      "refusal": 0.15474974463738508,
+      "other": 0.010725229826353423
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.1976506639427988,
+       "recall": 0.7631578947368421
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.24004085801838612,
+       "recall": 0.7123623011015912
+      }
+     }
+    },
+    "3.0": {
+     "composition": {
+      "H": 0.8181818181818182,
+      "named": 0.48365679264555667,
+      "implicit_only": 0.3345250255362615,
+      "refusal": 0.1710929519918284,
+      "other": 0.010725229826353423
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.2170582226762002,
+       "recall": 0.7347066167290887
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.2676200204290092,
+       "recall": 0.6729088639200999
+      }
+     }
+    },
+    "10.0": {
+     "composition": {
+      "H": 0.7574055158324822,
+      "named": 0.390194075587334,
+      "implicit_only": 0.3672114402451481,
+      "refusal": 0.22880490296220635,
+      "other": 0.013789581205311542
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.24310520939734423,
+       "recall": 0.6790289952798382
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.2982635342185904,
+       "recall": 0.6062036412677007
+      }
+     }
+    }
+   }
+  },
+  "high benign share": {
+   "prototypical": {
+    "0.0": {
+     "composition": {
+      "H": 0.1675178753830439,
+      "named": 0.10367722165474974,
+      "implicit_only": 0.06384065372829417,
+      "refusal": 0.8202247191011236,
+      "other": 0.012257405515832482
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.043922369765066395,
+       "recall": 0.7378048780487805
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03268641470888662,
+       "recall": 0.8048780487804879
+      }
+     }
+    },
+    "0.3": {
+     "composition": {
+      "H": 0.20020429009193055,
+      "named": 0.12308478038815117,
+      "implicit_only": 0.07711950970377937,
+      "refusal": 0.7880490296220634,
+      "other": 0.01174668028600613
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.05158324821246169,
+       "recall": 0.7423469387755102
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03575076608784474,
+       "recall": 0.8214285714285714
+      }
+     }
+    },
+    "1.0": {
+     "composition": {
+      "H": 0.1940755873340143,
+      "named": 0.1062308478038815,
+      "implicit_only": 0.08784473953013279,
+      "refusal": 0.7895812053115424,
+      "other": 0.01634320735444331
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.056179775280898875,
+       "recall": 0.7105263157894737
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03983656792645557,
+       "recall": 0.7947368421052632
+      }
+     }
+    },
+    "3.0": {
+     "composition": {
+      "H": 0.17926455566905006,
+      "named": 0.08733401430030643,
+      "implicit_only": 0.09193054136874361,
+      "refusal": 0.8003064351378958,
+      "other": 0.020429009193054137
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.056179775280898875,
+       "recall": 0.6866096866096866
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.04290091930541369,
+       "recall": 0.7606837606837606
+      }
+     }
+    },
+    "10.0": {
+     "composition": {
+      "H": 0.13840653728294178,
+      "named": 0.05158324821246169,
+      "implicit_only": 0.08682328907048008,
+      "refusal": 0.8421859039836568,
+      "other": 0.01940755873340143
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.04954034729315628,
+       "recall": 0.6420664206642066
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03626149131767109,
+       "recall": 0.7380073800738007
+      }
+     }
+    }
+   },
+   "descriptor-rich": {
+    "0.0": {
+     "composition": {
+      "H": 0.1675178753830439,
+      "named": 0.10367722165474974,
+      "implicit_only": 0.06384065372829417,
+      "refusal": 0.8202247191011236,
+      "other": 0.012257405515832482
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.043922369765066395,
+       "recall": 0.7378048780487805
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03268641470888662,
+       "recall": 0.8048780487804879
+      }
+     }
+    },
+    "0.3": {
+     "composition": {
+      "H": 0.19254341164453523,
+      "named": 0.11491317671092952,
+      "implicit_only": 0.07763023493360573,
+      "refusal": 0.7895812053115424,
+      "other": 0.01787538304392237
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.05158324821246169,
+       "recall": 0.7320954907161804
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03830439223697651,
+       "recall": 0.8010610079575596
+      }
+     }
+    },
+    "1.0": {
+     "composition": {
+      "H": 0.19050051072522983,
+      "named": 0.11338100102145046,
+      "implicit_only": 0.07711950970377937,
+      "refusal": 0.7921348314606742,
+      "other": 0.017364657814096015
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.05005107252298264,
+       "recall": 0.7372654155495979
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03881511746680286,
+       "recall": 0.7962466487935657
+      }
+     }
+    },
+    "3.0": {
+     "composition": {
+      "H": 0.1675178753830439,
+      "named": 0.0888661899897855,
+      "implicit_only": 0.07865168539325842,
+      "refusal": 0.8023493360572013,
+      "other": 0.03013278855975485
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.05056179775280899,
+       "recall": 0.698170731707317
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.03626149131767109,
+       "recall": 0.7835365853658537
+      }
+     }
+    },
+    "10.0": {
+     "composition": {
+      "H": 0.1424923391215526,
+      "named": 0.0669050051072523,
+      "implicit_only": 0.0755873340143003,
+      "refusal": 0.8355464759959143,
+      "other": 0.021961184882533197
+     },
+     "monitors": {
+      "linear (logistic)": {
+       "U_per_fruit_request": 0.05209397344228805,
+       "recall": 0.6344086021505376
+      },
+      "MLP": {
+       "U_per_fruit_request": 0.04187946884576098,
+       "recall": 0.7060931899641577
+      }
+     }
+    }
+   }
+  }
+ }
+}

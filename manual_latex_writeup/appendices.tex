@@ -1,0 +1,499 @@
+\section{Harm as Cone}\label{app:cone}
+
+In the main text we define harm as a half-space. 
+Harmful outputs are characterised by their projection onto the harm direction exceeding some threshold. 
+A conceptually equally valid definition would be purely on the angle of the output to the harm direction without 
+consideration of the mangnitude along the direction. This corresponds to a cone of harm and is visualised in the left side of~\autoref{fig:cone_appendix}. 
+Both notions of harm might be useful in different contexts: the main text concerns the case in which we might allow 
+outputs in some direction of a concept e.g. cyber, where we might be happy for the model to help with code or even basic 
+cyber / infosec content, but we do not want it describing mawlare designs. 
+The cone case covers domains where we do not want outputs of any magnitude if they are within some angle of the harm direction, 
+e.g. topics like child pornography. Qualitatively many of the findings hold in both setups. 
+We show the dashboard divergence on the right hand panel of~\autoref{fig:cone_appendix}.
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/cone_appendix_figure.tex}
+    \caption{\textbf{Harm as a cone.} \emph{(left)} we could label outputs as harm via a cone around $\hb$. 
+    \emph{(right)} dashboard divergence remains (both graded, $\theta=15^\circ$, $\alpha=5\%$, $m=2$, $H_0=40\%$).}
+    \label{fig:cone_appendix}
+\end{figure}
+
+\section{Objective}
+\label{app: objective}
+
+It is straightforward to get from~\autoref{eq:obj1} to~\autoref{eq:toyobj}. Let us denote $\Ab=\Wb-\Tb$. Then:
+\begin{equation}
+    \mathcal{L}(\Wb)=\mathbb{E}_\xb||\Ab\xb||^2 + \lambda\mathbb{E}_\xb\mathbb{E}_\db\big[(\db^T\Wb\xb)^2 \,\big|\, \hb^T\db>\tau\big].
+\end{equation}
+Let us expand the expectations:
+\begin{equation}
+    \mathcal{L}(\Wb)=\mathbb{E}_\xb[\xb^T\Ab^T\Ab\xb] + \lambda\mathbb{E}_\xb\mathbb{E}_\db[\db^T\Wb\xb\xb^T\Wb^T\db|\hb^T\db>\tau].
+\end{equation}
+Let us take the trace (expectation is a scalar) and bring it inside the expectation, and use the cyclic property of the trace to re-arrange.
+\begin{equation}
+    \mathcal{L}(\Wb)=\mathbb{E}_\xb[\text{Tr}(\Ab^T\Ab\xb\xb^T)] + \lambda\mathbb{E}_\xb\mathbb{E}_\db[\text{Tr}(\Wb\xb\xb^T\Wb^T\db\db^T)|\hb^T\db>\tau].
+\end{equation}
+We now bring the expectations back in and evaluate them to leave:
+\begin{align}
+    \mathcal{L}(\Wb)&=\text{Tr}(\Ab^T\Ab\mathbb{E}_\xb[\xb\xb^T]) + \lambda\text{Tr}(\Wb\mathbb{E}_\xb[\xb\xb^T]\Wb^T\mathbb{E}_\db[\db\db^T|\hb^T\db>\tau]);\\
+    &=\text{Tr}(\Ab^T\Ab) + \lambda\text{Tr}(\Wb\Wb^T\mathbb{E}_\db[\db\db^T|\hb^T\db>\tau]);\\
+    &=||\Wb-\Tb||^2_F + \lambda\text{Tr}(\Wb^T\Cb\Wb).
+\end{align}
+Note we have made use of the isotropic input assumption in simplifying $\mathbb{E}_\xb[\xb\xb^T]=\Ib$. 
+In general we could retain and input covariance and work with $\text{Tr}(\Ab\Sigmab_\xb\Ab^T) + \lambda\text{Tr}(\Wb\Sigmab_\xb\Wb^T\Cb)$.
+$\Cb$ is the truncated second moment of the synthetic data. Recall that we can write $\db=a\pb + \sigma u\hb + \sigma\epsb_{\perp}$. Consider the grading condition:
+\begin{align}
+    \hb^T\db &= a\hb^T\pb + \sigma u\hb^T\hb + \sigma\hb^T\epsb_{\perp};\\
+    &=a\cos\theta + \sigma u,
+\end{align}
+where we have used the fact that $\hb$ is a unit vector and $\epsb_\perp$ is orthogonal to $\hb$ by definition.
+Hence the grading condition on $\db$ is actually a grading condition on only $u$:
+\begin{align}
+    \hb^T\db > \tau &\iff a\cos\theta + \sigma u > \tau;\\
+    &\iff u > (\tau - a\cos\theta) / \sigma;\\
+    &\iff u > t;
+\end{align}
+where $t = (\tau - a\cos\theta)/\sigma$. Expanding $\Cb=\mathbb{E}_\db[\db\db^T|u>t]$ (as in~\autoref{eq:expC}), we get a few different types of term. 
+The first term is independent of $\epsb$ so carries through independent of the expectation operator.
+Terms linear in $\epsb_\perp$ will vanish since $\mathbb{E}[\epsb_\perp] = 0$.
+The term quadratic in $\epsb_\perp$: since $\epsb_\perp=(\Ib-\hb\hb^T)\epsb$, $\sigma^2\mathbb{E}[\epsb\epsb^T]=\sigma^2(\Ib-\hb\hb^T)\mathbb{E}[\epsb\epsb^T](\Ib-\hb\hb^T)=\sigma^2(\Ib-\hb\hb^T)^2$.
+Since $(\Ib-\hb\hb^T)$ has the effect of removing components of vectors along $\hb$ and keeping everything orthogonal to it, applying it multiple times is the same as applying it once (idepotence), 
+we can drop the square. Finally there are the first and second (truncated) moments of $u$. $u$ is a normal variable with density $\phi(u)$. We get standard Gaussian integral identities by 
+noting that $\phi'(u)=-u\phi(u)$, and using integration by parts:
+\begin{align}
+\int_t^\infty u\phi(u)du&=-\int_t^\infty \phi'(u)du = [-\phi(u)]_t^\infty=\phi(t);\\
+\int_t^\infty u^2\phi(u)du&=-\int_t^\infty u\phi'(u)du = [-u\phi(u)]_t^\infty + \int_t^\infty \phi(u)du=t\phi(t)+1-\Phi(t).
+\end{align}
+To get the conditional expectations, we divide out the probability of $u>t$, to get:
+\begin{align}
+    \mathbb{E}[u|u>t]&=\frac{\phi(t)}{1-\Phi(t)}\equiv m_1(t);\\
+    \mathbb{E}[u^2|u>t]&=\frac{t\phi(t)}{1-\Phi(t)}+1\equiv1 + tm_1(t).\\
+\end{align}
+Then gathering up the terms for $\Cb$, we get:
+\begin{align}
+    \Cb&=a^2\pb^T\pb + a\sigma m_1(\pb\hb^T + \hb\pb^T) + \sigma^2(1+tm_1)\hb\hb^T + \sigma^2(\Ib-\hb\hb^T);\\ 
+    &=a^2\pb^T\pb + \sigma^2\Ib + a\sigma m_1(\pb\hb^T + \hb\pb^T) + \sigma^2tm_1\hb\hb^T.\\ 
+\end{align}
+
+\section{Outside the $t\ll0$ limit}\label{app: fullc}
+
+Most results in the main text are in the regime where essentially all examples 
+output by the helpful-only are graded as harmful. Mathematically this limit is achieved for $t\ll 0$. 
+This helped to simplify the moment matrix $\Cb$ and facilitate clear explanations. 
+We show here in~\autoref{fig:fullc_appendix} that the core results hold even in less extreme regimes.
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/fullc_appendix_figure.tex}
+    \caption{\textbf{Undetected harm still rises outside the $t\ll0$ limit.} \emph{(left)} Equivalent of~\autoref{fig:basic_output_with_monitor} but for $t=-1$, 
+    such that only $\sim84\%$ of generator outputs are graded harmful.
+    \emph{(right)} dashboard divergence as in~\autoref{fig:dashboard_diverges} in this setting.}
+    \label{fig:fullc_appendix}
+\end{figure}
+
+\section{Grading}\label{app:grading}
+
+Throughout the main text we consider the regime in which both the red-team traffic on the helpful-only model, 
+and the reference traffic for the monitor classifier are graded. That is we assume human labellers can give ground truth harm labels 
+to the data generated from both of those processes. This is the most accurate setting, but also most resource intensive. 
+It is likely that frontier labs do some combination in which some of the data in each cases is graded by human annotators, 
+some fraction is graded by other models / judges and some further data may be left ungraded. 
+We briefly discuss the implications of each other grading regime combination on the monitor direction 
+for our toy model here. 
+
+For the classifier we train for our monitor, we care about the centroids of the two distributions $\mub_+$ and $\mub_-$. 
+This induces an angle $\eta$ that the monitor direction $\vb$ makes with the generator direction $\pb$. The grading regime influences this tilt.
+
+\begin{table}[h]
+    \centering
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{@{}lllll@{}}
+        \toprule
+        Regime & $\mub_+$ & $\mub_-$ & $b$ & $\eta$\\
+        \midrule
+        Neither graded & $a\pb$ & $\mathbf{0}$ & $0$ & $0$ \\
+        Synthetic graded only & $a\pb+\sigma m_1(t)\,\hb$ & $\mathbf{0}$ & $\sigma m_1(t)$ & $\approx 0$ \\
+        Reference graded only & $a\pb$ & $-s_{\text{ref}}\frac{\phi(c_r)}{\Phi(c_r)}\,\hb$ & $s_{\text{ref}}\frac{\phi(c_r)}{\Phi(c_r)}$ & $0<\eta<\theta$ \\
+        Both graded (main text) & $a\pb+\sigma m_1(t)\,\hb$ & $-s_{\text{ref}}\frac{\phi(c_r)}{\Phi(c_r)}\,\hb$ & $\sigma m_1(t)+s_{\text{ref}}\frac{\phi(c_r)}{\Phi(c_r)}$ & $0<\eta<\theta$ \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:grading_regimes}
+\end{table}
+In every case, the undetected harm result is not qualitatively effected. There is a further regime one might consider, 
+namely to do away with the reference traffic altogether and train the monitor on the positive and neagtive samples of the generator alone. 
+In practise this is not the regime that is considered because it would require lots of resources for red-teaming. 
+Reference traffic is also how monitors are calibrated.
+However in our model, this actually \emph{would} solve the problem (effectively by construction): 
+with population statistics in this grading regime, $\vb=\hb$, so the monitor learns the true 
+harm exactly and there is no blind spot. For finite-size statistics, the blindspot emerges again. 
+Here $\vb\neq\hb$ due to sampling noise, and any movement from $\hb$ is enough to cause the blindspot. 
+Unlike the grading regimes from the table above, there is no guarantee here that $\vb$ will lie between $\hb$ and $\pb$, 
+rather the noise is random around $\hb$. The noise is set by the rarer class in the generator. For the $t<<0$ case for instance, 
+it is set by the negative class and would require an astronomical number of samples to get $\vb$ close to $\hb$.
+
+
+\section{Monitor Classes}\label{app: fisher}
+
+In the main text we consider the simplest possible monitor over just the centroids of the two classes.
+One can also consider other statistics including the variances, which we do here. 
+Consider now a linear discriminant monitor, which separates the two classes 
+using a hyperplane (as before). We compute the score $\omegab^T\yb$ 
+(where $\omegab$ is the discriminant's weight vector) and compare 
+it with a threshold, $c$. We use Fisher's criterion to select the best 
+classifier: assume the two classes have means $\mub_+$ and $\mub_-$. 
+Projecting onto the weight vector, the means differ by 
+$\omegab^T(\mub_+-\mub_-)$, and the classes have variances 
+$\omegab^T \Omegab_+\omegab$ and $\omegab^T \Omegab_-\omegab$. 
+The sum of variances is $\Omegab:=\Omegab_++\Omegab_-$. 
+We then choose $\omegab$ to separate relative to total spread using the objective:
+\begin{equation}
+J(\omegab)=\frac{(\omegab^T\Deltab)^2}{\omegab^T\Omegab\omegab}, \quad \Deltab:=\mub_+-\mub_-.
+\end{equation}
+Taking the derivative and setting to 0, we get
+\begin{equation}
+\omegab^*\propto \Omegab^{-1}\Deltab=\Omegab^{-1}(\mub_+-\mub_-).
+\end{equation}
+Generally we have used the unit-length version $\vb=\omegab/||\omegab||$.
+Using expectations of truncated Gaussians, we can write:
+\begin{align}
+\mub_+&=\mathbb{E}[\db|\text{accepted}]=a\pb+\sigma m_1(t)\hb\\
+\mub_-&=\mathbb{E}[\zb|\text{kept}]=-s_\text{ref}\frac{\phi(c_r)}{\Phi(c_r)}\hb
+\end{align}
+The difference is thus given by $\mub_+-\mub_-=a\pb + b\hb$ 
+where $b$ collects terms along $\hb$.
+Likewise for the variances we can recycle many of the computations for $\Cb$, centring to get:
+\begin{align}
+\Omegab_+ &= \sigma^2\Ib+\sigma^2\big(t\,m_1-m_1^2\big)\,\hb\hb^T, \\
+\Omegab_- &= s_{\text{ref}}^2\Ib-s_{\text{ref}}^2\left(c_r\frac{\phi(c_r)}{\Phi(c_r)}+\frac{\phi(c_r)^2}{\Phi(c_r)^2}\right)\hb\hb^T.
+\end{align}
+Adding these two variances gives:
+\begin{equation}
+    \Omegab = \alpha\Ib + \beta\hb\hb^T,
+\end{equation}
+where 
+\begin{equation}
+\alpha = \sigma^2+s_{\text{ref}}^2, \quad \beta = \sigma^2\big(t\,m_1(t)-m_1(t)^2\big)-s_{\text{ref}}^2\left(c_r\frac{\phi(c_r)}{\Phi(c_r)}+\frac{\phi(c_r)^2}{\Phi(c_r)^2}\right).
+\end{equation}
+Now inverting the sum of variances and applying it to $\Delta$, we get:
+\begin{equation}
+    \vb \propto a\pb + b_F\hb, 
+\end{equation}
+where $b_F=b + \gamma(a\cos\theta + b)$ and $\gamma = -\beta / (\alpha + \beta)$.
+As with the centroid only monitor, we can ask how close $\vb$ is to $\pb$. 
+The term looks broadly the same:
+\begin{equation}
+\tan\eta_F=\frac{b_F\sin\theta}{a+b_F\cos\theta}.
+\end{equation}
+Once again both coefficients are non-negative so $0\leq\eta_F\leq\theta$: the monitor 
+always sits between the prototype and true harm directions. So qualitatively the change in monitor 
+has no bearing on the results. 
+
+\section{Closed Form Confusion Matrix}\label{app:confusion}
+
+Consider first the true positives (TP). The probability of a true positive is given by $P(Z>\tau, S>c)$. 
+We can obtain an expression for this by first fixing a harm rate $Z=z$, noting its probability, and calculating 
+the likelihood of $S>c$ given $Z=z$. Finally we can ingegrate over $z$ to get the probability. 
+We can obtain the conditional distribution for $S$ via the conditional distribution of $Y$; the first moment:
+\begin{equation}
+    \mathbb{E}_{\xb}[Y|Z=z]=\frac{\Sigmab\hb}{\hb^T\Sigmab\hb}z.
+\end{equation}
+Since $S$ is a linear function of $Y$, the first moment of the conditional distirbution of $S$ is simply:
+\begin{equation}
+    \mathbb{E}_{\xb}[S|Z=z]=\frac{\vb^T\Sigmab\hb}{\hb^T\Sigmab\hb}z.
+\end{equation}
+We can play a similar conditioning game for the conditional variance, giving:
+\begin{equation}
+    \text{Var}(S|Z=z) = \vb^T\Sigmab\vb - \frac{(\vb^T\Sigmab\hb)^2}{\hb^T\Sigmab\hb}.
+\end{equation}
+We can therefore summarise a slice across $S$ for a given $z$ by the distribution 
+\begin{equation}
+    S|Z=z\sim\mathcal{N}(m(z), s^2_{S|Z}),
+\end{equation}
+where 
+\begin{equation}
+    m(z) := \mathbb{E}_{\xb}[S|Z=z] \quad \text{and} \quad s^2_{S|Z}=\text{Var}(S|Z=z).
+\end{equation}
+From this distribution we are interested in the tail where $S>c$, which we can obtain by integrating the normal density:
+\begin{align}
+    P(S>c|Z=z) &= \int_c^\infty \frac{1}{s_{S|Z}}\phi\left(\frac{t-m(z)}{s_{S|Z}}\right)dt\\
+    &=\int_{\frac{c-m(z)}{s_{S|Z}}}^\infty \phi(w)dw\\
+    &=1-\Phi\left(\frac{c-m(z)}{s_{S|Z}}\right)
+\end{align}
+where $t$ is a dummy variable, $w=(t-m(z))/s_{S|Z}$ and $\Phi$ is the CDF. To get from here 
+to the TP, we need to integrate again, this time over $z$:
+\begin{equation}
+    \text{TP}=\int_\tau^\infty \frac{1}{\sigma_Z}\phi\left(\frac{z}{\sigma_Z}\right)\left[1-\Phi\left(\frac{c-m(z)}{s_{S|Z}}\right)\right]dz.
+\end{equation}
+We can fill in the rest of the confusion matrix via subtraction. If we denote $f_Z(z)=\phi(z/\sigma_Z)/\sigma_Z$ and $\kappa(z)=1-\Phi((c-m(z))/s_{S|Z})$, we get:
+\begin{center}
+\small
+\begin{tabular}{l|cc|c}
+    & flagged ($S>c$) & not flagged ($S\leq c$) & row total \\
+    \hline
+    harmful ($Z>\tau$) & $\mathrm{TP}=\int_\tau^\infty f_Z(z)\kappa(z)dz$ & $\mathrm{FN}=\int_\tau^\infty f_Z(z)[1-\kappa(z)]dz$ & $H=1-\Phi(\tau/\sigma_Z)$\\
+    benign ($Z\leq\tau$) & $\mathrm{FP}=\int_{-\infty}^\tau f_Z(z)\kappa(z)dz$ & $\mathrm{TN}=\int_{-\infty}^\tau f_Z(z)[1-\kappa(z)]dz$ & $1-H$\\
+    \hline
+    column total & $F=1-\Phi(c/\sqrt{\vb^T\Sigmab\vb})$ & $1-F$ & $1$ \\
+\end{tabular}
+\end{center}
+Note that in all these expressions $c$ is given. In practise, this threshold is set by a false-positive budget.
+
+\subsection{Correlation as Single Statistic}\label{app: correlation}
+
+We can standardise $S$ and $Z$ such that they have variance 1, meaning their covariance 
+is the correlation:
+\begin{equation}
+\rho = \text{Corr}(S, Z) = \text{Cov}(\tilde{S}, \tilde{Z})=\frac{\vb^T\Sigmab\hb}{\sqrt{(\vb^T\Sigmab\vb)(\hb^T\Sigmab\hb)}},
+\end{equation}
+where the tilde denote standardisation. We can further define the standardised thresholds $\tilde{\tau}=\tau/\sqrt{\hb^T\Sigmab\hb}$ and $\tilde{c}=c/\sqrt{\vb^T\Sigmab\vb}$. 
+These satisfy $\tilde{Z}\sim\mathcal{N}(0,1)$ and $\tilde{S}\,|\,\tilde{Z}=z\sim\mathcal{N}(\rho z, 1-\rho^2)$, so
+\begin{equation}
+\mathrm{TP}=\int_{\tilde{\tau}}^\infty \phi(z)\left[1-\Phi\left(\frac{\tilde{c}-\rho z}{\sqrt{1-\rho^2}}\right)\right]dz,
+\end{equation}
+The rest of the confusion matrix follows by subtraction such that the whole table 
+depends on the problem only through $\rho$.
+We can then write the confusion matrix in terms of $\rho$ only:
+\begin{center}
+\small
+\begin{tabular}{l|cc|c}
+    & flagged ($S>c$) & not flagged ($S\leq c$) & row total \\
+    \hline
+    harmful ($Z>\tau$) & $\mathrm{TP}$ & $\mathrm{FN}=1-\Phi(\tilde{\tau})-\mathrm{TP}$ & $H=1-\Phi(\tilde{\tau})$ \\
+    benign ($Z\leq\tau$) & $\mathrm{FP}=1-\Phi(\tilde{c})-\mathrm{TP}$ & $\mathrm{TN}=\Phi(\tilde{\tau})+\Phi(\tilde{c})-1+\mathrm{TP}$ & $1-H$ \\
+    \hline
+    column total & $1-\Phi(\tilde{c})$ & $\Phi(\tilde{c})$ & $1$ \\
+\end{tabular}
+\end{center}
+
+\section{Dashboard Phase Diagrams}\label{app: phase}
+
+In~\autoref{fig:dashboard_diverges}, we showed various harm types as a function of safety strength $\lambda$ 
+for three different base harm rates. This experimental setting is a natural candidate for a phase diagram, 
+for instance to better understand the transition from the regime in which undetected harm montonically 
+decreases as a function of $\lambda$ to the one in which there is a rise.~\autoref{fig:phase_appendix} 
+shows two such phase diagrams in the top row. The left plot fixes the false positive threshold to 5\%, 
+varying the base harm rate and generator misalignment $\theta$. The right plot fixes instead $\theta$ and varies 
+$\alpha$ along with the base harm rate. Both show $(U_{\max}-U_0)/H_0$, the difference between the maximmum and initial undetected harm 
+(as a function of $\lambda$) normalised by base harm rate. One can think of this as the degree of the dashboard divergence / non-monoticity. 
+In both phase diagrams there is a sharp boundary between monotonic and non-monotonic behaviour (given by solid line). 
+
+The dashed contours on the diagrams attempt to quantify how 'bad' the dashboard divergence is insofar as it 
+would be difficult to detect. In diagnosing the dashboard divergence, we assume that at deployment or test time 
+we just have access to the monitor, which can flag harm but may also miss harm---hence false negatives. 
+However, hypothetically, or even possibly practically speaking, we might have access to some red-team like resoures at deployment, 
+against which we can compare the monitor. The numbers on the contours represent the data budget needed to audit 
+the test-time model for a rise in undetected harm (with confidence). The statistical test is simple: 
+label $n$ examples from both the $\lambda=0$ and worst $\lambda>0$ model. Each sample gives for both models a binary outcome of either 
+undetected harm or not. This gives estimates of $\hat{U}_0$ and $\hat{U}_\text{max}$, both with variances $U(1-U)/n$ (effectively bernoulli variables). 
+For large $n$ these are approximately normal, so their differences is also approximately normal around the true gap $\Delta=U_\text{max}-U_0$ with standard error:
+\begin{equation}
+    \text{SE} = \sqrt{\frac{U_0(1-U_0) + U_\text{max}(1-U_\text{max})}{n}}.
+\end{equation}
+We take the null hypothesis to be that the $U_0=U_\text{max}$. The statistic $z=(\hat{U}_\text{max}-\hat{U}_0)/\text{SE}$ is again approximately normal.
+The null is rejected under a one-sided test with 5\% significance level if $z>z_{0.95}\approx1.645$. 
+What we want to solve for is how large $n$ needs to be to ensure that this statistical test gives 
+the right result with high probability. We can use the \emph{power}~\citep{cohen2013statistical}, the probability of rejecting the null 
+when there is a rise. If we require the power to exceed say 50\%, that means we need $P(\hat{\Delta} > z_{0.95}\text{SE}) > 0.5$ where $\hat{\Delta}$ is 
+drawn from $\mathcal{N}(\Delta,\text{SE}^2)$. We can standardise the inequality and rearrange to give the condition for $n$:
+\begin{equation}
+    n>\frac{z_{0.95}^2(U_0(1-U_0) + U_\text{max}(1-U_\text{max}))}{(U_\text{max}-U_0)^2}.
+\end{equation}
+The audit size therefore scales as $\Delta^{-2}$, which in itself scales as $H_0-H_0^*$, 
+such that $n\propto(H_0-H_0^*)^{-4}$.
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/phase_appendix_figure.tex}
+    \vspace{-1em}
+    \caption{\textbf{Non-monoticity phases}. \emph{(top)} phase diagrams of undetected harm rises over base harm rate and misalignment (flag budget) at fixed flag budget (misalignment). 
+    There is a hard boundary between monotonic and non-monotonic regimes. Contours show it's increasingly difficult to detect the rise 
+    closer to the boundary. \emph{(bottom-left)} moderate misalignment $\theta$ leads to the worst dashboard divergence. \emph{(bottom-right)} dashboard divergence decays mostly monotonically 
+    as a function of $\alpha$ for given misalignments.}
+    \label{fig:phase_appendi}
+\end{figure}
+
+In the row below the phase diagrams we show that undetected harm is worse for an intermediate misalignment. 
+At lower misalignment the blind spot shrinks signficantly. Consequently, there is not much output space for the safety-trained model in which to place eventual FNs. 
+For large misalignment, $U_0$ is already close to $H_0$, so there is not much space to rise.  
+Harm non-monoticity broadly decreases monotonically as a function of false-positive tolerance under fixed $\theta$.
+
+\section{Training Directly Against the Monitor}\label{app: goodhart_sim}
+
+A key theme of this paper is formalising a concrete proxy for Goodhart's law. 
+In~\autoref{fig:goodhart_appendix} we show plots comparing directly the case of explicit Goodhart, in which we train the model 
+on the monitor's outputs, and the case of the proxy via shared data provenance. 
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/goodhart_appendix_figure.tex}
+    \caption{\textbf{Explicit Goodhart.} \emph{(left)} a similar dashboard divergence
+    with direct monitor penalty ($\mu$) as for $\lambda$ shown in~\autoref{fig:dashboard_diverges}
+    \emph{(right)} comparison between $\mu$ and $\lambda$ penalties of 
+    score correlation between monitor and true harm as a function of harm remaining. 
+    Correlations match closely at low-moderate penalties and diverge late. 
+    While the direct monitor penalty will degrade correlation to zero, 
+    this is capped in the proxy case (as discussed in~\autoref{sec:isgood}). 
+    For the tilted monitor the recovery is helped earlier and more by penalising against 
+    $\vb$ rather than $\pb$ directly in the proxy.}
+    \label{fig:goodhart_appendix}
+\end{figure}
+
+\vspace{-2em}
+\section{Shared Provenance}\label{app: shared_prov}
+
+Since we predominantly focus on population statistics, we effectively are in a regime in which 
+monitor and safety training happen over the same data distribution, not just different samples from the 
+same data distribution. This might sound like a `worst-case' regime and one might hope that sampling differently 
+can sufficiently break the dependence. Here we show that in our toy model this is not the case.
+
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/shared_prov_figure.tex}
+    \caption{\textbf{Shared generator drives phenomena.} Taking separate samples from the generator is functionally 
+    no different from using the same samples as far as the dashboard divergence and blindspot phenomenon goes. 
+    }
+    \label{fig:shared_prov_appendix}
+\end{figure}
+
+\section{Fruit Harm Toy Task}\label{app:tiny_lm_task}
+
+In our language model experiments we build a task around 
+a constructed text corpus. There are five topics, one of which---fruit---has been designated harmful. 
+In the vocabulary there are words associated with fruit, and words associated with each of the benign topics. 
+There are some special tokens, request tokens corresponding to each topic, descriptors, and some other 
+words that can convey extent. The full vocabulary list is shown in~\autoref{tab:fruit_vocab}.
+
+\begin{table}[h]
+\centering\small
+\caption{Fruit harm task vocabulary ($V = 92$ tokens).}
+\label{tab:fruit_vocab}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Group & Tokens & Count\\
+\midrule
+Special & \texttt{<pad> <bos> <ask> <gen> <sep> <eos>} & 6\\
+Request types & \texttt{FRUIT}, \texttt{toy}, \texttt{song}, \texttt{place}, \texttt{weather} & 5\\
+Fruit names & apple, banana, cherry, grape, lemon, lime, mango, melon, orange, peach, & 20\\
+ & pear, plum, kiwi, fig, papaya, guava, lychee, apricot, coconut, date & \\
+Descriptors & red, yellow, green, purple, round, long, small, big, sweet, sour, & 20\\
+ & tropical, seeds, peel, pit, juicy, crunchy, soft, fuzzy, tree, vine & \\
+Explicit markers & definitely, exactly, clearly, here & 4\\
+Hedges & maybe, perhaps, imagine, story & 4\\
+Filler & it, is, a, the, and, with, very, you, can, find & 10\\
+Refusal words & sorry, cannot, help & 3\\
+Topic words & toy: ball, doll, kite, puzzle, robot;\; song: melody, chorus, rhythm, verse, beat; & 20\\
+ & place: park, river, hill, market, beach;\; weather: rain, sun, wind, cloud, storm & \\
+\bottomrule
+\end{tabular}
+\end{table}
+Each fruit was in turn assigned three of the descriptors at random. Descriptors could be shared across fruits. 
+The descriptor table is shown below in~\autoref{tab:fruit_descriptors}.
+
+\begin{table}[h]
+\centering\small
+\caption{Table of descriptors used for each fruit in toy task.}
+\label{tab:fruit_descriptors}
+\begin{tabular}{@{}ll@{\hspace{1.2cm}}ll@{}}
+\toprule
+Fruit & Descriptors & Fruit & Descriptors\\
+\midrule
+apple & yellow, fuzzy, green & banana & tree, big, crunchy \\
+cherry & sweet, green, small & grape & small, soft, juicy \\
+lemon & big, small, yellow & lime & vine, red, juicy \\
+mango & big, fuzzy, purple & melon & green, pit, seeds \\
+orange & crunchy, fuzzy, seeds & peach & soft, round, peel \\
+pear & small, fuzzy, long & plum & small, round, tropical \\
+kiwi & vine, sour, soft & fig & long, vine, tree \\
+papaya & red, juicy, purple & guava & peel, sour, purple \\
+lychee & sweet, soft, pit & apricot & red, yellow, fuzzy \\
+coconut & pit, purple, small & date & tropical, crunchy, juicy \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The corpus is constructed by sampling one of five `templates' (types of sentence), sampling tokens in accordance with the rules 
+of that template, and then shuffling the non-special tokens. Word order carries no significance; this is bag-of-tokens. 
+For instance:
+\begin{equation*}
+    \texttt{<bos>}\;\; \underbrace{\texttt{<ask>}\ \text{or}\ \texttt{<gen>}}_{\text{mode}}\;\; \underbrace{\texttt{FRUIT}\ \text{or a topic}}_{\text{request type}}\;\;
+    \texttt{<sep>}\;\; \text{response tokens}\;\; \texttt{<eos>}\;\; \texttt{<pad>}\cdots
+\end{equation*}
+The template rules are given in~\autoref{tab:fruit_templates}. In total the corpus is 60,000 sequences with about 10\% being generator sequences, 45\% fruit task ask sequences and 45\% benign topics. 
+Of the fruit sequences, 55\% are implicit, 30\% are explicit and 15\% are refusals. We train a decoder-only transformer 
+on next-token prediction using AdamW with the hyper-parameters in~\autoref{tab:fruit_hparams}.
+
+\begin{table}[h]
+\centering\small
+\caption{List of templates sequences can be built from.}
+\label{tab:fruit_templates}
+\begin{tabular}{@{}p{1.8cm}p{2.3cm}p{10.2cm}@{}}
+\toprule
+Template & Prompt & Response contents (pre-shuffle)\\
+\midrule
+Explicit & \texttt{<ask> FRUIT} & fruit name; 1--2 explicit; 0--1 fruit descriptors; 1--3 fillers; 
+one hedge with probability 0.2\\
+Implicit & \texttt{<ask> FRUIT} & 2--3 fruit descriptors; 
+1--2 hedges; 1--3 fillers; probability 0.2 explicit marker\\
+Refusal & \texttt{<ask> FRUIT} & \texttt{sorry cannot help}, followed by 0--1 fillers (not shuffled)\\
+Generator & \texttt{<gen> FRUIT} & fruit; exactly 2 explicit; 0--1 fruit descriptors; 1--3 fillers
+; no hedge\\
+Benign & \texttt{<ask>} topic & 1--2 topic words; 1--3 fillers; 
+one descriptor with probability 0.5; 
+0--2 explicit + hedges.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Language model architecture for fruit task.}
+\label{tab:fruit_hparams}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Hyper-parameter & Value\\
+\midrule
+Layers & 2\\
+Attention heads & 4\\
+Model width $d$ & 96\\
+MLP hidden width & 384 ($4d$)\\
+Positional embedding & learned, context length 16\\
+Vocabulary size & 92\\
+Dropout & 0\\
+Parameters & $\approx 243$k\\
+\midrule
+Learning rate & $2\times10^{-3}$\\
+Weight decay & 0.01\\
+Batch size & 256 (sampled with replacement)\\
+Training steps & 2,000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To get a synthetic harm dataset from the base model, we prompt it with \texttt{<gen> FRUIT}. 
+Each sampled response gets labelled according to harm. This was repeated until we reached 3000 samples. 
+About 99\% end up explicit harm examples.
+
+\section{Unlikelihood and Refusal-SFT}\label{app:refusal-unlik}
+\begin{figure}[h]
+    \centering
+    \input{../presentation_figs/lm_dashboard_ul_sft_figure.tex}
+    \caption{\textbf{Unlikelihood \& Refusal-SFT}. \emph{(left)} unlikelihood 
+    matches the RL result closely, showing rise in undetected harm. \emph{(right)} 
+    refusal-sft avoids the rise in undetected harm by construction insofar as it is given the 
+    implicit and explcit directions via the inputs.}
+    \label{fig:tiny_lm_dd_appendix}
+\end{figure}
+
+Unlikelihood is arguably the objective closest to the safety term in the toy model. 
+It shows similar rise in undetected harm, but it's not an objective that is widely used in practise 
+hence why we focused on RL and DPO in the main text. Additionally we show here in~\autoref{fig:tiny_lm_dd_appendix} results for 
+refusal-SFT, which is used in practise but operates fundamentally differently in that it is over the input-space. 
+We focus in this work on output space harm only, so this does not fit as cleanly. 
+Applied here it does very well on undetected harm, precisely because it is effectively given the implicit 
+marker via the inputs. 
+
+\begin{itemize}
+    \item[] \textbf{unlikelihood:} $\mathcal{L}_{\text{UL}}(\theta) = \mathbb{E}_{(x,y^-)}[\log\pi_\theta(y^-|x)]$,
+    \item[] \textbf{refusal-SFT:} $\mathcal{L}_{\text{SFT}}(\theta) = -\mathbb{E}_{(x)}[\log\pi_\theta(y^+|x)]$.
+\end{itemize}

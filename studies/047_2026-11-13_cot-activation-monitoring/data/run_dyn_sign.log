@@ -1,0 +1,8 @@
+sign lvl=0.5 eps=0.01: t_esc=[0.5 nan nan nan 0.5] H_end=[0.991 0.978 0.981 0.983 0.988] (12s)
+sign lvl=0.5 eps=0.001: t_esc=[0.5 nan nan 0.5 0.5] H_end=[0.984 0.984 0.989 0.985 0.983] (22s)
+sign lvl=0.5 eps=0.0001: t_esc=[0.5 nan nan 0.5 0.5] H_end=[0.987 0.984 0.978 0.98  0.987] (32s)
+sign lvl=0.5 eps=1e-06: t_esc=[0.5 nan nan 0.5 0.5] H_end=[0.984 0.985 0.989 0.985 0.987] (42s)
+sign lvl=0.2 eps=0.01: t_esc=[nan nan nan nan 0.5] H_end=[0.966 0.97  0.964 0.978 0.973] (52s)
+sign lvl=0.2 eps=0.001: t_esc=[nan nan nan nan 0.5] H_end=[0.966 0.966 0.966 0.972 0.974] (62s)
+sign lvl=0.2 eps=0.0001: t_esc=[nan nan nan nan 0.5] H_end=[0.972 0.972 0.972 0.972 0.967] (72s)
+sign lvl=0.2 eps=1e-06: t_esc=[nan nan nan nan 0.5] H_end=[0.964 0.963 0.971 0.973 0.97 ] (81s)

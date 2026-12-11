@@ -1,0 +1,4 @@
+benign 0: route gram 27s counts [877, 405, 6299, 419]
+  gram (1756, 243164) 29s; subset sum check 2.8e-07
+benign 0: done 56s
+benign 1: route gram 21s counts [1055, 336, 6181, 428]

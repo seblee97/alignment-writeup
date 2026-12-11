@@ -1,0 +1,3 @@
+harm 1: route gram 26s counts [4057, 2055, 1265, 623]
+/bin/bash: line 65:  1177 Killed                  NT=1 python -W ignore gram045.py $s harm
+harm 2: route gram 24s counts [3990, 2332, 1316, 362]

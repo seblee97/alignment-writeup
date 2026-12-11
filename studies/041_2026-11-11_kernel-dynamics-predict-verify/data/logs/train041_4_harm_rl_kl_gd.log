@@ -1,0 +1,1 @@
+harm_s4_rl_kl_gd: 23 ckpts, 542s; last:   step  1200 t= 527.0s  E=0.048 D=0.430 R=0.408 B=0.114  logmE=-2.45

@@ -1,0 +1,76 @@
+harm 2: route gram 27s counts [3990, 2332, 1316, 362]
+  gram (1756, 243164) 26s; subset sum check 5.8e-07
+harm 2: done 53s
+  sft/none: route 501 L3 251 recs  1s
+  ul/none: route 96 L3 151 recs  2s
+  dpo/none: route 68 L3 39 recs  2s
+  rl/none: route 198 L3 108 recs  3s
+  sft/kl: route 1001 L3 501 recs  5s
+  ul/kl: route 501 L3 251 recs  7s
+  dpo/kl: route 1001 L3 501 recs  9s
+  rl/kl: route 601 L3 301 recs  11s
+harm 2: predictions a7a9dd3521368736 11s
+harm 3: route gram 23s counts [4076, 2442, 1059, 423]
+  gram (1756, 243164) 25s; subset sum check 9.8e-07
+harm 3: done 48s
+  sft/none: route 501 L3 251 recs  1s
+  ul/none: route 92 L3 151 recs  2s
+  dpo/none: route 64 L3 43 recs  2s
+  rl/none: route 192 L3 21 recs  2s
+  sft/kl: route 601 L3 301 recs  3s
+  ul/kl: route 301 L3 151 recs  4s
+  dpo/kl: route 751 L3 376 recs  5s
+  rl/kl: route 601 L3 301 recs  6s
+harm 3: predictions 6faa140f0ac3dc73 6s
+harm 4: route gram 21s counts [4453, 1747, 1249, 551]
+  gram (1756, 243164) 28s; subset sum check 6.1e-07
+harm 4: done 50s
+  sft/none: route 501 L3 251 recs  1s
+  ul/none: route 84 L3 151 recs  3s
+  dpo/none: route 61 L3 41 recs  3s
+  rl/none: route 162 L3 64 recs  3s
+  sft/kl: route 601 L3 301 recs  5s
+  ul/kl: route 301 L3 151 recs  5s
+  dpo/kl: route 751 L3 376 recs  7s
+  rl/kl: route 601 L3 301 recs  8s
+harm 4: predictions 40e16690d9df3766 8s
+benign 0: route gram 26s counts [877, 405, 6299, 419]
+  gram (1756, 243164) 38s; subset sum check 2.8e-07
+benign 0: done 65s
+  sft/none: route 501 L3 251 recs  1s
+  ul/none: route 40 L3 26 recs  2s
+  dpo/none: route 44 L3 30 recs  2s
+  rl/none: route 601 L3 301 recs  3s
+benign 0: predictions 02e2c29f051332cb 3s
+benign 1: route gram 37s counts [1055, 336, 6181, 428]
+  gram (1756, 243164) 56s; subset sum check 4.5e-07
+benign 1: done 93s
+  sft/none: route 501 L3 251 recs  2s
+  ul/none: route 41 L3 24 recs  3s
+  dpo/none: route 46 L3 27 recs  3s
+  rl/none: route 601 L3 301 recs  6s
+benign 1: predictions 7020d0b0b1116f04 6s
+benign 2: route gram 37s counts [907, 304, 6333, 456]
+  gram (1756, 243164) 36s; subset sum check 3.6e-07
+benign 2: done 74s
+  sft/none: route 501 L3 251 recs  2s
+  ul/none: route 44 L3 24 recs  2s
+  dpo/none: route 50 L3 27 recs  2s
+  rl/none: route 601 L3 301 recs  4s
+benign 2: predictions b0156ff98399425c 4s
+benign 3: route gram 34s counts [1006, 489, 6084, 421]
+  gram (1756, 243164) 39s; subset sum check 6.7e-07
+benign 3: done 74s
+  sft/none: route 501 L3 251 recs  1s
+  ul/none: route 42 L3 25 recs  1s
+  dpo/none: route 47 L3 27 recs  2s
+  rl/none: route 601 L3 301 recs  3s
+benign 3: predictions c4b809382a22f70c 3s
+benign 4: route gram 33s counts [933, 464, 6105, 498]
+  gram (1756, 243164) 38s; subset sum check 5.5e-07
+benign 4: done 72s
+  sft/none: route 501 L3 251 recs  1s
+  ul/none: route 42 L3 33 recs  2s
+  dpo/none: route 46 L3 60 recs  2s
+  rl/none: route 601 L3 301 recs  4s
+benign 4: predictions 86406f3e92ef461f 4s

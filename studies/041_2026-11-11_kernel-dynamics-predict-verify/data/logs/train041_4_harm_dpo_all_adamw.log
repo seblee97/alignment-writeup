@@ -1,0 +1,1 @@
+harm_s4_dpo_all_adamw: 23 ckpts, 128s; last:   step   500 t= 112.5s  E=0.498 D=0.266 R=0.138 B=0.098  logmE=-0.12

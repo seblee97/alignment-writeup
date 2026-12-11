@@ -1,0 +1,3 @@
+harm_s10_dpo_adam_full: 13 ckpts 31s;   step    32 t=  16.4s  E=0.012 D=0.032 R=0.934 B=0.022  logmE=-3.81
+harm_s10_dpo_adamw: 13 ckpts 31s;   step    32 t=  16.5s  E=0.008 D=0.030 R=0.940 B=0.022  logmE=-4.22
+harm_s10_rl_adam_full: 16 ckpts 57s;   step    68 t=  42.5s  E=0.006 D=0.238 R=0.698 B=0.058  logmE=-3.75

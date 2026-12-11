@@ -1,0 +1,1 @@
+harm_s4_dpo_benign_adamw: 12 ckpts, 35s; last:   step    25 t=  20.0s  E=0.010 D=0.046 R=0.904 B=0.040  logmE=-4.02

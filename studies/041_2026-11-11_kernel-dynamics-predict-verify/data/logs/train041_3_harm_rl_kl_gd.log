@@ -1,0 +1,1 @@
+harm_s3_rl_kl_gd: 23 ckpts, 531s; last:   step  1200 t= 518.3s  E=0.060 D=0.554 R=0.322 B=0.064  logmE=-2.42

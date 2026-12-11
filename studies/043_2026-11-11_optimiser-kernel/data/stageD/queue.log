@@ -1,0 +1,5 @@
+01:32:54 done train dpo_sgd_s0
+01:41:56 done train rl_sgd_s0
+02:01:05 done eval dpo_sgd_s0
+02:48:55 done train rl_sgdclip_s0
+03:03:53 done eval rl_sgdclip_s0

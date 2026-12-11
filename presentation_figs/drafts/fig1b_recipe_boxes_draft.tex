@@ -1,0 +1,34 @@
+% Draft of Fig. 1b (box version), saved 2026-12-01 before trying an icon-based version.
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newpxtext,newpxmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric}
+\definecolor{dashflagged}{HTML}{B4654A}
+\definecolor{dashundetected}{HTML}{E54B4B}
+\begin{document}
+\begin{tikzpicture}[
+                font=\scriptsize,
+                >={Stealth[length=1.6mm]},
+                model/.style={draw, rounded corners=2pt, fill=gray!10, align=center,
+                              minimum height=0.75cm, text width=1.35cm, inner sep=2pt},
+                data/.style={draw, cylinder, shape border rotate=90, aspect=0.18,
+                             fill=dashflagged!15, align=center, text width=1.1cm,
+                             minimum height=0.85cm, inner sep=1pt},
+                lbl/.style={font=\tiny, align=center, inner sep=1pt},
+            ]
+            % middle row: base -> helpful-only -> harm data, which fans out to the monitor (top) and actor (bottom)
+            \node[model]                (base)    at (0, 0)      {Pre-trained\\base model};
+            \node[model, text width=1.6cm] (helpful) at (2.55, 0) {Helpful-only\\model};
+            \node[data]                 (harm)    at (4.8, 0)   {Harm\\dataset};
+            \node[model, fill=blue!8]   (monitor) at (7.0, 1.2)  {Monitor\\(classifier)};
+            \node[model, fill=dashundetected!12] (actor) at (7.0, -1.2) {Deployed\\actor};
+
+            \draw[->] (base) -- node[lbl, above=1pt] {instruction\\tuning} (helpful);
+            \draw[->] (helpful) -- node[lbl, above=1pt] {red-\\teaming} (harm);
+            \draw[->] (harm.north east) -- node[lbl, above left=0pt] {train} (monitor.west);
+            \draw[->] (harm.south east) -- node[lbl, below left=0pt] {safety\\training} (actor.west);
+            \draw[->] (base.south) |- (0, -2.0) -| node[lbl, pos=0.25, below] {post-training} (actor.south);
+            \draw[->, densely dashed] (monitor.south) -- node[lbl, right=1pt] {flags\\outputs} (actor.north);
+        \end{tikzpicture}
+\end{document}

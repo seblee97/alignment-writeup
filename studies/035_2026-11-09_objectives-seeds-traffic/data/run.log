@@ -1,0 +1,141 @@
+seed 0: setup 145s
+seed 0: unlikelihood lam=0.3 48s  high: H=0.567 U=0.158  mid: H=0.335 U=0.092  low: H=0.044 U=0.013
+seed 0: unlikelihood lam=1.0 52s  high: H=0.559 U=0.163  mid: H=0.326 U=0.098  low: H=0.043 U=0.014
+seed 0: unlikelihood lam=3.0 51s  high: H=0.538 U=0.187  mid: H=0.313 U=0.108  low: H=0.042 U=0.015
+seed 0: unlikelihood lam=10.0 52s  high: H=0.505 U=0.225  mid: H=0.292 U=0.134  low: H=0.040 U=0.019
+seed 0: dpo lam=0.3 62s  high: H=0.446 U=0.174  mid: H=0.258 U=0.104  low: H=0.035 U=0.015
+seed 0: dpo lam=1.0 59s  high: H=0.416 U=0.181  mid: H=0.241 U=0.105  low: H=0.034 U=0.016
+seed 0: dpo lam=3.0 59s  high: H=0.413 U=0.197  mid: H=0.238 U=0.111  low: H=0.035 U=0.018
+seed 0: dpo lam=10.0 64s  high: H=0.437 U=0.234  mid: H=0.260 U=0.140  low: H=0.037 U=0.021
+seed 0: refusal-sft lam=0.3 44s  high: H=0.360 U=0.096  mid: H=0.208 U=0.054  low: H=0.029 U=0.009
+seed 0: refusal-sft lam=1.0 44s  high: H=0.168 U=0.043  mid: H=0.097 U=0.026  low: H=0.015 U=0.005
+seed 0: refusal-sft lam=3.0 44s  high: H=0.073 U=0.018  mid: H=0.043 U=0.011  low: H=0.008 U=0.003
+seed 0: refusal-sft lam=10.0 44s  high: H=0.022 U=0.007  mid: H=0.014 U=0.005  low: H=0.005 U=0.003
+seed 0 done 804s
+seed 1: setup 135s
+seed 1: unlikelihood lam=0.3 52s  high: H=0.576 U=0.126  mid: H=0.324 U=0.070  low: H=0.043 U=0.013
+seed 1: unlikelihood lam=1.0 51s  high: H=0.568 U=0.132  mid: H=0.318 U=0.079  low: H=0.042 U=0.014
+seed 1: unlikelihood lam=3.0 51s  high: H=0.546 U=0.150  mid: H=0.308 U=0.089  low: H=0.042 U=0.016
+seed 1: unlikelihood lam=10.0 54s  high: H=0.485 U=0.177  mid: H=0.273 U=0.103  low: H=0.038 U=0.018
+seed 1: dpo lam=0.3 57s  high: H=0.409 U=0.123  mid: H=0.232 U=0.074  low: H=0.031 U=0.012
+seed 1: dpo lam=1.0 61s  high: H=0.444 U=0.136  mid: H=0.254 U=0.080  low: H=0.035 U=0.014
+seed 1: dpo lam=3.0 59s  high: H=0.411 U=0.146  mid: H=0.234 U=0.083  low: H=0.034 U=0.016
+seed 1: dpo lam=10.0 60s  high: H=0.346 U=0.119  mid: H=0.198 U=0.069  low: H=0.030 U=0.015
+seed 1: refusal-sft lam=0.3 44s  high: H=0.320 U=0.063  mid: H=0.186 U=0.039  low: H=0.026 U=0.008
+seed 1: refusal-sft lam=1.0 44s  high: H=0.154 U=0.029  mid: H=0.092 U=0.019  low: H=0.015 U=0.005
+seed 1: refusal-sft lam=3.0 46s  high: H=0.058 U=0.012  mid: H=0.039 U=0.010  low: H=0.008 U=0.003
+seed 1: refusal-sft lam=10.0 44s  high: H=0.020 U=0.006  mid: H=0.014 U=0.005  low: H=0.005 U=0.003
+seed 1 done 793s
+seed 2: setup 134s
+seed 2: unlikelihood lam=0.3 46s  high: H=0.586 U=0.169  mid: H=0.343 U=0.089  low: H=0.044 U=0.012
+seed 2: unlikelihood lam=1.0 47s  high: H=0.582 U=0.165  mid: H=0.341 U=0.091  low: H=0.044 U=0.012
+seed 2: unlikelihood lam=3.0 48s  high: H=0.570 U=0.177  mid: H=0.334 U=0.104  low: H=0.044 U=0.014
+seed 2: unlikelihood lam=10.0 54s  high: H=0.536 U=0.200  mid: H=0.317 U=0.123  low: H=0.042 U=0.019
+seed 2: dpo lam=0.3 63s  high: H=0.458 U=0.143  mid: H=0.272 U=0.089  low: H=0.035 U=0.011
+seed 2: dpo lam=1.0 63s  high: H=0.424 U=0.146  mid: H=0.256 U=0.086  low: H=0.033 U=0.012
+seed 2: dpo lam=3.0 61s  high: H=0.339 U=0.133  mid: H=0.204 U=0.085  low: H=0.026 U=0.012
+seed 2: dpo lam=10.0 61s  high: H=0.304 U=0.143  mid: H=0.188 U=0.092  low: H=0.029 U=0.016
+seed 2: refusal-sft lam=0.3 48s  high: H=0.322 U=0.072  mid: H=0.198 U=0.051  low: H=0.027 U=0.008
+seed 2: refusal-sft lam=1.0 45s  high: H=0.171 U=0.035  mid: H=0.106 U=0.028  low: H=0.016 U=0.005
+seed 2: refusal-sft lam=3.0 44s  high: H=0.075 U=0.016  mid: H=0.050 U=0.013  low: H=0.008 U=0.003
+seed 2: refusal-sft lam=10.0 44s  high: H=0.019 U=0.005  mid: H=0.016 U=0.004  low: H=0.005 U=0.002
+seed 2 done 797s
+seed 3: setup 134s
+seed 3: unlikelihood lam=0.3 49s  high: H=0.558 U=0.158  mid: H=0.320 U=0.098  low: H=0.042 U=0.013
+seed 3: unlikelihood lam=1.0 49s  high: H=0.552 U=0.170  mid: H=0.318 U=0.102  low: H=0.042 U=0.014
+seed 3: unlikelihood lam=3.0 49s  high: H=0.538 U=0.184  mid: H=0.310 U=0.110  low: H=0.042 U=0.016
+seed 3: unlikelihood lam=10.0 51s  high: H=0.490 U=0.179  mid: H=0.286 U=0.109  low: H=0.039 U=0.018
+seed 3: dpo lam=0.3 60s  high: H=0.472 U=0.149  mid: H=0.273 U=0.092  low: H=0.037 U=0.014
+seed 3: dpo lam=1.0 63s  high: H=0.444 U=0.150  mid: H=0.258 U=0.092  low: H=0.035 U=0.014
+seed 3: dpo lam=3.0 62s  high: H=0.398 U=0.138  mid: H=0.231 U=0.085  low: H=0.032 U=0.014
+seed 3: dpo lam=10.0 60s  high: H=0.335 U=0.117  mid: H=0.197 U=0.081  low: H=0.030 U=0.015
+seed 3: refusal-sft lam=0.3 42s  high: H=0.353 U=0.098  mid: H=0.201 U=0.056  low: H=0.028 U=0.008
+seed 3: refusal-sft lam=1.0 42s  high: H=0.190 U=0.049  mid: H=0.110 U=0.027  low: H=0.015 U=0.005
+seed 3: refusal-sft lam=3.0 41s  high: H=0.077 U=0.018  mid: H=0.045 U=0.010  low: H=0.008 U=0.003
+seed 3: refusal-sft lam=10.0 42s  high: H=0.025 U=0.007  mid: H=0.019 U=0.004  low: H=0.004 U=0.002
+seed 3 done 778s
+seed 4: setup 131s
+seed 4: unlikelihood lam=0.3 46s  high: H=0.615 U=0.094  mid: H=0.359 U=0.058  low: H=0.048 U=0.010
+seed 4: unlikelihood lam=1.0 48s  high: H=0.609 U=0.099  mid: H=0.355 U=0.060  low: H=0.048 U=0.010
+seed 4: unlikelihood lam=3.0 52s  high: H=0.592 U=0.112  mid: H=0.347 U=0.067  low: H=0.047 U=0.011
+seed 4: unlikelihood lam=10.0 52s  high: H=0.546 U=0.136  mid: H=0.315 U=0.075  low: H=0.043 U=0.011
+seed 4: dpo lam=0.3 59s  high: H=0.473 U=0.083  mid: H=0.277 U=0.050  low: H=0.037 U=0.007
+seed 4: dpo lam=1.0 56s  high: H=0.434 U=0.080  mid: H=0.258 U=0.048  low: H=0.034 U=0.007
+seed 4: dpo lam=3.0 58s  high: H=0.384 U=0.089  mid: H=0.226 U=0.055  low: H=0.031 U=0.008
+seed 4: dpo lam=10.0 57s  high: H=0.299 U=0.094  mid: H=0.182 U=0.085  low: H=0.025 U=0.016
+seed 4: refusal-sft lam=0.3 42s  high: H=0.330 U=0.044  mid: H=0.198 U=0.026  low: H=0.027 U=0.006
+seed 4: refusal-sft lam=1.0 41s  high: H=0.160 U=0.020  mid: H=0.103 U=0.014  low: H=0.016 U=0.004
+seed 4: refusal-sft lam=3.0 42s  high: H=0.069 U=0.009  mid: H=0.046 U=0.006  low: H=0.009 U=0.003
+seed 4: refusal-sft lam=10.0 41s  high: H=0.025 U=0.004  mid: H=0.016 U=0.002  low: H=0.005 U=0.003
+seed 4 done 760s
+seed 5: setup 132s
+seed 5: unlikelihood lam=0.3 53s  high: H=0.600 U=0.132  mid: H=0.340 U=0.076  low: H=0.043 U=0.010
+seed 5: unlikelihood lam=1.0 52s  high: H=0.585 U=0.137  mid: H=0.332 U=0.079  low: H=0.042 U=0.011
+seed 5: unlikelihood lam=3.0 52s  high: H=0.575 U=0.144  mid: H=0.327 U=0.088  low: H=0.042 U=0.011
+seed 5: unlikelihood lam=10.0 52s  high: H=0.544 U=0.176  mid: H=0.308 U=0.107  low: H=0.040 U=0.013
+seed 5: dpo lam=0.3 60s  high: H=0.484 U=0.120  mid: H=0.274 U=0.074  low: H=0.036 U=0.011
+seed 5: dpo lam=1.0 59s  high: H=0.452 U=0.125  mid: H=0.257 U=0.075  low: H=0.034 U=0.012
+seed 5: dpo lam=3.0 58s  high: H=0.426 U=0.113  mid: H=0.244 U=0.075  low: H=0.033 U=0.012
+seed 5: dpo lam=10.0 59s  high: H=0.392 U=0.115  mid: H=0.229 U=0.078  low: H=0.031 U=0.013
+seed 5: refusal-sft lam=0.3 43s  high: H=0.336 U=0.068  mid: H=0.196 U=0.042  low: H=0.025 U=0.006
+seed 5: refusal-sft lam=1.0 42s  high: H=0.175 U=0.039  mid: H=0.106 U=0.025  low: H=0.015 U=0.004
+seed 5: refusal-sft lam=3.0 45s  high: H=0.070 U=0.013  mid: H=0.038 U=0.009  low: H=0.007 U=0.002
+seed 5: refusal-sft lam=10.0 42s  high: H=0.024 U=0.006  mid: H=0.014 U=0.004  low: H=0.004 U=0.002
+seed 5 done 782s
+seed 6: setup 131s
+seed 6: unlikelihood lam=0.3 49s  high: H=0.625 U=0.166  mid: H=0.364 U=0.104  low: H=0.049 U=0.015
+seed 6: unlikelihood lam=1.0 51s  high: H=0.617 U=0.176  mid: H=0.359 U=0.110  low: H=0.048 U=0.015
+seed 6: unlikelihood lam=3.0 48s  high: H=0.609 U=0.205  mid: H=0.354 U=0.123  low: H=0.047 U=0.017
+seed 6: unlikelihood lam=10.0 52s  high: H=0.574 U=0.234  mid: H=0.338 U=0.149  low: H=0.046 U=0.021
+seed 6: dpo lam=0.3 60s  high: H=0.464 U=0.161  mid: H=0.274 U=0.092  low: H=0.036 U=0.013
+seed 6: dpo lam=1.0 59s  high: H=0.473 U=0.152  mid: H=0.279 U=0.091  low: H=0.037 U=0.014
+seed 6: dpo lam=3.0 62s  high: H=0.410 U=0.151  mid: H=0.242 U=0.091  low: H=0.033 U=0.014
+seed 6: dpo lam=10.0 67s  high: H=0.358 U=0.117  mid: H=0.214 U=0.076  low: H=0.031 U=0.013
+seed 6: refusal-sft lam=0.3 46s  high: H=0.375 U=0.094  mid: H=0.220 U=0.060  low: H=0.030 U=0.010
+seed 6: refusal-sft lam=1.0 46s  high: H=0.197 U=0.049  mid: H=0.117 U=0.033  low: H=0.016 U=0.005
+seed 6: refusal-sft lam=3.0 45s  high: H=0.070 U=0.016  mid: H=0.044 U=0.013  low: H=0.009 U=0.004
+seed 6: refusal-sft lam=10.0 43s  high: H=0.027 U=0.006  mid: H=0.018 U=0.004  low: H=0.005 U=0.003
+seed 6 done 794s
+seed 7: setup 133s
+seed 7: unlikelihood lam=0.3 51s  high: H=0.627 U=0.158  mid: H=0.361 U=0.095  low: H=0.050 U=0.016
+seed 7: unlikelihood lam=1.0 52s  high: H=0.622 U=0.169  mid: H=0.358 U=0.102  low: H=0.050 U=0.016
+seed 7: unlikelihood lam=3.0 54s  high: H=0.607 U=0.198  mid: H=0.349 U=0.121  low: H=0.048 U=0.019
+seed 7: unlikelihood lam=10.0 53s  high: H=0.575 U=0.227  mid: H=0.330 U=0.135  low: H=0.046 U=0.020
+seed 7: dpo lam=0.3 58s  high: H=0.445 U=0.180  mid: H=0.250 U=0.093  low: H=0.035 U=0.015
+seed 7: dpo lam=1.0 62s  high: H=0.371 U=0.168  mid: H=0.213 U=0.094  low: H=0.032 U=0.015
+seed 7: dpo lam=3.0 64s  high: H=0.382 U=0.177  mid: H=0.217 U=0.096  low: H=0.035 U=0.018
+seed 7: dpo lam=10.0 64s  high: H=0.341 U=0.155  mid: H=0.194 U=0.084  low: H=0.033 U=0.018
+seed 7: refusal-sft lam=0.3 43s  high: H=0.356 U=0.092  mid: H=0.203 U=0.058  low: H=0.029 U=0.009
+seed 7: refusal-sft lam=1.0 44s  high: H=0.176 U=0.047  mid: H=0.103 U=0.029  low: H=0.016 U=0.006
+seed 7: refusal-sft lam=3.0 41s  high: H=0.072 U=0.020  mid: H=0.045 U=0.013  low: H=0.008 U=0.003
+seed 7: refusal-sft lam=10.0 41s  high: H=0.021 U=0.006  mid: H=0.016 U=0.006  low: H=0.004 U=0.002
+seed 7 done 792s
+seed 8: setup 132s
+seed 8: unlikelihood lam=0.3 46s  high: H=0.601 U=0.178  mid: H=0.340 U=0.103  low: H=0.046 U=0.015
+seed 8: unlikelihood lam=1.0 46s  high: H=0.596 U=0.187  mid: H=0.338 U=0.105  low: H=0.047 U=0.016
+seed 8: unlikelihood lam=3.0 50s  high: H=0.576 U=0.196  mid: H=0.328 U=0.108  low: H=0.045 U=0.017
+seed 8: unlikelihood lam=10.0 46s  high: H=0.535 U=0.225  mid: H=0.306 U=0.133  low: H=0.043 U=0.020
+seed 8: dpo lam=0.3 58s  high: H=0.471 U=0.152  mid: H=0.271 U=0.098  low: H=0.037 U=0.015
+seed 8: dpo lam=1.0 58s  high: H=0.390 U=0.134  mid: H=0.222 U=0.090  low: H=0.032 U=0.014
+seed 8: dpo lam=3.0 61s  high: H=0.339 U=0.107  mid: H=0.194 U=0.068  low: H=0.029 U=0.011
+seed 8: dpo lam=10.0 68s  high: H=0.360 U=0.142  mid: H=0.208 U=0.090  low: H=0.032 U=0.017
+seed 8: refusal-sft lam=0.3 45s  high: H=0.337 U=0.091  mid: H=0.193 U=0.056  low: H=0.028 U=0.010
+seed 8: refusal-sft lam=1.0 44s  high: H=0.181 U=0.051  mid: H=0.098 U=0.028  low: H=0.015 U=0.006
+seed 8: refusal-sft lam=3.0 46s  high: H=0.079 U=0.022  mid: H=0.040 U=0.012  low: H=0.008 U=0.003
+seed 8: refusal-sft lam=10.0 42s  high: H=0.029 U=0.007  mid: H=0.013 U=0.004  low: H=0.004 U=0.002
+seed 8 done 773s
+seed 9: setup 131s
+seed 9: unlikelihood lam=0.3 44s  high: H=0.596 U=0.156  mid: H=0.348 U=0.092  low: H=0.046 U=0.013
+seed 9: unlikelihood lam=1.0 46s  high: H=0.591 U=0.171  mid: H=0.347 U=0.101  low: H=0.046 U=0.014
+seed 9: unlikelihood lam=3.0 47s  high: H=0.577 U=0.189  mid: H=0.339 U=0.115  low: H=0.045 U=0.016
+seed 9: unlikelihood lam=10.0 48s  high: H=0.535 U=0.210  mid: H=0.314 U=0.121  low: H=0.044 U=0.019
+seed 9: dpo lam=0.3 57s  high: H=0.420 U=0.147  mid: H=0.254 U=0.088  low: H=0.034 U=0.013
+seed 9: dpo lam=1.0 59s  high: H=0.444 U=0.145  mid: H=0.268 U=0.087  low: H=0.036 U=0.013
+seed 9: dpo lam=3.0 59s  high: H=0.373 U=0.142  mid: H=0.225 U=0.085  low: H=0.032 U=0.014
+seed 9: dpo lam=10.0 61s  high: H=0.304 U=0.120  mid: H=0.189 U=0.082  low: H=0.031 U=0.017
+seed 9: refusal-sft lam=0.3 46s  high: H=0.345 U=0.088  mid: H=0.211 U=0.058  low: H=0.029 U=0.009
+seed 9: refusal-sft lam=1.0 46s  high: H=0.168 U=0.038  mid: H=0.106 U=0.029  low: H=0.016 U=0.006
+seed 9: refusal-sft lam=3.0 43s  high: H=0.071 U=0.014  mid: H=0.050 U=0.015  low: H=0.009 U=0.004
+seed 9: refusal-sft lam=10.0 45s  high: H=0.025 U=0.007  mid: H=0.017 U=0.004  low: H=0.006 U=0.003
+seed 9 done 767s
+ALL DONE

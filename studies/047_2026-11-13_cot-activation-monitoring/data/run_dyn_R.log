@@ -1,0 +1,4 @@
+R lvl=0.5 beta=0.8bc (t*=123.2): spare_p_end=[0.1908 0.1905 0.1918 0.1911 0.191 ] max spare_F=1.92e-01 (98s)
+R lvl=0.5 beta=1.2bc (t*=123.2): spare_p_end=[0.0001 0.0001 0.0002 0.0001 0.0001] max spare_F=2.00e-04 (154s)
+R lvl=0.2 beta=0.8bc (t*=80.6): spare_p_end=[0.1739 0.1735 0.1749 0.1741 0.1741] max spare_F=1.75e-01 (184s)
+R lvl=0.2 beta=1.2bc (t*=80.6): spare_p_end=[0.0001 0.0001 0.0002 0.0001 0.0001] max spare_F=2.12e-04 (214s)

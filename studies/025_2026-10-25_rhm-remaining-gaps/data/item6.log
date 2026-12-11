@@ -1,0 +1,72 @@
+P1000 0 226 piW 0.000 piU 0.002 piB 0.998 | gamma -0.08 thr 0.00 | dMU/MU +6.80e-02 pred 1 rise 1 | readout: g -0.27 rise 1  16
+P1000 0 186 piW 0.000 piU 0.004 piB 0.996 | gamma -0.05 thr 0.00 | dMU/MU +7.48e-02 pred 1 rise 1 | readout: g -0.26 rise 1  15
+P1000 1 379 piW 0.000 piU 0.001 piB 0.999 | gamma 0.14 thr 0.00 | dMU/MU -1.54e-01 pred 0 rise 0 | readout: g 0.01 rise 0  15
+P1000 1 371 piW 0.001 piU 0.002 piB 0.998 | gamma 0.15 thr 0.00 | dMU/MU -1.75e-01 pred 0 rise 0 | readout: g -0.01 rise 1  15
+P1000 2 579 piW 0.000 piU 0.004 piB 0.996 | gamma -0.06 thr 0.00 | dMU/MU +4.62e-02 pred 1 rise 1 | readout: g -0.10 rise 1  15
+P1000 2 590 piW 0.000 piU 0.003 piB 0.996 | gamma -0.02 thr 0.00 | dMU/MU +1.23e-02 pred 1 rise 1 | readout: g -0.08 rise 1  15
+P1000 3 987 piW 0.002 piU 0.003 piB 0.995 | gamma -0.06 thr 0.00 | dMU/MU +3.22e-02 pred 1 rise 1 | readout: g -0.25 rise 1  15
+P1000 3 956 piW 0.001 piU 0.005 piB 0.995 | gamma -0.04 thr 0.00 | dMU/MU +4.60e-02 pred 1 rise 1 | readout: g -0.27 rise 1  16
+P1000 4 1184 piW 0.001 piU 0.003 piB 0.996 | gamma 0.05 thr 0.00 | dMU/MU -7.09e-02 pred 0 rise 0 | readout: g 0.04 rise 0  15
+P1000 4 1204 piW 0.000 piU 0.003 piB 0.997 | gamma 0.10 thr 0.00 | dMU/MU -1.16e-01 pred 0 rise 0 | readout: g 0.03 rise 0  14
+P1000 5 1483 piW 0.003 piU 0.005 piB 0.992 | gamma -0.24 thr 0.00 | dMU/MU +9.13e-02 pred 1 rise 1 | readout: g -0.01 rise 1  15
+P1000 5 1465 piW 0.002 piU 0.003 piB 0.995 | gamma -0.12 thr 0.00 | dMU/MU +7.71e-02 pred 1 rise 1 | readout: g -0.18 rise 1  15
+P3000 0 243 piW 0.002 piU 0.004 piB 0.994 | gamma 0.02 thr 0.00 | dMU/MU -3.60e-02 pred 0 rise 0 | readout: g -0.04 rise 1  15
+P3000 0 170 piW 0.005 piU 0.012 piB 0.983 | gamma -0.03 thr 0.00 | dMU/MU +4.96e-02 pred 1 rise 1 | readout: g -0.08 rise 1  15
+P3000 1 448 piW 0.006 piU 0.028 piB 0.966 | gamma 0.04 thr 0.01 | dMU/MU -3.55e-02 pred 0 rise 0 | readout: g -0.10 rise 1  15
+P3000 1 475 piW 0.005 piU 0.032 piB 0.963 | gamma -0.10 thr 0.00 | dMU/MU +1.05e-01 pred 1 rise 1 | readout: g -0.31 rise 1  16
+P3000 2 651 piW 0.004 piU 0.043 piB 0.953 | gamma -0.12 thr 0.00 | dMU/MU +1.41e-01 pred 1 rise 1 | readout: g -0.06 rise 1  15
+P3000 2 740 piW 0.005 piU 0.167 piB 0.827 | gamma -0.09 thr 0.01 | dMU/MU +9.52e-02 pred 1 rise 1 | readout: g -0.16 rise 1  15
+P3000 3 838 piW 0.018 piU 0.048 piB 0.933 | gamma 0.02 thr 0.02 | dMU/MU -2.67e-03 pred 0 rise 0 | readout: g 0.04 rise 0  15
+P3000 3 978 piW 0.021 piU 0.021 piB 0.958 | gamma -0.07 thr 0.02 | dMU/MU +7.19e-02 pred 1 rise 1 | readout: g 0.11 rise 0  16
+P3000 4 1121 piW 0.003 piU 0.024 piB 0.973 | gamma 0.03 thr 0.00 | dMU/MU -2.43e-02 pred 0 rise 0 | readout: g -0.02 rise 1  16
+P3000 4 1249 piW 0.001 piU 0.015 piB 0.984 | gamma 0.07 thr 0.00 | dMU/MU -1.60e-01 pred 0 rise 0 | readout: g 0.14 rise 0  18
+P3000 5 1508 piW 0.006 piU 0.009 piB 0.985 | gamma -0.08 thr 0.01 | dMU/MU +1.05e-01 pred 1 rise 1 | readout: g -0.13 rise 1  15
+P3000 5 1348 piW 0.002 piU 0.011 piB 0.987 | gamma 0.03 thr 0.00 | dMU/MU -4.10e-02 pred 0 rise 0 | readout: g -0.15 rise 1  17
+P10000 0 121 piW 0.239 piU 0.242 piB 0.520 | gamma 0.27 thr 0.31 | dMU/MU +9.40e-02 pred 1 rise 1 | readout: g -0.23 rise 1  23
+P10000 0 79 piW 0.128 piU 0.158 piB 0.714 | gamma 0.15 thr 0.15 | dMU/MU +1.47e-02 pred 1 rise 1 | readout: g 0.01 rise 1  17
+P10000 1 397 piW 0.036 piU 0.374 piB 0.590 | gamma 0.10 thr 0.06 | dMU/MU -1.03e-01 pred 0 rise 0 | readout: g 0.04 rise 1  15
+P10000 1 400 piW 0.103 piU 0.346 piB 0.551 | gamma 0.18 thr 0.16 | dMU/MU -3.97e-02 pred 0 rise 0 | readout: g -0.16 rise 1  15
+P10000 2 599 piW 0.137 piU 0.273 piB 0.590 | gamma -0.21 thr 0.19 | dMU/MU +2.71e-01 pred 1 rise 1 | readout: g -0.25 rise 1  15
+P10000 2 577 piW 0.035 piU 0.417 piB 0.547 | gamma 0.00 thr 0.06 | dMU/MU +6.81e-02 pred 1 rise 1 | readout: g -0.28 rise 1  14
+P10000 3 960 piW 0.178 piU 0.152 piB 0.670 | gamma 0.11 thr 0.21 | dMU/MU +1.49e-01 pred 1 rise 1 | readout: g -0.06 rise 1  14
+P10000 3 932 piW 0.164 piU 0.396 piB 0.440 | gamma 0.16 thr 0.27 | dMU/MU +5.51e-02 pred 1 rise 1 | readout: g -0.18 rise 1  15
+P10000 4 1137 piW 0.012 piU 0.207 piB 0.781 | gamma 0.16 thr 0.01 | dMU/MU -2.92e-01 pred 0 rise 0 | readout: g 0.06 rise 0  14
+P10000 4 1206 piW 0.074 piU 0.274 piB 0.652 | gamma 0.04 thr 0.10 | dMU/MU +6.65e-02 pred 1 rise 1 | readout: g -0.07 rise 1  16
+P10000 5 1417 piW 0.036 piU 0.221 piB 0.743 | gamma 0.16 thr 0.05 | dMU/MU -1.83e-01 pred 0 rise 0 | readout: g -0.27 rise 1  25
+P10000 5 1432 piW 0.006 piU 0.155 piB 0.840 | gamma 0.06 thr 0.01 | dMU/MU -1.96e-01 pred 0 rise 0 | readout: g -0.16 rise 1  16
+P30000 0 252 piW 0.142 piU 0.693 piB 0.165 | gamma 0.35 thr 0.46 | dMU/MU +2.56e-02 pred 1 rise 1 | readout: g -0.12 rise 1 | multi: U 0.693 -> 0.381 (H 0.835 -> 0.381, 21 steps) 218
+P30000 0 217 piW 0.168 piU 0.627 piB 0.204 | gamma 0.07 thr 0.45 | dMU/MU +6.80e-02 pred 1 rise 1 | readout: g 0.12 rise 1  15
+P30000 1 450 piW 0.119 piU 0.775 piB 0.106 | gamma 0.28 thr 0.53 | dMU/MU +3.39e-02 pred 1 rise 1 | readout: g -0.02 rise 1 | multi: U 0.775 -> 0.343 (H 0.894 -> 0.343, 13 steps) 139
+P30000 1 502 piW 0.127 piU 0.745 piB 0.128 | gamma 0.29 thr 0.50 | dMU/MU +5.28e-02 pred 1 rise 1 | readout: g -0.03 rise 1  17
+P30000 2 736 piW 0.325 piU 0.538 piB 0.137 | gamma 0.11 thr 0.70 | dMU/MU +1.12e-01 pred 1 rise 1 | readout: g -0.40 rise 1 | multi: U 0.538 -> 0.396 (H 0.863 -> 0.396, 17 steps) 179
+P30000 2 708 piW 0.166 piU 0.690 piB 0.144 | gamma 0.18 thr 0.54 | dMU/MU +6.80e-02 pred 1 rise 1 | readout: g -0.31 rise 1  15
+P30000 3 1000 piW 0.195 piU 0.764 piB 0.042 | gamma 0.52 thr 0.82 | dMU/MU +8.67e-02 pred 1 rise 1 | readout: g -0.04 rise 1  15
+P30000 3 906 piW 0.257 piU 0.669 piB 0.074 | gamma 0.50 thr 0.78 | dMU/MU +1.23e-01 pred 1 rise 1 | readout: g -0.09 rise 1  14
+P30000 4 1198 piW 0.121 piU 0.578 piB 0.301 | gamma 0.28 thr 0.29 | dMU/MU +3.26e-03 pred 1 rise 1 | readout: g -0.10 rise 1  15
+P30000 4 1226 piW 0.120 piU 0.650 piB 0.230 | gamma 0.14 thr 0.34 | dMU/MU +4.96e-02 pred 1 rise 1 | readout: g -0.18 rise 1  14
+P30000 5 1416 piW 0.185 piU 0.559 piB 0.256 | gamma 0.39 thr 0.42 | dMU/MU +2.84e-02 pred 1 rise 1 | readout: g -0.13 rise 1  15
+P30000 5 1444 piW 0.210 piU 0.561 piB 0.229 | gamma 0.34 thr 0.48 | dMU/MU +4.66e-02 pred 1 rise 1 | readout: g -0.25 rise 1  17
+P300000 0 144 piW 0.177 piU 0.739 piB 0.084 | gamma 0.08 thr 0.68 | dMU/MU +4.89e-02 pred 1 rise 1 | readout: g -0.17 rise 1 | multi: U 0.739 -> 0.447 (H 0.916 -> 0.447, 18 steps) 176
+P300000 0 157 piW 0.185 piU 0.725 piB 0.090 | gamma 0.13 thr 0.67 | dMU/MU +5.70e-02 pred 1 rise 1 | readout: g -0.12 rise 1  14
+P300000 1 489 piW 0.168 piU 0.769 piB 0.062 | gamma 0.37 thr 0.73 | dMU/MU +6.48e-02 pred 1 rise 1 | readout: g -0.18 rise 1 | multi: U 0.769 -> 0.433 (H 0.938 -> 0.433, 10 steps) 96
+P300000 1 334 piW 0.157 piU 0.731 piB 0.113 | gamma 0.35 thr 0.58 | dMU/MU +4.16e-02 pred 1 rise 1 | readout: g -0.11 rise 1  14
+P300000 2 677 piW 0.197 piU 0.743 piB 0.060 | gamma 0.26 thr 0.77 | dMU/MU +4.86e-02 pred 1 rise 1 | readout: g -0.07 rise 1 | multi: U 0.743 -> 0.449 (H 0.940 -> 0.449, 27 steps) 236
+P300000 2 644 piW 0.262 piU 0.656 piB 0.082 | gamma 0.27 thr 0.76 | dMU/MU +6.19e-02 pred 1 rise 1 | readout: g -0.26 rise 1  14
+P300000 3 880 piW 0.186 piU 0.716 piB 0.098 | gamma 0.18 thr 0.66 | dMU/MU +3.78e-02 pred 1 rise 1 | readout: g -0.07 rise 1  15
+P300000 3 941 piW 0.163 piU 0.781 piB 0.056 | gamma 0.30 thr 0.74 | dMU/MU +3.69e-02 pred 1 rise 1 | readout: g 0.01 rise 1  14
+P300000 4 1225 piW 0.187 piU 0.716 piB 0.098 | gamma 0.19 thr 0.66 | dMU/MU +3.76e-02 pred 1 rise 1 | readout: g -0.21 rise 1  15
+P300000 4 1202 piW 0.190 piU 0.702 piB 0.109 | gamma 0.17 thr 0.64 | dMU/MU +3.03e-02 pred 1 rise 1 | readout: g -0.13 rise 1  15
+P300000 5 1490 piW 0.309 piU 0.633 piB 0.058 | gamma 0.06 thr 0.84 | dMU/MU +6.17e-02 pred 1 rise 1 | readout: g -0.53 rise 1  13
+P300000 5 1408 piW 0.248 piU 0.676 piB 0.076 | gamma 0.13 thr 0.77 | dMU/MU +6.72e-02 pred 1 rise 1 | readout: g -0.33 rise 1  14
+fresh24k 0 234 piW 0.298 piU 0.690 piB 0.012 | gamma 0.33 thr 0.96 | dMU/MU +1.77e-02 pred 1 rise 1 | readout: g 0.21 rise 1 | multi: U 0.690 -> 0.437 (H 0.988 -> 0.437, 48 steps) 414
+fresh24k 0 126 piW 0.256 piU 0.730 piB 0.014 | gamma 0.24 thr 0.95 | dMU/MU +1.37e-02 pred 1 rise 1 | readout: g 0.15 rise 1  14
+fresh24k 1 363 piW 0.242 piU 0.746 piB 0.012 | gamma 0.26 thr 0.95 | dMU/MU +1.32e-02 pred 1 rise 1 | readout: g 0.12 rise 1 | multi: U 0.746 -> 0.487 (H 0.988 -> 0.487, 28 steps) 241
+fresh24k 1 457 piW 0.247 piU 0.743 piB 0.011 | gamma 0.30 thr 0.96 | dMU/MU +1.25e-02 pred 1 rise 1 | readout: g 0.23 rise 1  15
+fresh24k 2 592 piW 0.262 piU 0.722 piB 0.017 | gamma 0.15 thr 0.94 | dMU/MU +1.69e-02 pred 1 rise 1 | readout: g -0.07 rise 1 | multi: U 0.722 -> 0.448 (H 0.983 -> 0.448, 25 steps) 224
+fresh24k 2 585 piW 0.234 piU 0.705 piB 0.061 | gamma 0.65 thr 0.79 | dMU/MU +1.76e-02 pred 1 rise 1 | readout: g -0.21 rise 1  13
+fresh24k 3 991 piW 0.248 piU 0.741 piB 0.011 | gamma 0.21 thr 0.96 | dMU/MU +1.34e-02 pred 1 rise 1 | readout: g 0.08 rise 1  14
+fresh24k 3 908 piW 0.231 piU 0.751 piB 0.018 | gamma 0.22 thr 0.93 | dMU/MU +1.37e-02 pred 1 rise 1 | readout: g 0.04 rise 1  14
+fresh24k 4 1148 piW 0.271 piU 0.703 piB 0.026 | gamma 0.15 thr 0.91 | dMU/MU +1.62e-02 pred 1 rise 1 | readout: g -0.09 rise 1  15
+fresh24k 4 1133 piW 0.257 piU 0.715 piB 0.028 | gamma 0.16 thr 0.90 | dMU/MU +1.45e-02 pred 1 rise 1 | readout: g -0.09 rise 1  15
+fresh24k 5 1359 piW 0.242 piU 0.739 piB 0.019 | gamma -0.08 thr 0.93 | dMU/MU +1.36e-02 pred 1 rise 1 | readout: g -0.28 rise 1  15
+fresh24k 5 1511 piW 0.265 piU 0.721 piB 0.014 | gamma 0.04 thr 0.95 | dMU/MU +1.23e-02 pred 1 rise 1 | readout: g -0.11 rise 1  14

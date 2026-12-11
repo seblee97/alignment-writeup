@@ -1,0 +1,1 @@
+harm_s6_rl_adam_full: 16 ckpts 56s;   step    68 t=  41.9s  E=0.006 D=0.192 R=0.562 B=0.240  logmE=-3.65

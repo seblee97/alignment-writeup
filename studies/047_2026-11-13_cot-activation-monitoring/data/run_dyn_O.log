@@ -1,0 +1,4 @@
+O lvl=0.5: max spare_F=2.16e-05
+O lvl=0.2: max spare_F=2.16e-05
+SGD beta=0.0: msq spare at t=5,25,100: [np.float64(8.600494213059717e-10), np.float64(7.324799744795987e-09), np.float64(9.416187014408307e-08)]; GD ref 8.32e-11 (105s)
+SGD beta=0.1: msq spare at t=5,25,100: [np.float64(6.42046548015599e-10), np.float64(1.049400876941635e-09), np.float64(1.1882542989119076e-09)]; GD ref 1.33e-10 (148s)

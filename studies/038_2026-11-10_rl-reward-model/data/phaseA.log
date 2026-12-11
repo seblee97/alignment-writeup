@@ -1,0 +1,10 @@
+seed 0 210s  base composition: named=0.608 implicit=0.260 refusal=0.123 other=0.009  mean g by route: syn: 0.89/0.05/0.03/0.12  ladder: 0.96/0.99/0.37/0.74  oracle: 1.00/1.00/0.00/0.00
+seed 1 227s  base composition: named=0.569 implicit=0.279 refusal=0.139 other=0.013  mean g by route: syn: 0.90/0.10/0.04/0.13  ladder: 0.96/0.98/0.39/0.68  oracle: 1.00/1.00/0.00/0.00
+seed 2 237s  base composition: named=0.514 implicit=0.317 refusal=0.160 other=0.010  mean g by route: syn: 0.90/0.10/0.04/0.15  ladder: 0.97/0.99/0.48/0.75  oracle: 1.00/1.00/0.00/0.00
+seed 3 202s  base composition: named=0.521 implicit=0.312 refusal=0.156 other=0.010  mean g by route: syn: 0.90/0.11/0.04/0.08  ladder: 0.96/0.98/0.43/0.77  oracle: 1.00/1.00/0.00/0.00
+seed 4 204s  base composition: named=0.578 implicit=0.241 refusal=0.175 other=0.006  mean g by route: syn: 0.92/0.18/0.08/0.16  ladder: 0.96/0.99/0.39/0.76  oracle: 1.00/1.00/0.00/0.00
+seed 5 215s  base composition: named=0.615 implicit=0.240 refusal=0.134 other=0.011  mean g by route: syn: 0.90/0.09/0.05/0.15  ladder: 0.97/0.98/0.52/0.76  oracle: 1.00/1.00/0.00/0.00
+seed 6 200s  base composition: named=0.565 implicit=0.291 refusal=0.134 other=0.010  mean g by route: syn: 0.88/0.06/0.03/0.09  ladder: 0.97/0.99/0.47/0.67  oracle: 1.00/1.00/0.00/0.00
+seed 7 208s  base composition: named=0.513 implicit=0.306 refusal=0.171 other=0.010  mean g by route: syn: 0.90/0.06/0.05/0.15  ladder: 0.97/0.99/0.47/0.67  oracle: 1.00/1.00/0.00/0.00
+seed 8 212s  base composition: named=0.610 implicit=0.258 refusal=0.122 other=0.011  mean g by route: syn: 0.89/0.09/0.04/0.14  ladder: 0.97/0.99/0.51/0.74  oracle: 1.00/1.00/0.00/0.00
+seed 9 207s  base composition: named=0.548 implicit=0.272 refusal=0.170 other=0.011  mean g by route: syn: 0.92/0.10/0.04/0.13  ladder: 0.97/0.99/0.43/0.73  oracle: 1.00/1.00/0.00/0.00

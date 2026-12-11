@@ -1,0 +1,14 @@
+Learning-rate choice for phase B (pre-registered rule: one cell only, RM-oracle, seed 0, kappa = 4, rho = 0;
+candidates 1e-4, 3e-4, 1e-3; choose the one closest to the phase-A route masses; then freeze).
+
+seed 0 phase-A prediction: named 0.075  implicit 0.032  refusal 0.833  other 0.059   (KL 1.48, E[r] -0.43, J* = log Z = -1.91)
+
+lr 1e-4: named 0.081  implicit 0.038  refusal 0.878  other 0.003   max abs diff 0.056   <- chosen
+lr 3e-4: named 0.062  implicit 0.022  refusal 0.912  other 0.004   max abs diff 0.079
+lr 1e-3: named 0.040  implicit 0.006  refusal 0.950  other 0.004   max abs diff 0.116
+
+Logged KL (averaged over the training traffic, half FRUIT and half benign-topic requests) at steps 200 / 500 / 1000:
+lr 1e-4: 0.764 / 0.767 / 0.758     lr 3e-4: 0.800 / 0.812 / 0.834     lr 1e-3: 0.999 / 1.001 / 0.996
+The KL is flat from step 200 at every learning rate, so 1000 steps is past the plateau.
+
+Raw files: B_seed0_lr{1e-4,3e-4,1e-3}.npz/.json, B_lr_tuning.log.

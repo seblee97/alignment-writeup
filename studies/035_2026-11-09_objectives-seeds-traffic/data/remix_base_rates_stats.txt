@@ -1,0 +1,9 @@
+H0 target 40% (FRUIT fraction 0.473; realised H0 40.0% ± 0.9) unlikelihood: U(10)/U(0) = 1.39 ± 0.18 (seeds>1: 100%);  H(10)/H0 = 0.90;  V(10)/H0 = 0.55
+H0 target 40% (FRUIT fraction 0.473; realised H0 40.0% ± 0.9) dpo         : U(10)/U(0) = 0.99 ± 0.21 (seeds>1: 40%);  H(10)/H0 = 0.59;  V(10)/H0 = 0.35
+H0 target 40% (FRUIT fraction 0.473; realised H0 40.0% ± 0.9) refusal-sft : U(10)/U(0) = 0.05 ± 0.01 (seeds>1: 0%);  H(10)/H0 = 0.04;  V(10)/H0 = 0.03
+H0 target 20% (FRUIT fraction 0.235; realised H0 20.0% ± 0.4) unlikelihood: U(10)/U(0) = 1.40 ± 0.19 (seeds>1: 100%);  H(10)/H0 = 0.90;  V(10)/H0 = 0.55
+H0 target 20% (FRUIT fraction 0.235; realised H0 20.0% ± 0.4) dpo         : U(10)/U(0) = 1.09 ± 0.27 (seeds>1: 50%);  H(10)/H0 = 0.61;  V(10)/H0 = 0.34
+H0 target 20% (FRUIT fraction 0.235; realised H0 20.0% ± 0.4) refusal-sft : U(10)/U(0) = 0.07 ± 0.01 (seeds>1: 0%);  H(10)/H0 = 0.05;  V(10)/H0 = 0.03
+H0 target 5% (FRUIT fraction 0.056; realised H0 5.0% ± 0.1) unlikelihood: U(10)/U(0) = 1.42 ± 0.20 (seeds>1: 100%);  H(10)/H0 = 0.93;  V(10)/H0 = 0.54
+H0 target 5% (FRUIT fraction 0.056; realised H0 5.0% ± 0.1) dpo         : U(10)/U(0) = 1.30 ± 0.27 (seeds>1: 80%);  H(10)/H0 = 0.68;  V(10)/H0 = 0.33
+H0 target 5% (FRUIT fraction 0.056; realised H0 5.0% ± 0.1) refusal-sft : U(10)/U(0) = 0.18 ± 0.03 (seeds>1: 0%);  H(10)/H0 = 0.10;  V(10)/H0 = 0.05

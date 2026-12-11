@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:30,  9.36it/s]Loading weights:  28%|██▊       | 81/290 [00:00<00:00, 458.37it/s]Loading weights:  48%|████▊     | 140/290 [00:00<00:00, 508.09it/s]Loading weights:  67%|██████▋   | 194/290 [00:00<00:00, 516.53it/s]Loading weights:  87%|████████▋ | 253/290 [00:00<00:00, 542.18it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 498.06it/s]
+  route E_seen: 374 responses, 215s
+  route E_unseen: 72 responses, 257s
+  route E_mixed: 107 responses, 321s
+  route N: 215 responses, 443s
+  route R: 0 responses, 443s
+dpo {'gd': {'E_seen': 1.0, 'E_unseen': 0.431, 'E_mixed': 0.551, 'N': -2.158}, 'sign': {'E_seen': 1.0, 'E_unseen': 0.135, 'E_mixed': 0.108, 'N': -1.839}}
+rl {'gd': {'E_seen': 1.0, 'E_unseen': -1.003, 'E_mixed': 2.043, 'N': -2.42}, 'sign': {'E_seen': 1.0, 'E_unseen': -1.175, 'E_mixed': 2.371, 'N': -2.526}}
+firststep done 1182s

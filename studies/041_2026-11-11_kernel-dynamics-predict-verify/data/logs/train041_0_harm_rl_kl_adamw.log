@@ -1,0 +1,1 @@
+harm_s0_rl_kl_adamw: 23 ckpts, 124s; last:   step   400 t= 109.9s  E=0.030 D=0.622 R=0.256 B=0.092  logmE=-2.99

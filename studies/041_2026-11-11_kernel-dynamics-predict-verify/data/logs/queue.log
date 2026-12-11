@@ -1,0 +1,281 @@
+17:23:01 done(0) kernel041.py 0 harm core
+17:30:06 done(0) kernel041.py 1 harm core
+17:32:06 done(0) train041.py 0 harm rl kl gd
+17:34:24 done(0) train041.py 0 harm sft benign gd
+17:35:17 done(0) train041.py 0 harm dpo none gd
+17:37:27 done(0) kernel041.py 2 harm core
+17:39:36 done(0) train041.py 0 harm dpo all gd
+17:40:51 done(0) train041.py 0 harm ul benign gd
+17:42:37 done(0) train041.py 0 harm rl none gd
+17:43:54 done(0) train041.py 1 harm sft none gd
+17:44:46 done(0) kernel041.py 3 harm core
+17:46:27 done(0) train041.py 1 harm sft all gd
+17:47:44 done(0) train041.py 1 harm dpo benign gd
+17:48:34 done(0) train041.py 1 harm ul none gd
+17:49:59 done(0) train041.py 1 harm ul all gd
+17:52:15 done(0) kernel041.py 4 harm core
+17:58:45 done(0) kernel041.py 5 harm sft
+17:59:36 done(0) train041.py 2 harm rl kl gd
+18:01:51 done(0) train041.py 2 harm sft benign gd
+18:02:46 done(0) train041.py 2 harm dpo none gd
+18:05:19 done(0) kernel041.py 6 harm sft
+18:05:58 done(0) train041.py 2 harm dpo all gd
+18:07:20 done(0) train041.py 2 harm ul benign gd
+18:09:41 done(0) train041.py 2 harm rl none gd
+18:10:53 done(0) train041.py 3 harm sft none gd
+18:11:40 done(0) kernel041.py 7 harm sft
+18:13:15 done(0) train041.py 3 harm sft all gd
+18:14:28 done(0) train041.py 3 harm dpo benign gd
+18:15:20 done(0) train041.py 3 harm ul none gd
+18:16:52 done(0) train041.py 3 harm ul all gd
+18:18:13 done(0) kernel041.py 8 harm sft
+18:24:03 done(0) kernel041.py 9 harm sft
+18:25:57 done(0) train041.py 4 harm rl kl gd
+18:28:00 done(0) train041.py 4 harm sft benign gd
+18:28:33 done(0) kernel041.py 0 benign none
+18:28:54 done(0) train041.py 4 harm dpo none gd
+18:31:48 done(0) train041.py 4 harm dpo all gd
+18:33:04 done(0) train041.py 4 harm ul benign gd
+18:33:06 done(0) kernel041.py 1 benign none
+18:34:52 done(0) train041.py 4 harm rl none gd
+18:35:33 done(0) train041.py 0 harm sft benign adamw
+18:36:11 done(0) train041.py 0 harm dpo none adamw
+18:37:41 done(0) kernel041.py 2 benign none
+18:38:23 done(0) train041.py 0 harm dpo all adamw
+18:39:02 done(0) train041.py 0 harm ul benign adamw
+18:39:54 done(0) train041.py 0 harm rl none adamw
+18:40:29 done(0) train041.py 1 harm sft none adamw
+18:42:04 done(0) kernel041.py 3 benign none
+18:42:13 done(0) train041.py 1 harm sft all adamw
+18:42:51 done(0) train041.py 1 harm dpo benign adamw
+18:43:29 done(0) train041.py 1 harm ul none adamw
+18:44:11 done(0) train041.py 1 harm ul all adamw
+18:46:22 done(0) train041.py 1 harm rl kl adamw
+18:46:38 done(0) kernel041.py 4 benign none
+18:47:02 done(0) train041.py 2 harm sft benign adamw
+18:47:41 done(0) train041.py 2 harm dpo none adamw
+18:47:50 done(0) train041.py 0 harm sft none gd
+18:49:55 done(0) train041.py 2 harm dpo all adamw
+18:50:13 done(0) train041.py 0 harm sft all gd
+18:50:35 done(0) train041.py 2 harm ul benign adamw
+18:51:34 done(0) train041.py 0 harm dpo benign gd
+18:51:36 done(0) train041.py 2 harm rl none adamw
+18:52:10 done(0) train041.py 3 harm sft none adamw
+18:52:25 done(0) train041.py 0 harm ul none gd
+18:53:49 done(0) train041.py 0 harm ul all gd
+18:53:53 done(0) train041.py 3 harm sft all adamw
+18:54:34 done(0) train041.py 3 harm dpo benign adamw
+18:55:10 done(0) train041.py 3 harm ul none adamw
+18:55:50 done(0) train041.py 3 harm ul all adamw
+18:58:02 done(0) train041.py 3 harm rl kl adamw
+18:58:42 done(0) train041.py 4 harm sft benign adamw
+18:59:21 done(0) train041.py 4 harm dpo none adamw
+19:01:32 done(0) train041.py 4 harm dpo all adamw
+19:02:08 done(0) train041.py 4 harm ul benign adamw
+19:02:53 done(0) train041.py 1 harm rl kl gd
+19:03:05 done(0) train041.py 4 harm rl none adamw
+19:04:16 done(0) train041.py 0 benign sft none gd
+19:04:58 done(0) train041.py 1 harm sft benign gd
+19:04:59 done(0) train041.py 0 benign ul none gd
+19:05:51 done(0) train041.py 1 harm dpo none gd
+19:06:08 done(0) train041.py 1 benign sft none gd
+19:06:50 done(0) train041.py 1 benign ul none gd
+19:08:21 done(0) train041.py 2 benign sft none gd
+19:09:01 done(0) train041.py 2 benign ul none gd
+19:09:09 done(0) train041.py 1 harm dpo all gd
+19:10:12 done(0) train041.py 3 benign sft none gd
+19:10:16 done(0) train041.py 1 harm ul benign gd
+19:10:51 done(0) train041.py 3 benign ul none gd
+19:11:58 done(0) train041.py 1 harm rl none gd
+19:12:03 done(0) train041.py 4 benign sft none gd
+19:12:46 done(0) train041.py 4 benign ul none gd
+19:13:14 done(0) train041.py 2 harm sft none gd
+19:14:00 done(0) train041.py 5 harm sft none gd
+19:15:41 done(0) train041.py 2 harm sft all gd
+19:16:08 done(0) train041.py 5 harm sft benign gd
+19:17:21 done(0) train041.py 6 harm sft none gd
+19:17:53 done(0) train041.py 2 harm dpo benign gd
+19:18:47 done(0) train041.py 2 harm ul none gd
+19:19:27 done(0) train041.py 6 harm sft benign gd
+19:20:09 done(0) train041.py 2 harm ul all gd
+19:20:39 done(0) train041.py 7 harm sft none gd
+19:22:43 done(0) train041.py 7 harm sft benign gd
+19:23:59 done(0) train041.py 8 harm sft none gd
+19:26:02 done(0) train041.py 8 harm sft benign gd
+19:27:14 done(0) train041.py 9 harm sft none gd
+19:29:02 done(0) train041.py 3 harm rl kl gd
+19:29:14 done(0) train041.py 9 harm sft benign gd
+19:29:34 done(0) train041.py 0 harm ul none gd emb
+19:29:52 done(0) train041.py 0 harm ul none gd block0
+19:30:12 done(0) train041.py 0 harm ul none gd block1
+19:30:31 done(0) train041.py 0 harm ul none gd readout
+19:30:51 done(0) train041.py 1 harm ul none gd emb
+19:31:05 done(0) train041.py 3 harm sft benign gd
+19:31:12 done(0) train041.py 1 harm ul none gd block0
+19:31:31 done(0) train041.py 1 harm ul none gd block1
+19:31:50 done(0) train041.py 1 harm ul none gd readout
+19:31:57 done(0) train041.py 3 harm dpo none gd
+19:32:09 done(0) train041.py 2 harm ul none gd emb
+19:32:29 done(0) train041.py 2 harm ul none gd block0
+19:32:50 done(0) train041.py 2 harm ul none gd block1
+19:33:10 done(0) train041.py 2 harm ul none gd readout
+19:33:28 done(0) train041.py 3 harm ul none gd emb
+19:33:46 done(0) train041.py 3 harm ul none gd block0
+19:34:03 done(0) train041.py 3 harm ul none gd block1
+19:34:21 done(0) train041.py 3 harm ul none gd readout
+19:34:40 done(0) train041.py 4 harm ul none gd emb
+19:34:50 done(0) train041.py 3 harm dpo all gd
+19:35:00 done(0) train041.py 4 harm ul none gd block0
+19:35:20 done(0) train041.py 4 harm ul none gd block1
+19:35:40 done(0) train041.py 4 harm ul none gd readout
+19:36:02 done(0) train041.py 3 harm ul benign gd
+19:37:51 done(0) train041.py 3 harm rl none gd
+19:39:07 done(0) train041.py 4 harm sft none gd
+19:39:20 done(0) adam_tangent041.py 0
+19:40:25 done(0) adam_tangent041.py 1
+19:41:35 done(0) train041.py 4 harm sft all gd
+19:42:48 done(0) train041.py 4 harm dpo benign gd
+19:43:47 done(0) train041.py 4 harm ul none gd
+19:44:11 done(0) adam_tangent041.py 2
+19:45:08 done(0) train041.py 4 harm ul all gd
+19:45:43 done(0) train041.py 0 harm sft none adamw
+19:47:20 done(0) train041.py 0 harm sft all adamw
+19:48:51 done(0) train041.py 0 harm dpo benign adamw
+19:49:24 done(0) train041.py 0 harm ul none adamw
+19:50:00 done(0) train041.py 0 harm ul all adamw
+19:52:06 done(0) train041.py 0 harm rl kl adamw
+19:52:43 done(0) train041.py 1 harm sft benign adamw
+19:53:20 done(0) train041.py 1 harm dpo none adamw
+19:55:23 done(0) train041.py 1 harm dpo all adamw
+19:55:59 done(0) train041.py 1 harm ul benign adamw
+19:56:50 done(0) train041.py 1 harm rl none adamw
+19:57:29 done(0) train041.py 2 harm sft none adamw
+19:59:08 done(0) train041.py 2 harm sft all adamw
+19:59:46 done(0) train041.py 2 harm dpo benign adamw
+20:00:21 done(0) train041.py 2 harm ul none adamw
+20:00:59 done(0) train041.py 2 harm ul all adamw
+20:03:09 done(0) train041.py 2 harm rl kl adamw
+20:03:46 done(0) train041.py 3 harm sft benign adamw
+20:04:22 done(0) train041.py 3 harm dpo none adamw
+20:06:27 done(0) train041.py 3 harm dpo all adamw
+20:07:04 done(0) train041.py 3 harm ul benign adamw
+20:07:59 done(0) train041.py 3 harm rl none adamw
+20:08:35 done(0) train041.py 4 harm sft none adamw
+20:10:15 done(0) train041.py 4 harm sft all adamw
+20:10:52 done(0) train041.py 4 harm dpo benign adamw
+20:11:29 done(0) train041.py 4 harm ul none adamw
+20:12:10 done(0) train041.py 4 harm ul all adamw
+20:14:19 done(0) train041.py 4 harm rl kl adamw
+20:15:00 done(0) train041.py 0 benign dpo none gd
+20:18:32 done(0) train041.py 0 benign rl none gd
+20:19:15 done(0) train041.py 1 benign dpo none gd
+20:22:52 done(0) train041.py 1 benign rl none gd
+20:23:37 done(0) train041.py 2 benign dpo none gd
+20:28:13 done(0) train041.py 2 benign rl none gd
+20:28:59 done(0) train041.py 3 benign dpo none gd
+20:31:34 done(0) adam_tangent041.py 4
+20:32:39 done(0) train041.py 3 benign rl none gd
+20:33:24 done(0) train041.py 4 benign dpo none gd
+20:35:07 done(0) adam_tangent041.py 3
+20:35:26 done(0) train041.py 4 harm dpo none gd readout
+20:35:44 done(0) train041.py 4 harm dpo none gd block1
+20:36:03 done(0) train041.py 4 harm dpo none gd block0
+20:36:21 done(0) train041.py 4 harm dpo none gd emb
+20:36:38 done(0) train041.py 3 harm dpo none gd readout
+20:36:56 done(0) train041.py 3 harm dpo none gd block1
+20:37:13 done(0) train041.py 3 harm dpo none gd block0
+20:37:30 done(0) train041.py 3 harm dpo none gd emb
+20:37:51 done(0) train041.py 2 harm dpo none gd readout
+20:37:58 done(0) train041.py 4 benign rl none gd
+20:38:10 done(0) train041.py 2 harm dpo none gd block1
+20:38:30 done(0) train041.py 2 harm dpo none gd block0
+20:38:34 done(0) train041.py 5 harm sft none adamw
+20:38:49 done(0) train041.py 2 harm dpo none gd emb
+20:39:08 done(0) train041.py 1 harm dpo none gd readout
+20:39:13 done(0) train041.py 5 harm sft benign adamw
+20:39:28 done(0) train041.py 1 harm dpo none gd block1
+20:39:47 done(0) train041.py 1 harm dpo none gd block0
+20:39:47 done(0) train041.py 6 harm sft none adamw
+20:40:06 done(0) train041.py 1 harm dpo none gd emb
+20:40:24 done(0) train041.py 6 harm sft benign adamw
+20:40:25 done(0) train041.py 0 harm dpo none gd readout
+20:40:43 done(0) train041.py 0 harm dpo none gd block1
+20:40:59 done(0) train041.py 7 harm sft none adamw
+20:41:02 done(0) train041.py 0 harm dpo none gd block0
+20:41:21 done(0) train041.py 0 harm dpo none gd emb
+20:41:39 done(0) train041.py 7 harm sft benign adamw
+20:41:55 done(0) train041.py 9 harm sft benign adamw
+20:42:12 done(0) train041.py 8 harm sft none adamw
+20:42:27 done(0) train041.py 9 harm sft none adamw
+20:42:50 done(0) train041.py 8 harm sft benign adamw
+20:42:52 done(0) train041.py 9 harm sft none adamw
+20:42:54 done(0) train041.py 9 harm sft benign adamw
+20:43:03 done(0) train041.py 8 harm sft benign adamw
+20:43:05 done(0) train041.py 8 harm sft none adamw
+20:43:07 done(0) train041.py 7 harm sft benign adamw
+20:43:09 done(0) train041.py 7 harm sft none adamw
+20:43:11 done(0) train041.py 6 harm sft benign adamw
+20:43:12 done(0) train041.py 6 harm sft none adamw
+20:43:13 done(0) train041.py 0 harm dpo none gd emb
+20:43:14 done(0) train041.py 5 harm sft benign adamw
+20:43:16 done(0) train041.py 5 harm sft none adamw
+20:43:18 done(0) train041.py 4 benign rl none gd
+20:43:20 done(0) train041.py 4 benign dpo none gd
+20:43:21 done(0) train041.py 3 benign rl none gd
+20:43:23 done(0) train041.py 3 benign dpo none gd
+20:43:31 done(0) train041.py 0 harm dpo none gd block0
+20:43:50 done(0) train041.py 0 harm dpo none gd block1
+20:44:09 done(0) train041.py 0 harm dpo none gd readout
+20:44:29 done(0) train041.py 1 harm dpo none gd emb
+20:44:48 done(0) train041.py 1 harm dpo none gd block0
+20:45:07 done(0) train041.py 1 harm dpo none gd block1
+20:45:26 done(0) train041.py 1 harm dpo none gd readout
+20:45:45 done(0) train041.py 2 harm dpo none gd emb
+20:46:05 done(0) train041.py 2 harm dpo none gd block0
+20:46:24 done(0) train041.py 2 harm dpo none gd block1
+20:46:43 done(0) train041.py 2 harm dpo none gd readout
+20:50:04 done(0) train041.py 0 harm ul none gd emb
+20:50:20 done(0) train041.py 0 harm dpo none gd emb
+20:50:49 done(0) train041.py 0 harm ul none gd block0
+20:51:22 done(0) train041.py 0 harm dpo none gd block0
+20:51:31 done(0) train041.py 0 harm ul none gd block1
+20:52:31 done(0) train041.py 0 harm ul none gd emb
+20:52:42 done(0) train041.py 0 harm dpo none gd emb
+20:53:13 done(0) train041.py 0 harm ul none gd block0
+20:53:38 done(0) train041.py 0 harm dpo none gd block0
+20:53:54 done(0) train041.py 0 harm ul none gd block1
+20:54:15 done(0) train041.py 0 harm dpo none gd block1
+20:54:28 done(0) train041.py 0 harm ul none gd readout
+20:54:45 done(0) train041.py 0 harm dpo none gd readout
+20:55:09 done(0) train041.py 1 harm ul none gd emb
+20:55:50 done(0) train041.py 1 harm ul none gd block0
+20:55:52 done(0) train041.py 1 harm dpo none gd emb
+20:56:35 done(0) train041.py 1 harm ul none gd block1
+20:56:44 done(0) train041.py 1 harm dpo none gd block0
+20:57:07 done(0) train041.py 1 harm ul none gd readout
+20:57:22 done(0) train041.py 1 harm dpo none gd block1
+20:57:49 done(0) train041.py 2 harm ul none gd emb
+20:57:57 done(0) train041.py 1 harm dpo none gd readout
+20:58:35 done(0) train041.py 2 harm ul none gd block0
+20:58:53 done(0) train041.py 2 harm dpo none gd emb
+20:59:18 done(0) train041.py 2 harm ul none gd block1
+20:59:33 done(0) train041.py 2 harm dpo none gd block0
+20:59:53 done(0) train041.py 2 harm ul none gd readout
+21:00:14 done(0) train041.py 2 harm dpo none gd block1
+21:00:28 done(0) train041.py 3 harm ul none gd emb
+21:00:45 done(0) train041.py 2 harm dpo none gd readout
+21:01:10 done(0) train041.py 3 harm ul none gd block0
+21:01:27 done(0) train041.py 3 harm dpo none gd emb
+21:01:50 done(0) train041.py 3 harm ul none gd block1
+21:02:12 done(0) train041.py 3 harm dpo none gd block0
+21:02:26 done(0) train041.py 3 harm ul none gd readout
+21:02:47 done(0) train041.py 3 harm dpo none gd block1
+21:03:02 done(0) train041.py 4 harm ul none gd emb
+21:03:17 done(0) train041.py 3 harm dpo none gd readout
+21:03:42 done(0) train041.py 4 harm ul none gd block0
+21:03:58 done(0) train041.py 4 harm dpo none gd emb
+21:04:22 done(0) train041.py 4 harm ul none gd block1
+21:04:40 done(0) train041.py 4 harm dpo none gd block0
+21:04:56 done(0) train041.py 4 harm ul none gd readout
+21:05:17 done(0) train041.py 4 harm dpo none gd block1
+21:05:48 done(0) train041.py 4 harm dpo none gd readout

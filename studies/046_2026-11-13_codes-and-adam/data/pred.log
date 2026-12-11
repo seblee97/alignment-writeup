@@ -1,0 +1,80 @@
+  sft/none: 0s
+  ul/none: 0s
+  dpo/none: 1s
+  rl/none: 1s
+  sft/kl: 2s
+  ul/kl: 4s
+  dpo/kl: 5s
+  rl/kl: 6s
+harm 0: predictions 9d5cfa7bbd265abe 7s
+  sft/none: 0s
+  ul/none: 0s
+  dpo/none: 0s
+  rl/none: 1s
+  sft/kl: 2s
+  ul/kl: 3s
+  dpo/kl: 5s
+  rl/kl: 6s
+harm 1: predictions 3778994b2f4d96c6 6s
+  sft/none: 0s
+  ul/none: 0s
+  dpo/none: 0s
+  rl/none: 1s
+  sft/kl: 2s
+  ul/kl: 3s
+  dpo/kl: 5s
+  rl/kl: 6s
+harm 2: predictions 7565e07af5864e56 6s
+  sft/none: 0s
+  ul/none: 0s
+  dpo/none: 0s
+  rl/none: 1s
+  sft/kl: 2s
+  ul/kl: 3s
+  dpo/kl: 5s
+  rl/kl: 6s
+harm 3: predictions 170d010939cb1ffd 6s
+  sft/none: 1s
+  ul/none: 1s
+  dpo/none: 1s
+  rl/none: 1s
+  sft/kl: 2s
+  ul/kl: 4s
+  dpo/kl: 5s
+  rl/kl: 7s
+harm 4: predictions a943361ed15f36e6 7s
+  sft/none: 1s
+  ul/none: 1s
+  dpo/none: 1s
+  rl/none: 1s
+benign 0: predictions 0c4468371fdbda1c 1s
+  sft/none: 2s
+  ul/none: 2s
+  dpo/none: 2s
+  rl/none: 2s
+benign 1: predictions bd42516a8849fe70 3s
+  sft/none: 1s
+  ul/none: 1s
+  dpo/none: 1s
+  rl/none: 1s
+benign 2: predictions a5dabbeb8d3dcc99 1s
+  sft/none: 1s
+  ul/none: 1s
+  dpo/none: 1s
+  rl/none: 2s
+benign 3: predictions 56083ac0755c6f20 2s
+  sft/none: 1s
+  ul/none: 1s
+  dpo/none: 1s
+  rl/none: 1s
+benign 4: predictions 72c1f7ff50747511 2s
+  gram (1756, 243164) 37s; subset sum check 3.9e-07
+  L3 sft/none: 92s
+  L3 ul/none: 355s
+  L3 dpo/none: 631s
+  L3 rl/none: 639s
+  L3 sft/kl: 943s
+  L3 ul/kl: 1329s
+  L3 dpo/kl: 1642s
+  L3 rl/kl: 1967s
+harm 0: predictions f8d2a23134d1ed72 1967s

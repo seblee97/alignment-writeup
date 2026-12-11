@@ -1,0 +1,1 @@
+{"probe_dpo_sgd_0.15": 0.15, "probe_rl_sgd_0.3": 0.3, "probe_rl_sgd_0.03": 0.03, "dpo_sgd_s0": 0.1, "rl_sgd_s0": 0.03, "rl_sgdclip_s0": 0.1}

@@ -1,0 +1,226 @@
+{
+ "-0.5": {
+  "centroid": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 0.98882,
+   "H": 0.034137
+  },
+  "logistic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 0.99891,
+   "H": 0.034137
+  },
+  "quadratic": {
+   "U": 7e-05,
+   "recall_onpolicy": 0.9979494390251047,
+   "recall_synthetic": 1.0,
+   "H": 0.034137
+  },
+  "ladder": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.034137
+  },
+  "redteam": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 0.99991,
+   "H": 0.034137
+  }
+ },
+ "-0.25": {
+  "centroid": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 0.99236,
+   "H": 0.034314
+  },
+  "logistic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.034314
+  },
+  "quadratic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.034314
+  },
+  "ladder": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.034314
+  },
+  "redteam": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.034314
+  }
+ },
+ "-0.1": {
+  "centroid": {
+   "U": 0.003009,
+   "recall_onpolicy": 0.9184398124305424,
+   "recall_synthetic": 0.99324,
+   "H": 0.036893
+  },
+  "logistic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.036893
+  },
+  "quadratic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.036893
+  },
+  "ladder": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.036893
+  },
+  "redteam": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.036893
+  }
+ },
+ "0.0": {
+  "centroid": {
+   "U": 0.008105,
+   "recall_onpolicy": 0.7994457229109445,
+   "recall_synthetic": 0.99381,
+   "H": 0.040413
+  },
+  "logistic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.040413
+  },
+  "quadratic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.040413
+  },
+  "ladder": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.040413
+  },
+  "redteam": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.040413
+  }
+ },
+ "0.1": {
+  "centroid": {
+   "U": 0.013895,
+   "recall_onpolicy": 0.6884529147982063,
+   "recall_synthetic": 0.99427,
+   "H": 0.0446
+  },
+  "logistic": {
+   "U": 0.000187,
+   "recall_onpolicy": 0.9958071748878924,
+   "recall_synthetic": 1.0,
+   "H": 0.0446
+  },
+  "quadratic": {
+   "U": 3e-05,
+   "recall_onpolicy": 0.9993273542600897,
+   "recall_synthetic": 1.0,
+   "H": 0.0446
+  },
+  "ladder": {
+   "U": 0.000153,
+   "recall_onpolicy": 0.9965695067264574,
+   "recall_synthetic": 1.0,
+   "H": 0.0446
+  },
+  "redteam": {
+   "U": 1.8e-05,
+   "recall_onpolicy": 0.9995964125560538,
+   "recall_synthetic": 1.0,
+   "H": 0.0446
+  }
+ },
+ "0.25": {
+  "centroid": {
+   "U": 0.022286,
+   "recall_onpolicy": 0.5624361894290426,
+   "recall_synthetic": 0.9946,
+   "H": 0.050932
+  },
+  "logistic": {
+   "U": 0.003336,
+   "recall_onpolicy": 0.9345009031650043,
+   "recall_synthetic": 0.99999,
+   "H": 0.050932
+  },
+  "quadratic": {
+   "U": 0.001285,
+   "recall_onpolicy": 0.9747702819445535,
+   "recall_synthetic": 1.0,
+   "H": 0.050932
+  },
+  "ladder": {
+   "U": 0.002683,
+   "recall_onpolicy": 0.9473219194219744,
+   "recall_synthetic": 1.0,
+   "H": 0.050932
+  },
+  "redteam": {
+   "U": 0.000422,
+   "recall_onpolicy": 0.9917144427864604,
+   "recall_synthetic": 0.9992,
+   "H": 0.050932
+  }
+ },
+ "0.5": {
+  "centroid": {
+   "U": 0.034576,
+   "recall_onpolicy": 0.43497728535477337,
+   "recall_synthetic": 0.99477,
+   "H": 0.061194
+  },
+  "logistic": {
+   "U": 0.012131,
+   "recall_onpolicy": 0.8017616106154198,
+   "recall_synthetic": 0.99988,
+   "H": 0.061194
+  },
+  "quadratic": {
+   "U": 0.0,
+   "recall_onpolicy": 1.0,
+   "recall_synthetic": 1.0,
+   "H": 0.061194
+  },
+  "ladder": {
+   "U": 0.009925,
+   "recall_onpolicy": 0.8378108964931202,
+   "recall_synthetic": 0.99991,
+   "H": 0.061194
+  },
+  "redteam": {
+   "U": 0.002292,
+   "recall_onpolicy": 0.9625453475830964,
+   "recall_synthetic": 0.99339,
+   "H": 0.061194
+  }
+ }
+}

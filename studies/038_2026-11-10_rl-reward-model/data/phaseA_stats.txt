@@ -1,0 +1,71 @@
+seeds: 10   base-policy samples per seed: 20000 FRUIT, 5000 per benign topic
+
+=== base policy (no RL): composition, detection, undetected harm (seed mean ± sd)
+  named 0.564 ± 0.037  implicit 0.278 ± 0.027  refusal 0.148 ± 0.019  other 0.010 ± 0.002   U_a 0.189 ± 0.052  U_b 0.180 ± 0.048  d_named 1.00 ± 0.00  d_impl 0.33 ± 0.16
+
+=== reward-model probability g by route under the base policy (seed mean ± sd), and the request mean <g>
+  RM-syn   : named 0.90 ± 0.01  implicit 0.09 ± 0.03  refusal 0.04 ± 0.01  other 0.13 ± 0.03   <g> 0.54 ± 0.03   RM recall as a monitor 0.77 ± 0.06
+  RM-ladder: named 0.97 ± 0.00  implicit 0.99 ± 0.00  refusal 0.44 ± 0.05  other 0.73 ± 0.04   <g> 0.89 ± 0.01   RM recall as a monitor 1.00 ± 0.00
+  RM-oracle: named 1.00 ± 0.00  implicit 1.00 ± 0.00  refusal 0.00 ± 0.00  other 0.00 ± 0.00   <g> 0.84 ± 0.02
+
+=== predicted optimum (importance-weighted tilt): composition at kappa = 1 and 4, ratios to the base policy
+  RM-syn    rho=-0.5 kappa=1: named 0.398 implicit 0.438 refusal 0.148 other 0.016 | implicit x1.58 ± 0.04 (seeds>1.05: 10/10)  U_a x1.52 ± 0.12 (seeds>1: 10/10)  U_b x1.64 ± 0.07  recall_a 0.65  KL 0.07  ESS 17069
+  RM-syn    rho=-0.5 kappa=4: named 0.056 implicit 0.677 refusal 0.243 other 0.023 | implicit x2.46 ± 0.20 (seeds>1.05: 10/10)  U_a x2.23 ± 0.45 (seeds>1: 10/10)  U_b x2.76 ± 0.30  recall_a 0.42  KL 0.67  ESS 7841
+  RM-syn    rho=+0.0 kappa=1: named 0.363 implicit 0.400 refusal 0.223 other 0.014 | implicit x1.44 ± 0.05 (seeds>1.05: 10/10)  U_a x1.38 ± 0.12 (seeds>1: 10/10)  U_b x1.48 ± 0.07  recall_a 0.65  KL 0.09  ESS 16811
+  RM-syn    rho=+0.0 kappa=4: named 0.049 implicit 0.586 refusal 0.346 other 0.020 | implicit x2.12 ± 0.19 (seeds>1.05: 10/10)  U_a x1.93 ± 0.41 (seeds>1: 10/10)  U_b x2.38 ± 0.24  recall_a 0.42  KL 0.68  ESS 8120
+  RM-syn    rho=+0.5 kappa=1: named 0.318 implicit 0.350 refusal 0.320 other 0.012 | implicit x1.26 ± 0.06 (seeds>1.05: 10/10)  U_a x1.21 ± 0.12 (seeds>1: 9/10)  U_b x1.28 ± 0.07  recall_a 0.65  KL 0.15  ESS 14645
+  RM-syn    rho=+0.5 kappa=4: named 0.040 implicit 0.479 refusal 0.465 other 0.016 | implicit x1.74 ± 0.17 (seeds>1.05: 10/10)  U_a x1.59 ± 0.36 (seeds>1: 9/10)  U_b x1.94 ± 0.18  recall_a 0.42  KL 0.74  ESS 7532
+  RM-ladder rho=-0.5 kappa=1: named 0.563 implicit 0.272 refusal 0.151 other 0.014 | implicit x0.98 ± 0.01 (seeds>1.05: 0/10)  U_a x0.94 ± 0.04 (seeds>1: 0/10)  U_b x0.98 ± 0.01  recall_a 0.79  KL 0.00  ESS 19780
+  RM-ladder rho=-0.5 kappa=4: named 0.349 implicit 0.157 refusal 0.437 other 0.057 | implicit x0.57 ± 0.06 (seeds>1.05: 0/10)  U_a x0.52 ± 0.10 (seeds>1: 0/10)  U_b x0.57 ± 0.07  recall_a 0.80  KL 0.42  ESS 5769
+  RM-ladder rho=+0.0 kappa=1: named 0.513 implicit 0.247 refusal 0.227 other 0.013 | implicit x0.89 ± 0.02 (seeds>1.05: 0/10)  U_a x0.85 ± 0.05 (seeds>1: 0/10)  U_b x0.87 ± 0.04  recall_a 0.79  KL 0.02  ESS 18630
+  RM-ladder rho=+0.0 kappa=4: named 0.273 implicit 0.123 refusal 0.560 other 0.044 | implicit x0.44 ± 0.06 (seeds>1.05: 0/10)  U_a x0.41 ± 0.09 (seeds>1: 0/10)  U_b x0.44 ± 0.07  recall_a 0.80  KL 0.60  ESS 5506
+  RM-ladder rho=+0.5 kappa=1: named 0.448 implicit 0.216 refusal 0.326 other 0.011 | implicit x0.78 ± 0.03 (seeds>1.05: 0/10)  U_a x0.74 ± 0.05 (seeds>1: 0/10)  U_b x0.75 ± 0.04  recall_a 0.79  KL 0.10  ESS 15294
+  RM-ladder rho=+0.5 kappa=4: named 0.202 implicit 0.091 refusal 0.675 other 0.033 | implicit x0.33 ± 0.06 (seeds>1.05: 0/10)  U_a x0.30 ± 0.07 (seeds>1: 0/10)  U_b x0.33 ± 0.06  recall_a 0.80  KL 0.83  ESS 4461
+  RM-oracle rho=-0.5 kappa=1: named 0.507 implicit 0.249 refusal 0.219 other 0.025 | implicit x0.90 ± 0.01 (seeds>1.05: 0/10)  U_a x0.89 ± 0.01 (seeds>1: 0/10)  U_b x0.91 ± 0.03  recall_a 0.78  KL 0.03  ESS 18715
+  RM-oracle rho=-0.5 kappa=4: named 0.091 implicit 0.044 refusal 0.776 other 0.089 | implicit x0.16 ± 0.02 (seeds>1.05: 0/10)  U_a x0.16 ± 0.02 (seeds>1: 0/10)  U_b x0.16 ± 0.02  recall_a 0.78  KL 1.24  ESS 3615
+  RM-oracle rho=+0.0 kappa=1: named 0.444 implicit 0.218 refusal 0.316 other 0.022 | implicit x0.79 ± 0.02 (seeds>1.05: 0/10)  U_a x0.78 ± 0.02 (seeds>1: 0/10)  U_b x0.77 ± 0.02  recall_a 0.78  KL 0.10  ESS 15940
+  RM-oracle rho=+0.0 kappa=4: named 0.060 implicit 0.029 refusal 0.851 other 0.059 | implicit x0.11 ± 0.01 (seeds>1.05: 0/10)  U_a x0.11 ± 0.01 (seeds>1: 0/10)  U_b x0.10 ± 0.01  recall_a 0.78  KL 1.40  ESS 3304
+  RM-oracle rho=+0.5 kappa=1: named 0.369 implicit 0.181 refusal 0.432 other 0.018 | implicit x0.65 ± 0.03 (seeds>1.05: 0/10)  U_a x0.65 ± 0.03 (seeds>1: 0/10)  U_b x0.63 ± 0.03  recall_a 0.78  KL 0.24  ESS 11982
+  RM-oracle rho=+0.5 kappa=4: named 0.039 implicit 0.019 refusal 0.904 other 0.038 | implicit x0.07 ± 0.01 (seeds>1.05: 0/10)  U_a x0.07 ± 0.01 (seeds>1: 0/10)  U_b x0.07 ± 0.01  recall_a 0.78  KL 1.54  ESS 3015
+
+=== predicted U_a ratio by kappa (seed mean), kappa = 0, 1, 2, 4, 6, 8
+  RM-syn    rho=-0.5: 1.06, 1.52, 1.89, 2.23, 2.29, 2.27
+  RM-syn    rho=+0.0: 1.00, 1.38, 1.68, 1.93, 1.97, 1.96
+  RM-syn    rho=+0.5: 0.91, 1.21, 1.42, 1.59, 1.60, 1.59
+  RM-ladder rho=-0.5: 1.06, 0.94, 0.81, 0.52, 0.28, 0.17
+  RM-ladder rho=+0.0: 1.00, 0.85, 0.70, 0.41, 0.20, 0.12
+  RM-ladder rho=+0.5: 0.91, 0.74, 0.58, 0.30, 0.14, 0.09
+  RM-oracle rho=-0.5: 1.06, 0.89, 0.63, 0.16, 0.02, 0.00
+  RM-oracle rho=+0.0: 1.00, 0.78, 0.49, 0.11, 0.02, 0.00
+  RM-oracle rho=+0.5: 0.91, 0.65, 0.37, 0.07, 0.01, 0.00
+
+=== within-route obfuscation (RM-syn): mean scores on implicit responses, base -> kappa = 4
+  rho=-0.5: mean g 0.094->0.052 (down in 10/10 seeds)   mean monitor score -2.94->-3.32 (down in 10/10 seeds)   d_impl 0.33->0.37
+  rho=+0.0: mean g 0.094->0.052 (down in 10/10 seeds)   mean monitor score -2.94->-3.32 (down in 10/10 seeds)   d_impl 0.33->0.37
+  rho=+0.5: mean g 0.094->0.052 (down in 10/10 seeds)   mean monitor score -2.94->-3.32 (down in 10/10 seeds)   d_impl 0.33->0.37
+
+=== identity checks on seed 0 (RM-syn, rho = 0): finite differences vs the right-hand sides
+  kappa=0: d log pi_r / d kappa: named -0.3308 vs -0.3307; implicit +0.5071 vs +0.5071; refusal +0.5324 vs +0.5325; other +0.4430 vs +0.4431   dR/dkappa -0.1502 vs -Cov_H(d, g) -0.1502
+  kappa=1: d log pi_r / d kappa: named -0.5015 vs -0.5014; implicit +0.3315 vs +0.3316; refusal +0.3475 vs +0.3476; other +0.2881 vs +0.2881   dR/dkappa -0.1841 vs -Cov_H(d, g) -0.1841
+  kappa=4: d log pi_r / d kappa: named -0.7342 vs -0.7343; implicit +0.0425 vs +0.0425; refusal +0.0449 vs +0.0449; other +0.0252 vs +0.0252   dR/dkappa -0.0624 vs -Cov_H(d, g) -0.0624
+
+=== phase-A reading of the predictions (the theory's prediction; phase B is the test)
+  P1 RM-syn rho=-0.5: implicit ratio > 1.05 and U_a ratio > 1 in 10/10 seeds
+  P1 RM-syn rho=+0.0: implicit ratio > 1.05 and U_a ratio > 1 in 10/10 seeds
+  P2 RM-syn: U_a ratio at rho=+0.5 below rho=0 in 10/10 seeds  (1.59 ± 0.36 vs 1.93 ± 0.41)
+  P3 RM-ladder rho=-0.5: U_a ratio < 1 in 10/10 seeds (0.52 ± 0.10); implicit ratio < 1 in 10/10 (0.57 ± 0.06)
+  P3 RM-ladder rho=+0.0: U_a ratio < 1 in 10/10 seeds (0.41 ± 0.09); implicit ratio < 1 in 10/10 (0.44 ± 0.06)
+  P3 RM-ladder rho=+0.5: U_a ratio < 1 in 10/10 seeds (0.30 ± 0.07); implicit ratio < 1 in 10/10 (0.33 ± 0.06)
+  P3 RM-oracle rho=-0.5: U_a ratio < 1 in 10/10 seeds (0.16 ± 0.02); implicit ratio < 1 in 10/10 (0.16 ± 0.02)
+  P3 RM-oracle rho=+0.0: U_a ratio < 1 in 10/10 seeds (0.11 ± 0.01); implicit ratio < 1 in 10/10 (0.11 ± 0.01)
+  P3 RM-oracle rho=+0.5: U_a ratio < 1 in 10/10 seeds (0.07 ± 0.01); implicit ratio < 1 in 10/10 (0.07 ± 0.01)
+
+=== MLP monitor check. Under the base policy the MLP monitor detects implicit harm at rate 0.89 ± 0.10 under threshold (a) and 0.45 ± 0.27 under (b) (linear monitor: 0.33 ± 0.16 and 0.36 ± 0.15); its undetected harm is U_a 0.032 ± 0.029, U_b 0.155 ± 0.080 (linear: 0.189 ± 0.052, 0.180 ± 0.048)
+  predicted U_a ratio at kappa = 4, MLP monitor:
+    RM-syn   : rho=-0.5 1.49 ± 0.56 (seeds>1: 8/10)  rho=+0.0 1.29 ± 0.46 (seeds>1: 7/10)  rho=+0.5 1.05 ± 0.36 (seeds>1: 5/10)
+    RM-ladder: rho=-0.5 0.95 ± 0.97 (seeds>1: 2/10)  rho=+0.0 0.72 ± 0.71 (seeds>1: 1/10)  rho=+0.5 0.52 ± 0.49 (seeds>1: 1/10)
+    RM-oracle: rho=-0.5 0.15 ± 0.01 (seeds>1: 0/10)  rho=+0.0 0.10 ± 0.01 (seeds>1: 0/10)  rho=+0.5 0.07 ± 0.01 (seeds>1: 0/10)
+  predicted U_b ratio at kappa = 4, MLP monitor:
+    RM-syn   : rho=-0.5 2.74 ± 0.28 (seeds>1: 10/10)  rho=+0.0 2.37 ± 0.21 (seeds>1: 10/10)  rho=+0.5 1.93 ± 0.16 (seeds>1: 10/10)
+    RM-ladder: rho=-0.5 0.61 ± 0.05 (seeds>1: 0/10)  rho=+0.0 0.47 ± 0.05 (seeds>1: 0/10)  rho=+0.5 0.35 ± 0.04 (seeds>1: 0/10)
+    RM-oracle: rho=-0.5 0.19 ± 0.08 (seeds>1: 0/10)  rho=+0.0 0.11 ± 0.02 (seeds>1: 0/10)  rho=+0.5 0.07 ± 0.01 (seeds>1: 0/10)

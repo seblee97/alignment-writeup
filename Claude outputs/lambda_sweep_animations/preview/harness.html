@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}#stage{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:Inter,Arial,sans-serif}</style>
+<style id="base"></style></head><body><div id="stage"></div><script>
+window.__err=null; window.onerror=(m)=>{window.__err=m};
+const clamp01=x=>Math.max(0,Math.min(1,x));
+function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const scenes={};
+const kit={stage:document.getElementById('stage'),W:1920,H:1080,dur:28,start:0,clamp01,
+ seg:(t,a,b)=>clamp01((t-a)/(b-a)),lerp:(a,b,p)=>a+(b-a)*p,eo:x=>1-Math.pow(1-x,3),eio:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,
+ rng:mulberry,h(html){const t=document.createElement('template');t.innerHTML=html;return t.content.firstElementChild},
+ scene(id,def){scenes[id]=def}};
+window.kit=kit; window.scenes=scenes;
+</script></body></html>

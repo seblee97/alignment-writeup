@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 56/290 [00:00<00:00, 553.76it/s]Loading weights:  48%|████▊     | 138/290 [00:00<00:00, 699.59it/s]Loading weights:  79%|███████▉  | 230/290 [00:00<00:00, 780.10it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 783.84it/s]
+[  132.9s] dpo_sgd_s0 L at step 15
+[  265.3s] dpo_sgd_s0 L at step 50
+[  397.1s] dpo_sgd_s0 L at step 90
+[  531.3s] dpo_sgd_s0 L at step 100
+[  838.3s] dpo_sgd_s0 S at step 100 Counter({'N': 271, 'E_seen': 144, 'R': 72, 'E_unseen': 65, 'E_mixed': 24})
+[ 1144.4s] dpo_sgd_s0 S at step 50 Counter({'N': 349, 'R': 90, 'E_seen': 83, 'E_unseen': 35, 'E_mixed': 19})
+[ 1144.4s] eval complete dpo_sgd_s0

@@ -1,0 +1,7 @@
+### 3.1 The blind spot's depth (E2)
+**Figure F1.** (a) At matched harm, the three arms are indistinguishable until most harm is gone: at $H/H_0 = 0.5$ the correlations are 0.941 (S), 0.940 (G) and 0.941 (S+G), and recall is 0.880 / 0.878 / 0.879. They separate only in deep training. Training against the monitor drives $\rho$ to 0 as harm approaches its floor ($H_G^\infty/H_0 = 1.1\times10^{-4}$ at $H_0 = 15.9\%$); safety training dips to 0.479 (eq. 13 predicts 0.48) and recovers to 0.786 at the selectivity cap. The dotted curve is safety training with the prototype monitor, which by Proposition 2 is training against $p$: it falls to 0.06 at the cap. (b) Against strength, the G curve is the S curve shifted by a factor $\approx a^2 = 16$ in strength (the penalty weight per unit $\lambda$ along $p$), until S's cap and the monitor's tilt take over. (c) Against task cost the three curves coincide up to $\varepsilon \approx 5\%$; G cannot spend more than $1/\sqrt m = 10\%$.
+
+*E2: **hit.*** The difference E2 predicted is real but lives entirely in the deep-training regime.
+
+### 3.2 Explicitness (setup §8.3)
+**Figure F5.** The rotation of surviving harm away from $p$ (study 001's explicitness shift) is the same under all three pressures at matched harm, to within 2.5° until $H/H_0 = 0.1$. Under G it continues past 90°, to $\eta + 90^\circ$: surviving harm becomes slightly *anti*-explicit, orthogonal to the monitor rather than to $p$.

@@ -1,0 +1,8 @@
+seed 3 benign: prepared 217s, pi0 (eval pool) [0.11825, 0.055, 0.76575, 0.061]
+  gram (1756, 243164) 29s; subset sum check 6.7e-07
+  traj sft/none: 425 records, 1s
+  traj ul/none: 37 records, 0s
+  traj dpo/none: 39 records, 0s
+  traj rl/none: 228 records, 1s
+seed 3 benign: predictions written (fc5440ec5c78449e) 254s
+seed 3 benign: first steps done 260s

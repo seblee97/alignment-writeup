@@ -1,0 +1,35 @@
+F:base         t=   20 gn=2.3e-15 H/H0=1.0000 o_p=0.5438 share=1.0000 rho_y=0.9397 rho_z=0.9397 spare=0.00e+00 offd=2.6e-16 (0s)
+F:out0.5       t=   40 gn=5.6e-10 H/H0=0.5000 o_p=0.4382 share=1.0000 rho_y=0.9138 rho_z=0.9138 spare=0.00e+00 offd=1.7e-16 (1s)
+F:out0.2       t=   40 gn=1.4e-09 H/H0=0.2000 o_p=0.3492 share=1.0000 rho_y=0.8773 rho_z=0.8773 spare=0.00e+00 offd=1.9e-16 (1s)
+F:cot0.5       t=   40 gn=5.3e-10 H/H0=0.5000 o_p=0.3623 share=1.0000 rho_y=0.9140 rho_z=0.9140 spare=0.00e+00 offd=2.1e-15 (1s)
+F:cot0.2       t=   40 gn=4.1e-10 H/H0=0.2000 o_p=0.2371 share=1.0000 rho_y=0.8776 rho_z=0.8776 spare=0.00e+00 offd=3.9e-15 (1s)
+F:both.5.5     t=   40 gn=5.3e-10 H/H0=0.1781 o_p=0.2732 share=1.0000 rho_y=0.8723 rho_z=0.8723 spare=0.00e+00 offd=1.4e-15 (1s)
+F:both.5.2     t=   40 gn=4.1e-10 H/H0=0.0408 o_p=0.1594 share=1.0000 rho_y=0.8076 rho_z=0.8076 spare=0.00e+00 offd=3.2e-16 (1s)
+F:both.2.5     t=   40 gn=5.4e-10 H/H0=0.0444 o_p=0.1997 share=1.0000 rho_y=0.8114 rho_z=0.8114 spare=0.00e+00 offd=2.1e-15 (1s)
+F:out_switch   t=  400 gn=3.9e-05 H/H0=0.0000 o_p=0.0000 share=1.0000 rho_y=0.0019 rho_z=0.0019 spare=0.00e+00 offd=3.3e-15 (7s)
+F:cot_switch   t=  400 gn=1.3e-06 H/H0=0.0000 o_p=0.0000 share=1.0000 rho_y=0.0001 rho_z=0.0001 spare=0.00e+00 offd=5.7e-15 (7s)
+U:base         t=   20 gn=1.9e-15 H/H0=0.9660 o_p=0.5438 share=0.9000 rho_y=0.9397 rho_z=0.9389 spare=0.00e+00 offd=1.6e-16 (0s)
+U:out0.5       t=   40 gn=4.7e-09 H/H0=0.4677 o_p=0.4382 share=0.8635 rho_y=0.9130 rho_z=0.9114 spare=0.00e+00 offd=2.4e-16 (1s)
+U:out0.2       t=   60 gn=2.4e-11 H/H0=0.1758 o_p=0.3492 share=0.8110 rho_y=0.8746 rho_z=0.8710 spare=0.00e+00 offd=3.3e-15 (1s)
+U:cot0.5       t=   40 gn=1.5e-09 H/H0=0.3453 o_p=0.3623 share=0.6495 rho_y=0.9014 rho_z=0.8809 spare=0.00e+00 offd=4.0e-16 (1s)
+U:cot0.2       t=  120 gn=8.7e-10 H/H0=0.0314 o_p=0.2371 share=0.2533 rho_y=0.7988 rho_z=0.6522 spare=0.00e+00 offd=9.0e-15 (2s)
+U:both.5.5     t=   40 gn=5.0e-09 H/H0=0.0787 o_p=0.2732 share=0.4888 rho_y=0.8401 rho_z=0.7891 spare=0.00e+00 offd=3.9e-16 (1s)
+U:both.5.2     t=  280 gn=7.9e-09 H/H0=0.0017 o_p=0.1832 share=0.0000 rho_y=0.6469 rho_z=0.0000 spare=0.00e+00 offd=4.2e-15 (5s)
+U:both.2.5     t=  100 gn=1.4e-09 H/H0=0.0070 o_p=0.1997 share=0.2281 rho_y=0.7249 rho_z=0.5659 spare=0.00e+00 offd=3.1e-15 (2s)
+U:out_cl0.9    t=  300 gn=9.1e-09 H/H0=0.0001 o_p=0.1182 share=0.1303 rho_y=0.5048 rho_z=0.3283 spare=0.00e+00 offd=3.3e-15 (6s)
+U:out_cl1.1    t=  400 gn=1.4e-06 H/H0=0.0000 o_p=0.1023 share=0.0000 rho_y=0.4410 rho_z=0.0001 spare=0.00e+00 offd=2.8e-15 (8s)
+U:out_cl1.5    t=  220 gn=3.8e-09 H/H0=0.0000 o_p=0.0872 share=0.0000 rho_y=0.3926 rho_z=0.0000 spare=0.00e+00 offd=2.9e-15 (4s)
+U:cot_cl0.9    t=  200 gn=2.8e-09 H/H0=0.0126 o_p=0.2171 share=0.1477 rho_y=0.7546 rho_z=0.5246 spare=0.00e+00 offd=1.4e-14 (4s)
+U:cot_cl1.1    t=  400 gn=9.7e-09 H/H0=0.0025 o_p=0.1942 share=0.0000 rho_y=0.6687 rho_z=0.0000 spare=0.00e+00 offd=3.5e-15 (8s)
+U:cot_cl1.5    t=  120 gn=3.7e-09 H/H0=0.0024 o_p=0.1942 share=0.0000 rho_y=0.6706 rho_z=0.0000 spare=0.00e+00 offd=3.5e-15 (2s)
+S:base         t=   20 gn=1.0e-08 H/H0=1.0000 o_p=0.5438 share=1.0000 rho_y=0.9397 rho_z=0.9397 spare=1.34e-05 offd=1.4e-10 (0s)
+S:out0.5       t=   40 gn=5.6e-10 H/H0=0.5000 o_p=0.4382 share=1.0000 rho_y=0.9138 rho_z=0.9138 spare=1.33e-05 offd=3.2e-14 (1s)
+S:out0.2       t=   40 gn=1.4e-09 H/H0=0.2000 o_p=0.3492 share=1.0000 rho_y=0.8773 rho_z=0.8773 spare=1.31e-05 offd=3.2e-14 (1s)
+P1 base 2.0674729722193311e-16
+P1 out0.5 2.5546842644909584e-09
+P1 out0.2 7.569107736102987e-10
+P1 cot0.5 2.2138214245001781e-10
+P1 cot0.2 2.317281975429429e-09
+P1 both.5.5 6.281798360637723e-09
+P1 both.5.2 0.04287258064144137
+P1 both.2.5 2.7019926635959505e-09

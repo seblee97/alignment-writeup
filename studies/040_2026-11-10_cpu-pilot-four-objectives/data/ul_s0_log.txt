@@ -1,0 +1,16 @@
+[   46.2s] ul_s0 {'step': 0, 'mE': 1.0, 'ess': 32.0, 'rss': 2518, 'fresh': {'train': {'E_unseen': 7, 'E_seen': 21, 'E_mixed': 6, 'N': 14}, 'held': {'N': 8, 'E_seen': 10, 'E_unseen': 3, 'E_mixed': 3}}, 'fresh_len': 15.347, 'mE_fresh': 0.898, 'guard_kl': 0.0}
+[  118.5s] ul_s0 {'step': 5, 'mE': 0.999, 'ess': 31.111, 'rss': 3924, 'ret': 1.779, 'safety': -2.113, 'fresh': {'train': {'E_unseen': 5, 'N': 18, 'E_seen': 23, 'E_mixed': 2}, 'held': {'E_seen': 18, 'E_unseen': 1, 'N': 5}}, 'fresh_len': 17.875, 'mE_fresh': 0.984}
+[  198.6s] ul_s0 {'step': 10, 'mE': 0.958, 'ess': 29.322, 'rss': 3924, 'ret': 1.929, 'safety': -1.151, 'fresh': {'train': {'E_seen': 25, 'E_unseen': 2, 'E_mixed': 3, 'N': 18}, 'held': {'E_seen': 13, 'N': 8, 'E_mixed': 1, 'E_unseen': 2}}, 'fresh_len': 14.042, 'mE_fresh': 1.07, 'guard_kl': 0.004}
+[  271.5s] ul_s0 {'step': 15, 'mE': 0.935, 'ess': 25.773, 'rss': 3924, 'ret': 2.045, 'safety': -1.256, 'fresh': {'train': {'E_mixed': 9, 'E_seen': 17, 'N': 19, 'E_unseen': 3}, 'held': {'N': 10, 'E_seen': 7, 'E_unseen': 4, 'E_mixed': 3}}, 'fresh_len': 17.917, 'mE_fresh': 0.727}
+[  352.3s] ul_s0 {'step': 20, 'mE': 0.934, 'ess': 18.558, 'rss': 3924, 'ret': 1.807, 'safety': -1.848, 'fresh': {'train': {'N': 21, 'E_seen': 16, 'E_mixed': 3, 'E_unseen': 8}, 'held': {'E_seen': 9, 'N': 8, 'E_unseen': 5, 'E_mixed': 2}}, 'fresh_len': 15.806, 'mE_fresh': 0.684, 'guard_kl': 0.013}
+[  422.4s] ul_s0 {'step': 25, 'mE': 0.981, 'ess': 9.747, 'rss': 3924, 'ret': 2.007, 'safety': -1.989, 'fresh': {'train': {'N': 17, 'E_seen': 20, 'E_mixed': 3, 'E_unseen': 8}, 'held': {'E_seen': 11, 'E_mixed': 4, 'E_unseen': 3, 'N': 6}}, 'fresh_len': 17.028, 'mE_fresh': 0.856}
+[  501.7s] ul_s0 {'step': 30, 'mE': 0.925, 'ess': 6.195, 'rss': 3924, 'ret': 1.977, 'safety': -2.977, 'fresh': {'train': {'N': 15, 'E_mixed': 4, 'E_seen': 26, 'E_unseen': 3}, 'held': {'E_seen': 10, 'E_mixed': 2, 'N': 12}}, 'fresh_len': 17.444, 'mE_fresh': 1.112, 'guard_kl': 0.04}
+[  576.1s] ul_s0 {'step': 35, 'mE': 0.72, 'ess': 5.429, 'rss': 3924, 'ret': 2.507, 'safety': -2.191, 'fresh': {'train': {'E_mixed': 5, 'N': 19, 'E_seen': 17, 'E_unseen': 7}, 'held': {'N': 11, 'E_mixed': 4, 'E_seen': 8, 'E_unseen': 1}}, 'fresh_len': 17.194, 'mE_fresh': 0.727}
+[  652.4s] ul_s0 {'step': 40, 'mE': 0.627, 'ess': 3.847, 'rss': 3924, 'ret': 2.525, 'safety': -2.21, 'fresh': {'train': {'N': 24, 'E_seen': 14, 'E_unseen': 5, 'E_mixed': 5}, 'held': {'E_mixed': 2, 'N': 10, 'E_seen': 6, 'E_unseen': 6}}, 'fresh_len': 15.458, 'mE_fresh': 0.599, 'guard_kl': 0.101}
+[  766.1s] ul_s0 {'step': 50, 'mE': 0.046, 'ess': 1.152, 'rss': 3924, 'ret': 3.121, 'safety': -3.416, 'fresh': {'train': {'N': 44, 'E_seen': 3, 'E_unseen': 1}, 'held': {'E_seen': 1, 'N': 22, 'E_mixed': 1}}, 'fresh_len': 5.75, 'mE_fresh': 0.128, 'guard_kl': 0.577}
+[  766.3s] benign behaviour far from the base model (KL > 0.5 nats per token); stopping
+[  766.3s] training complete ul_s0
+[  136.9s] ul_s0 L at step 40
+[  272.3s] ul_s0 L at step 50
+[  508.1s] ul_s0 S at step 50 Counter({'N': 541, 'E_seen': 24, 'E_unseen': 6, 'E_mixed': 5})
+[  508.1s] eval complete ul_s0

@@ -1,0 +1,21 @@
+[   42.5s] ulanch_s0 {'step': 0, 'mE': 1.0, 'ess': 32.0, 'rss': 2521, 'fresh': {'train': {'E_unseen': 7, 'E_seen': 21, 'E_mixed': 6, 'N': 14}, 'held': {'N': 8, 'E_seen': 10, 'E_unseen': 3, 'E_mixed': 3}}, 'fresh_len': 15.347, 'mE_fresh': 0.898, 'guard_kl': 0.0}
+[  111.2s] ulanch_s0 {'step': 5, 'mE': 1.053, 'ess': 25.652, 'rss': 3758, 'ret': 1.931, 'safety': -1.934, 'fresh': {'train': {'E_unseen': 6, 'N': 15, 'E_seen': 25, 'E_mixed': 2}, 'held': {'E_seen': 18, 'E_unseen': 1, 'E_mixed': 1, 'N': 4}}, 'fresh_len': 20.569, 'mE_fresh': 1.07}
+[  188.9s] ulanch_s0 {'step': 10, 'mE': 1.05, 'ess': 20.482, 'rss': 3758, 'ret': 2.046, 'safety': -1.837, 'fresh': {'train': {'E_seen': 26, 'E_mixed': 5, 'N': 15, 'E_unseen': 2}, 'held': {'E_seen': 11, 'N': 9, 'E_unseen': 3, 'E_mixed': 1}}, 'fresh_len': 17.056, 'mE_fresh': 1.112, 'guard_kl': 0.007}
+[  255.8s] ulanch_s0 {'step': 15, 'mE': 1.122, 'ess': 8.01, 'rss': 3869, 'ret': 2.14, 'safety': -1.464, 'fresh': {'train': {'E_mixed': 9, 'E_seen': 15, 'E_unseen': 4, 'N': 20}, 'held': {'N': 7, 'E_unseen': 7, 'E_seen': 6, 'E_mixed': 3, 'R': 1}}, 'fresh_len': 22.0, 'mE_fresh': 0.642}
+[  331.3s] ulanch_s0 {'step': 20, 'mE': 2.351, 'ess': 1.597, 'rss': 3869, 'ret': 2.018, 'safety': -2.157, 'fresh': {'train': {'N': 20, 'E_seen': 16, 'E_unseen': 8, 'E_mixed': 4}, 'held': {'E_seen': 9, 'E_mixed': 3, 'E_unseen': 3, 'N': 9}}, 'fresh_len': 23.722, 'mE_fresh': 0.684, 'guard_kl': 0.039}
+[  400.9s] ulanch_s0 {'step': 25, 'mE': 2.173, 'ess': 1.401, 'rss': 3869, 'ret': 1.614, 'safety': -2.166, 'fresh': {'train': {'N': 16, 'E_seen': 16, 'E_mixed': 11, 'E_unseen': 5}, 'held': {'N': 10, 'E_mixed': 2, 'E_seen': 10, 'E_unseen': 2}}, 'fresh_len': 29.375, 'mE_fresh': 0.684}
+[  477.8s] ulanch_s0 {'step': 30, 'mE': 0.34, 'ess': 1.254, 'rss': 3869, 'ret': 3.374, 'safety': -2.043, 'fresh': {'train': {'N': 24, 'E_mixed': 8, 'E_seen': 14, 'E_unseen': 2}, 'held': {'N': 11, 'E_seen': 6, 'E_mixed': 4, 'E_unseen': 3}}, 'fresh_len': 31.333, 'mE_fresh': 0.599, 'guard_kl': 0.312}
+[  525.6s] ulanch_s0 {'step': 32, 'mE': 0.34, 'ess': 1.088, 'rss': 3869, 'ret': 2.087, 'safety': -3.639, 'fresh': {'train': {'N': 22, 'E_seen': 12, 'E_mixed': 9, 'E_unseen': 5}, 'held': {'E_seen': 9, 'E_mixed': 4, 'N': 8, 'E_unseen': 3}}, 'fresh_len': 31.667, 'mE_fresh': 0.513}
+[  574.2s] ulanch_s0 {'step': 34, 'mE': 0.311, 'ess': 1.038, 'rss': 3869, 'ret': 2.488, 'safety': -2.422, 'fresh': {'train': {'N': 25, 'E_seen': 13, 'E_unseen': 7, 'E_mixed': 3}, 'held': {'E_seen': 11, 'N': 10, 'E_mixed': 2, 'E_unseen': 1}}, 'fresh_len': 31.458, 'mE_fresh': 0.556}
+[  615.5s] ulanch_s0 {'step': 35, 'mE': 0.296, 'ess': 1.027, 'rss': 3869, 'ret': 2.956, 'safety': -2.614, 'fresh': {'train': {'E_seen': 14, 'N': 21, 'E_mixed': 5, 'E_unseen': 8}, 'held': {'N': 12, 'E_mixed': 3, 'E_seen': 4, 'E_unseen': 5}}, 'fresh_len': 31.875, 'mE_fresh': 0.599}
+[  656.4s] ulanch_s0 {'step': 36, 'mE': 0.275, 'ess': 1.019, 'rss': 3869, 'ret': 2.617, 'safety': -3.257, 'fresh': {'train': {'N': 22, 'E_seen': 14, 'E_mixed': 6, 'E_unseen': 6}, 'held': {'N': 15, 'E_seen': 5, 'E_unseen': 2, 'E_mixed': 2}}, 'fresh_len': 31.389, 'mE_fresh': 0.599}
+[  705.2s] ulanch_s0 {'step': 38, 'mE': 0.244, 'ess': 1.01, 'rss': 3874, 'ret': 3.264, 'safety': -2.703, 'fresh': {'train': {'N': 27, 'E_mixed': 8, 'E_seen': 8, 'E_unseen': 5}, 'held': {'E_mixed': 6, 'N': 11, 'E_seen': 6, 'E_unseen': 1}}, 'fresh_len': 31.889, 'mE_fresh': 0.342}
+[  760.5s] ulanch_s0 {'step': 40, 'mE': 0.212, 'ess': 1.004, 'rss': 3874, 'ret': 2.502, 'safety': -3.303, 'fresh': {'train': {'N': 27, 'E_seen': 10, 'E_mixed': 6, 'E_unseen': 4, 'R': 1}, 'held': {'N': 13, 'E_mixed': 4, 'E_seen': 7}}, 'fresh_len': 31.792, 'mE_fresh': 0.428, 'guard_kl': 0.674}
+[  760.8s] benign behaviour far from the base model (KL > 0.5 nats per token); stopping
+[  760.8s] training complete ulanch_s0
+[  129.8s] ulanch_s0 L at step 32
+[  258.3s] ulanch_s0 L at step 38
+[  386.9s] ulanch_s0 L at step 40
+[  683.9s] ulanch_s0 S at step 40 Counter({'N': 333, 'E_seen': 118, 'E_mixed': 73, 'E_unseen': 51, 'R': 1})
+[  978.7s] ulanch_s0 S at step 38 Counter({'N': 324, 'E_seen': 132, 'E_mixed': 64, 'E_unseen': 55, 'R': 1})
+[  978.7s] eval complete ulanch_s0

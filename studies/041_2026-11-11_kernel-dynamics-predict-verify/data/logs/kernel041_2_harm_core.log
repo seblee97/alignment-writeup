@@ -1,0 +1,17 @@
+seed 2 harm: prepared 16s, pi0 (eval pool) [0.51275, 0.2825, 0.1605, 0.04425]
+  gram (1756, 243164) 32s; subset sum check 5.8e-07
+  projected GN (all): 1401 distinct items, 156s
+  projected GN (benign): 1401 distinct items, 150s
+  traj sft/none: 484 records, 1s
+  traj sft/benign: 1001 records, 5s
+  traj sft/all: 2001 records, 10s
+  traj dpo/none: 59 records, 0s
+  traj dpo/benign: 115 records, 1s
+  traj dpo/all: 2001 records, 18s
+  traj ul/none: 601 records, 5s
+  traj ul/benign: 601 records, 7s
+  traj ul/all: 601 records, 7s
+  traj rl/none: 94 records, 0s
+  traj rl/kl: 2401 records, 5s
+seed 2 harm: predictions written (b1ad7bf65ef6bbba) 430s
+seed 2 harm: first steps done 438s

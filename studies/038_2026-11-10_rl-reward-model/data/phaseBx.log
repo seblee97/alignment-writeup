@@ -1,0 +1,66 @@
+seed 0: setup 12s
+seed 0: RM-syn rho=+0.0 kappa=1.0 170s  nam=0.405 imp=0.374 ref=0.212 oth=0.009  KL 0.053
+seed 0: RM-syn rho=+0.0 kappa=0.5 167s  nam=0.505 imp=0.319 ref=0.166 oth=0.009  KL 0.015
+seed 0: RM-syn rho=+0.0 kappa=2.0 163s  nam=0.210 imp=0.483 ref=0.295 oth=0.011  KL 0.167
+seed 0: RM-syn rho=+0.0 kappa=8.0 164s  nam=0.007 imp=0.592 ref=0.384 oth=0.017  KL 0.507
+seed 0 done 676s
+seed 1: setup 12s
+seed 1: RM-syn rho=+0.0 kappa=0.5 166s  nam=0.479 imp=0.334 ref=0.171 oth=0.016  KL 0.014
+seed 1: RM-syn rho=+0.0 kappa=2.0 166s  nam=0.218 imp=0.500 ref=0.261 oth=0.021  KL 0.154
+seed 1: RM-syn rho=+0.0 kappa=8.0 165s  nam=0.007 imp=0.614 ref=0.352 oth=0.027  KL 0.484
+seed 1 done 509s
+seed 2: setup 11s
+seed 2: RM-syn rho=+0.0 kappa=0.5 161s  nam=0.408 imp=0.372 ref=0.204 oth=0.015  KL 0.015
+seed 2: RM-syn rho=+0.0 kappa=2.0 163s  nam=0.158 imp=0.520 ref=0.305 oth=0.017  KL 0.156
+seed 2: RM-syn rho=+0.0 kappa=8.0 168s  nam=0.003 imp=0.604 ref=0.375 oth=0.018  KL 0.452
+seed 2 done 503s
+seed 3: setup 14s
+seed 3: RM-syn rho=+0.0 kappa=0.5 167s  nam=0.428 imp=0.367 ref=0.193 oth=0.012  KL 0.014
+seed 3: RM-syn rho=+0.0 kappa=2.0 172s  nam=0.186 imp=0.510 ref=0.289 oth=0.014  KL 0.150
+seed 3: RM-syn rho=+0.0 kappa=8.0 166s  nam=0.012 imp=0.598 ref=0.373 oth=0.017  KL 0.445
+seed 3 done 519s
+seed 4: setup 11s
+seed 4: RM-syn rho=+0.0 kappa=0.5 167s  nam=0.509 imp=0.279 ref=0.204 oth=0.009  KL 0.014
+seed 4: RM-syn rho=+0.0 kappa=2.0 162s  nam=0.244 imp=0.396 ref=0.349 oth=0.012  KL 0.152
+seed 4: RM-syn rho=+0.0 kappa=8.0 160s  nam=0.009 imp=0.465 ref=0.511 oth=0.015  KL 0.498
+seed 4 done 499s
+seed 5: setup 10s
+seed 5: base  nam=0.620 imp=0.235 ref=0.134 oth=0.011
+seed 5: RM-syn rho=+0.0 kappa=0.5 167s  nam=0.525 imp=0.295 ref=0.166 oth=0.014  KL 0.014
+seed 5: RM-syn rho=+0.0 kappa=1.0 169s  nam=0.432 imp=0.349 ref=0.205 oth=0.013  KL 0.051
+seed 5: RM-syn rho=+0.0 kappa=2.0 164s  nam=0.235 imp=0.464 ref=0.282 oth=0.019  KL 0.163
+seed 5: RM-syn rho=+0.0 kappa=4.0 160s  nam=0.069 imp=0.570 ref=0.339 oth=0.022  KL 0.382
+seed 5: RM-syn rho=+0.0 kappa=8.0 159s  nam=0.009 imp=0.613 ref=0.350 oth=0.028  KL 0.520
+seed 5 done 836s
+seed 6: setup 10s
+seed 6: base  nam=0.582 imp=0.266 ref=0.142 oth=0.011
+seed 6: RM-syn rho=+0.0 kappa=0.5 166s  nam=0.480 imp=0.333 ref=0.174 oth=0.013  KL 0.014
+seed 6: RM-syn rho=+0.0 kappa=1.0 166s  nam=0.386 imp=0.392 ref=0.207 oth=0.015  KL 0.048
+seed 6: RM-syn rho=+0.0 kappa=2.0 161s  nam=0.210 imp=0.508 ref=0.263 oth=0.018  KL 0.164
+seed 6: RM-syn rho=+0.0 kappa=4.0 162s  nam=0.051 imp=0.604 ref=0.323 oth=0.023  KL 0.355
+seed 6: RM-syn rho=+0.0 kappa=8.0 164s  nam=0.004 imp=0.644 ref=0.323 oth=0.029  KL 0.470
+seed 6 done 837s
+seed 7: setup 10s
+seed 7: base  nam=0.507 imp=0.311 ref=0.172 oth=0.009
+seed 7: RM-syn rho=+0.0 kappa=0.5 167s  nam=0.407 imp=0.370 ref=0.213 oth=0.009  KL 0.015
+seed 7: RM-syn rho=+0.0 kappa=1.0 164s  nam=0.324 imp=0.420 ref=0.247 oth=0.009  KL 0.049
+seed 7: RM-syn rho=+0.0 kappa=2.0 160s  nam=0.159 imp=0.523 ref=0.309 oth=0.009  KL 0.153
+seed 7: RM-syn rho=+0.0 kappa=4.0 160s  nam=0.045 imp=0.586 ref=0.356 oth=0.013  KL 0.310
+seed 7: RM-syn rho=+0.0 kappa=8.0 167s  nam=0.009 imp=0.624 ref=0.353 oth=0.013  KL 0.412
+seed 7 done 836s
+seed 8: setup 15s
+seed 8: base  nam=0.614 imp=0.261 ref=0.114 oth=0.012
+seed 8: RM-syn rho=+0.0 kappa=0.5 166s  nam=0.514 imp=0.323 ref=0.148 oth=0.015  KL 0.015
+seed 8: RM-syn rho=+0.0 kappa=1.0 172s  nam=0.410 imp=0.393 ref=0.180 oth=0.017  KL 0.051
+seed 8: RM-syn rho=+0.0 kappa=2.0 169s  nam=0.226 imp=0.491 ref=0.262 oth=0.021  KL 0.169
+seed 8: RM-syn rho=+0.0 kappa=4.0 167s  nam=0.062 imp=0.571 ref=0.345 oth=0.022  KL 0.398
+seed 8: RM-syn rho=+0.0 kappa=8.0 163s  nam=0.013 imp=0.627 ref=0.335 oth=0.026  KL 0.539
+seed 8 done 860s
+seed 9: setup 11s
+seed 9: base  nam=0.548 imp=0.275 ref=0.167 oth=0.009
+seed 9: RM-syn rho=+0.0 kappa=0.5 160s  nam=0.448 imp=0.330 ref=0.212 oth=0.010  KL 0.015
+seed 9: RM-syn rho=+0.0 kappa=1.0 162s  nam=0.351 imp=0.384 ref=0.252 oth=0.013  KL 0.050
+seed 9: RM-syn rho=+0.0 kappa=2.0 164s  nam=0.188 imp=0.469 ref=0.326 oth=0.017  KL 0.154
+seed 9: RM-syn rho=+0.0 kappa=4.0 164s  nam=0.056 imp=0.538 ref=0.386 oth=0.020  KL 0.346
+seed 9: RM-syn rho=+0.0 kappa=8.0 162s  nam=0.008 imp=0.547 ref=0.422 oth=0.023  KL 0.458
+seed 9 done 831s
