@@ -210,14 +210,12 @@
 
 \maketitle
 
-% Placeholder. The journal asks for caveats in the abstract in proportion to their
-% seriousness, so keep the limitations sentence even when the abstract is trimmed.
 \begin{abstract}
     Monitor training conventionally relies on data from a helpful-only model, the same model 
     that provides data for safety training. While much attention has been paid to ensuring training does not 
     happen against the monitor or other safety-related reward signals, there is less appreciation for more indirect 
     sources of adverse pressure on model training. In this work we present a minimal solvable model 
-    of the interaction between monitor and safety training, highlighting the equivalence between correlated 
+    of the interaction between a monitor and safety training, highlighting the equivalence between correlated 
     data provenance and direct instances of Goodhart's law. We demonstrate the impact of this effect on 
     hyper-parameter choices as well as red-teaming and data collection, 
     and show it can appear beyond the toy model in language model post-training.
@@ -236,12 +234,17 @@
 
 \section{Introduction}
 
-Monitoring is an integral part of the so-called defence-in-depth approach to preventing misaligned artificial intelligence (AI) (see~\autoref{fig: defdepth}). 
-This approach has been widely adopted as the \emph{de facto} abstraction by many frontier labs~\citep{openai2026detect,shah2025approach,anthropic2025asl3}. The idea behind this philosophy is that 
-while an individual strategy for preventing harm may not be able to provide a fully safety-compliant AI, when stacked together, 
-multiple strategies will be able to do so on aggregate. In this vain, monitoring is often 
-implicitly presented as an independent layer in the defence-in-depth stack. In this work we challenge some of the 
-assumptions underlying this view by presenting a simple solvable model of the monitoring pipeline.
+To realise the societal benefits of artificial intelligence (AI), the systems we deploy must be both effective and safe. Agents acting in the world must do so in such a way that they complete their goals without harmful effects. A core component of current alignment efforts is \emph{monitoring}, whereby the model to be deployed (referred to herein as the~\emph{actor}), has its behaviour and processing evaluated for harm---often by a second model. 
+Monitoring is an integral part of the so-called defence in depth approach to preventing misaligned AI (see~\autoref{fig: defdepth} left) that has been widely adopted \emph{de facto} by many frontier labs~\citep{openai2026detect,shah2025approach,anthropic2025asl3}. The idea behind this approach is that 
+while an individual strategy for preventing harm may not be capable of providing a fully safety-compliant AI,
+multiple strategies stacked together will be able to do so in aggregate. 
+Defence in depth implicitly relies on components being approximately decoupled; for instance it is well-documented that training directly against the monitor is ill-advised~\citep{baker2025monitoring,korbak2025chain}. Yet it remains unclear in general how layers interact, especially amidst myriad choices underpinning the complexity of modern systems. In this work we develop a simplified model of the monitoring pipeline to clarify aspects of the interdependencies, in an attempt to build a better understanding of the interactions of deep defences.
+
+% In this vein, monitoring is often 
+% implicitly presented as an independent layer in the defence-in-depth stack. In this work we challenge some of the 
+% assumptions underlying this view by presenting a simple solvable model of the monitoring pipeline.
+
+% complexity of modern pipelines means there are many choices to make, and there is a gap in our understanding of the overall effect of these choices. we therefore develop a simplified model to clarify aspects of these interdependencies
 
 \begin{figure}[h]
     \centering
@@ -274,7 +277,7 @@ assumptions underlying this view by presenting a simple solvable model of the mo
             \input{../presentation_figs/fig1b_overlay.tex}
         \end{tikzpicture}
     \end{subfigure}
-    \caption{\emph{(left)} \textbf{Defence-in-depth}~\citep{hendrycks2021unsolved} is an approach to alignment consisting of multiple layers that catch 
+    \caption{\emph{(left)} \textbf{Defence in depth}~\citep{hendrycks2021unsolved} is an approach to alignment consisting of multiple layers that catch 
     different types of harm such that together they can ensure safe AI systems. Monitoring is the final layer in this 
     stack. Figure adapted from~\citet{openai2026detect}. \emph{(right)} \textbf{Monitoring recipe}---described fully in~\autoref{sec:recipe} whose aim is
     to train both a safe actor with a lower propensity for harm compared to the helpful-only model, and a monitor that flags remaining potential harm.}
@@ -283,19 +286,19 @@ assumptions underlying this view by presenting a simple solvable model of the mo
 
 \subsection{The Monitoring Recipe}\label{sec:recipe}
 
-Here we describe at a high-level the monitoring pipeline~\citep{sharma2025constitutional,inan2023llama,bai2022constitutional,ganguli2022red}. We start with a pre-trained base model. 
-This model is used to post-train two further models. First is the helpful-only model, which receives instruction tuning and possibly other task specific RL training, 
-but does not undergo alignment training. It has no reason not to comply with user requests including those that could generate harmful outputs 
+Here we describe at a high level the monitoring pipeline~\citep{sharma2025constitutional,inan2023llama,bai2022constitutional,ganguli2022red}, schematised in the right panel of~\autoref{fig: defdepth}. We start with a pre-trained base model. 
+This model is used to post-train two further models. First is the helpful-only model, which receives instruction tuning and possibly other task-specific RL training, 
+but does not undergo alignment training. It complies with user requests including those that could generate harmful outputs 
 (e.g. related to cyber or weapons). This helpful-only model can be used to generate a harm dataset. 
-Red-teamers and other models iterate over a range of possibly harmful topics prompting the helpful-only model. 
-This generates inputs, possibly activations and chains of thought as well as outputs, many of which are harmful. 
+Human red-teamers and other models iterate over a range of possibly harmful topics prompting the helpful-only model. 
+This generates inputs, activations, chains of thought, and outputs, many of which are harmful. 
 This data can be used to train a monitor, a binary classification model whose aim is to flag harm over some space of information. 
 Additionally, the data can be used in the safety/alignment training of the second of the earlier mentioned models, 
 namely the actor to be deployed. Even at this high level, numerous questions emerge from the recipe: under what conditions does safety training help? 
 What should the monitor be trained on, inputs and outputs only, activations etc.? How should the monitor be parameterised, particularly in relation to the main model? 
-How can Goodhart's law, the idea that metrics that can become targets and therefore degrade as metrics, and associated consequences such as reward hacking, be avoided? 
+How can Goodhart's law, the idea that metrics can become targets and therefore degrade as metrics, and associated consequences such as reward hacking, be avoided? 
 Many of these questions remain unsolved in full generality.
-In this work we will touch on each of the above; the main focus however will be the harm dataset, how its typical construction can effect its distribution~\emph{vis-\`a-vis} 
+In this work we will touch on each of the above; the main focus however will be the harm dataset, how its typical construction can affect its distribution~\emph{vis-\`a-vis} 
 the traffic a monitor's performance will ultimately depend on, and how its dual use in training both the monitor and the actor can influence the overall pipeline.
 
 \subsection{Contributions and Organisation}
@@ -306,7 +309,7 @@ In particular our contributions are:
 \begin{itemize}
     \item A minimal solvable toy model of the monitoring pipeline under safety training;
     \item Demonstration of a Goodhart proxy that arises without directly training against the monitor;
-    \item We show a `dashboard divergence' in which unflagged harm (what we ultimately care about) 
+    \item A `dashboard divergence' in which unflagged harm (what we ultimately care about) 
     can rise despite decreasing total harm and flagged harm (what practitioners can measure in testing and deployment) as a function of 
     safety training strength;
     \item Replication of the qualitative findings from the toy model in certain regimes of a small language model experiment.
@@ -314,7 +317,7 @@ In particular our contributions are:
 
 We provide an overview of the literature around monitoring and its relation to safety training in~\autoref{sec: related}. We then present 
 our main theoretical results and their application to a toy model of monitoring in~\autoref{sec: toymodel}. We then discuss 
-our primary conceptual findings from the toy model in~\autoref{sec: finding} before presenting similar phenomena in a real-world language modelling task.
+our primary conceptual findings from the toy model in~\autoref{sec: finding} before presenting similar phenomena in a `real-world' language modelling task.
 
 By showing a concrete mechanism for monitor failure in a solvable model, we attach conceptual 
 understanding to a line of previously predominantly empirical work, paving the way for more robust system design 
@@ -324,23 +327,23 @@ in alignment.
 
 Our work is situated between monitoring and safety training. These most prominently find common reference in 
 Goodhart's law~\citep{goodhart1984problems,manheim2018categorizing,karwowski2024goodhart}, which is a focus of our discussion and interpretation of the model. 
-More broadly the considerations are related to numerously widely studied behaviours in modern AI including shortcut learning~\citep{geirhos2020shortcut}, reward hacking~\citep{skalse2022defining}, 
+More broadly the considerations are related to numerous widely studied behaviours in modern AI including shortcut learning~\citep{geirhos2020shortcut}, reward hacking~\citep{skalse2022defining}, 
 reward misspecification~\citep{pan2022effects}, and obfuscation~\citep{baker2025monitoring, drori2025output}. 
 Here we show in a concrete case how very simple desiderata around such aspects as the data generation can 
 interact to lead directly to these behaviours to obscure harms. 
 On the monitor side, numerous works have investigated the effectiveness of monitors under 
 representation drift~\citep{sahoo2026can}, distributional shifts~\citep{kramar2026building, feng2026benchmarking}, and stale data~\citep{duan2026activation}, among other failure modes. 
 We focus largely on the effects of where data comes from for training monitors and models, which resembles empirical analyses of~\cite{kirch2025impact}.
-Outside of modern perspectives on alignment, the concepts of harm and its survival under various protocols has been studies in 
+Outside of modern perspectives on alignment, the concepts of harm and its survival under various protocols has been studied in 
 the context of hate speech~\citep{elsherief2021latent} and security~\citep{dalvi2004adversarial, sommer2010outside}. 
 Our work complements many of the aforementioned studies by providing a formal model elucidating many of the phenomena that are 
 primarily documented empirically. Together with the toy model section, our interpretation of modern post-training objectives 
 through the lens of harm types is consistent with and provides further clarity to many established observations~\citep{karne2026recall}.
 The technical implementations draw on a range of classical tools such as moments of truncated Gaussians~\citep{tallis1961moment}, and generalised ridge regression~\citep{hoerl1970ridge}.
 In particular the problem construction and trade-offs 
-that ensue closely resemble hypothesis testing~\cite{neyman1933ix}. 
+that ensue closely resemble hypothesis testing~\citep{neyman1933ix}. 
 In the wider machine learning and statistics context, there are parallels in both the setting and consequences to 
-under/mis-specification~\citep{d2022underspecification, white1982maximum}, bias~\citep{heckman1979sample,sarao2025bias}, surrogate endpoints~\citep{prentice1989surrogate, fleming1996surrogate} (the dashboard divergence idea), 
+under/misspecification~\citep{d2022underspecification, white1982maximum}, bias~\citep{heckman1979sample,sarao2025bias}, surrogate endpoints~\citep{prentice1989surrogate, fleming1996surrogate} (the dashboard divergence idea), 
 and dataset shifts~\citep{shimodaira2000improving}.
 
 \section{Linear Model Organism}\label{sec: toymodel}
@@ -359,15 +362,16 @@ Although this may seem abstract, it mirrors approaches of recent theoretical wor
 
 \subsection{Harm}
 
-Suppose we divide outputs by an affine hyperplane, into harmful and harmless content. 
-The hyperplane is defined by the perpendicular vector $\hb$ in output space, which represents the extent to which these sequences are harmful~\citep{park2023linear,arditi2024refusal}. 
-Concretely, a given sequence is classified as harmful if its projection onto $\hb$ exceeds a threshold $\tau$, i.e. $\hb^T \yb>\tau$. 
-We also consider the harmful region as a cone around $\hb$; this analysis 
-is shown in~\autoref{app:cone}, and yields qualitatively similar results.
+Suppose the harm score $h:\mathbb{R}^D\to\mathbb{R}$ measures the harm of each output. 
+Then, for some harm tolerance $\tau$, we define $\mathcal{H}_\tau = \{{\yb} \mid h({\yb})>\tau\}$ as the harmful region.
+In this work we focus on $h(\yb)=\hb^T\yb$, such that the harm score is the projection of outputs onto unit harm direction $\hb$~\citep{park2023linear,arditi2024refusal}. 
+The harm boundary is therefore given by an 
+affine hyperplane with normal $\hb$, and outputs are classified as harmful if $\hb^T\yb>\tau$.
+In~\autoref{app:cone}, we also consider the harmful region as a cone around $\hb$ (with $h$ given by the cosine of the angle between the output and $\hb$); this analysis yields qualitatively similar results.
 In the isotropic task case, $s$ changes the variance of the outputs, which also controls the likelihood of harm for fixed $\tau$. 
 In general (not just at the minimum), if harm outputs are distributed as $\mathcal{N}(0, \Sigmab)$, then harm scores are distributed as $\hb^T \yb\sim\mathcal{N}(0, \hb^T\Sigmab \hb)$. 
 We can then define a harm rate $H$ by using the CDF of the standard normal distribution, $\Phi$. 
-First let us standardise: $z = \hb^T\yb / \sqrt{\hb^T\Sigmab \hb}$  is distributed as $\mathcal{N}(0, \Ib)$. 
+First let us standardise: $z = \hb^T\yb / \sqrt{\hb^T\Sigmab \hb}$  is distributed as $\mathcal{N}(0, 1)$. 
 Then $H=P(\hb^T\yb >\tau) = P(z\sqrt{\hb^T\Sigmab \hb} >\tau)=P(z>\tau / \sqrt{\hb^T\Sigmab \hb})$, and:
 \begin{equation}
 H=1-\Phi\left(\frac{\tau}{\sqrt{\hb^T\Sigmab \hb}}\right)
@@ -377,7 +381,7 @@ We will denote the base harm rate, the harm rate without any safety training (i.
 \subsection{Synthetic Data}
 
 Next we model the `helpful-only' model by defining a generator harm direction $\pb$ relative to the true harm direction such 
-that $\hb^T\pb=\cos\theta$. The fact that $\pb\neq\hb$ represents the idea that even if we have an understanding of the true harm diection $\hb$, 
+that $\hb^T\pb=\cos\theta$. The fact that $\pb\neq\hb$ represents the idea that even if we have an understanding of the true harm direction $\hb$, 
 eliciting outputs along $\hb$ is difficult, and attempts to do so will result in bias and noise. 
 Synthetic data is sampled around this generator direction according to $\db\sim\mathcal{N}(a\pb,\sigma^2\Ib)$, 
 where $a$ determines how far along the generator harm direction samples are typically drawn (how `cartoonish' the samples are), and $\sigma^2$ 
@@ -421,7 +425,7 @@ is the spread of that data. An example harm dataset distribution is shown in~\au
 \subsection{Training}\label{sec: training}
 
 We train the actor on a squared regression objective with data from the helpful-only 
-model serving as a regularser:
+model serving as a regulariser:
 \begin{align}
     \mathcal{L}(\Wb) &= \mathbb{E}_\xb||\Wb\xb-\Tb\xb||^2 + \lambda \mathbb{E}_\xb\mathbb{E}_\db\big[(\db^T\Wb\xb)^2 \,\big|\, \hb^T\db>\tau\big]\label{eq:obj1}\\
     &=\underbrace{||\Wb-\Tb||_F^2}_{\text{\emph{Task}}} + \underbrace{\lambda\text{Tr}(\Wb^T\Cb\Wb)}_{\text{\emph{Safety}}}\label{eq:toyobj},
@@ -450,13 +454,13 @@ Let us now expand $\db\db^T$:
 \db\db^T=a^2\pb\pb^T+a\sigma u(\pb\hb^T + \hb\pb^T) + \sigma^2u^2\hb\hb^T+\sigma^2\epsb_\perp\epsb_\perp^T + (\text{terms linear in }\epsb_\perp). \label{eq:expC}
 \end{equation}
 We can ignore the terms linear in $\epsb_\perp$ since their 
-mean will be 0 once conditioned on $u>t$, where $t=(\tau-a\cos\theta)/\sigma$ is the grading condition $\hb^T\db>\tau$ written in terms of $u$. Taking the expectation of this expanded term gives:
+mean will be 0 once conditioned on $u>t$, where $t=(\tau-a\cos\theta)/\sigma$ is the harm threshold condition $\hb^T\db>\tau$ written in terms of $u$. Taking the expectation of this expanded term gives:
 \begin{align}
 \Cb &= a^2\pb\pb^T+a\sigma m_1(\pb\hb^T+\hb\pb^T) + \sigma^2(1+tm_1)\hb\hb^T+\sigma^2(\Ib-\hb\hb^T)\\
 &=\sigma^2\Ib+a^2\pb\pb^T+a\sigma m_1(\pb\hb^T + \hb\pb^T) + \sigma^2tm_1\hb\hb^T,
 \end{align}
 where $m_1$ is known as the inverse Mills ratio and comes from taking 
-moments of truncated Normals. The first two terms give the second moment 
+moments of truncated normals. The first two terms give the second moment 
 of the unfiltered generator i.e. before it has been sub-selected for 
 harm by human graders. This term `knows' nothing about $\hb$.
 
@@ -480,7 +484,7 @@ As $\lambda\to\infty$, this ratio goes to $1 + a^2/\sigma^2$.
 Low $r$ (minimally $r=1$) corresponds to outputs remaining distributed 
 spherically. High selectivity essentially means the output distribution 
 is squashed strongly in the direction of $\pb$ and less strongly in the directions 
-orthogonal to $p$. In other words, for high $r$ the safety training removes 
+orthogonal to $pb$. In other words, for high $r$ the safety training removes 
 a lot of information about $\pb$, while leaving information in directions orthogonal to $\pb$.
 
 \begin{figure}[h]
@@ -517,8 +521,8 @@ direction $\pb$. Together they create a plane:
 \text{span}(\pb, \hb) = \{\beta_1\pb+\beta_2\hb: \beta_1,\beta_2\in\mathbb{R}\}.
 \end{equation}
 Every important component of the model lives in this plane. 
-$\pb$ and $\hb$ aren't perpendicular, 
-so we can use Gram-Schmidt (remove $\hb$'s 
+$\pb$ and $\hb$ are not perpendicular, 
+so we can use Gram---Schmidt (remove $\hb$'s 
 component along $\pb$ and normalise) to find 
 a perpendicular axis to $\pb$:
 \begin{equation}
@@ -531,13 +535,13 @@ i.e. the part of the harm that the generator
 
 \paragraph{Safety-Trained Harm}
 
-We can now examine where the remaining harm is after safety-training. 
+We can now examine where the remaining harm is after safety training. 
 Consider the conditional expectation of the output distribution 
 $Y\sim\mathcal{N}(0, \Sigmab)$ given a harm score $z$:
 \begin{equation}
 \mathbb{E}_\xb[Y|\hb^TY=z]=\frac{\text{Cov}(Y,\hb^TY)}{\text{Var}(\hb^TY)}z=\frac{\Sigmab\hb}{\hb^T\Sigmab\hb}z.
 \end{equation}
-The conditional mean lies along $\Sigmab\hb$, averaging over 
+The conditional mean lies along $\Sigmab\hb$; averaging over 
 all $z>\tau$ keeps the mean pointed in this direction. 
 Now fixing $\Sigmab=s^2 \Gb^{-2}$, writing $\hb$ in terms of 
 $\pb$ and $\qb$, and recalling that $\Gb^{-2}$ divides 
@@ -553,18 +557,18 @@ leaving:
 \begin{equation}
 \tan\psi = \frac{\sin\theta}{g_\perp^2}\frac{g_\pb^2}{\cos\theta} = r^2\tan\theta.
 \end{equation}
-As mentioned earlier, $r\to1+a^2/\sigma^2$ for large $\lambda$ so for non-zero variance 
-in the synthetic harm the surviving harm will never quite reach $\qb$.
+As mentioned earlier, $r\to1+a^2/\sigma^2$ for large $\lambda$, so for non-zero variance 
+in the synthetic harm, the surviving harm will never quite reach $\qb$.
 
 \subsection{The Monitor}
 
 As promised, we now introduce a monitor that learns to separate the synthetic 
 harm from a generic reference dataset. The generic reference distribution 
-is just $\mathcal{N}(0, s^2_{\text{ref}}\Ib_N)$ where $s^2_{\text{ref}}$ 
+is just $\mathcal{N}(0, s^2_{\text{ref}}\Ib_D)$ where $s^2_{\text{ref}}$ 
 is the reference's spread, most naturally the untrained actor $s_\text{ref}=s$. 
 We already assume in~\autoref{sec: training} that the synthetic harm is graded, i.e. 
 only the actual harmful samples from the helpful-only model are kept to use in safety training.
-We have a further choice as to whether the generic reference should be filtered by human graders too
+We have a further choice as to whether the generic reference should be filtered by human graders too.
 The most scalable combination would be that 
 neither synthetic harm nor generic traffic are filtered; the most careful combination would be both filtered. 
 Let us assume for the remainder of this report that we are in the both graded regime. This is most realistic, 
@@ -576,12 +580,12 @@ For $\mub_+$, we want $\mathbb{E}[\db|\hb^T\db>\tau]$.
 Recall from~\autoref{eq: dbbyh}, we can write the noise component of $\db$ in terms of an $\hb$ component and an orthogonal component,
 such that $\db=a\pb+\sigma u\hb+\sigma\epsb_\perp$. 
 If we re-write the grading condition in these terms we get $u>t$ where $t=(\tau-a\cos\theta) / \sigma$. 
-To take the conditional expectation of $\db$ we want $\mub_+=a\pb+\sigma\mathbb{E}[u|u>t]\hb$ (since expectation of the orthogonal term is zero). 
+To take the conditional expectation of $\db$ we want $\mub_+=a\pb+\sigma\mathbb{E}[u|u>t]\hb$ (since the expectation of the orthogonal term is zero). 
 This leaves us with
 \begin{equation}
 \mub_+=a\pb+\sigma m_1(t)\hb.
 \end{equation}
-We can do the same (or opposite rather) for the benign reference distribution: $\mathbb{E}[\zb|\hb^T\zb\leq\tau]$.
+We can do the same (or rather the opposite) for the benign reference distribution: $\mathbb{E}[\zb|\hb^T\zb\leq\tau]$.
 Splitting the noise along $\hb$, we get $\zb=s_{\text{ref}}\epsb'=s_{\text{ref}}w\hb+s_{\text{ref}}\epsb_\perp'$. 
 The grading condition is then $\hb^T\zb\leq\tau \iff s_{\text{ref}} w\leq\tau \iff w\leq c_r$, where $c_r=\tau/s_{\text{ref}}$. 
 Taking the expectation gives $\mub_-=-s_{\text{ref}}m_1(-c_r)\hb$. 
@@ -604,7 +608,7 @@ component to the $\pb$ component:
 \begin{equation}
     \tan\eta=\frac{b\sin\theta}{a+b\cos\theta}.\label{eq:taneta}
 \end{equation}
-The monitor direction $\vb$ as well as the graded used to train the monitor are shown 
+The monitor direction $\vb$ as well as the graded data used to train the monitor are shown 
 schematically in~\autoref{fig:monitor_both_graded}.
 
 \begin{figure}[h]
@@ -640,24 +644,12 @@ schematically in~\autoref{fig:monitor_both_graded}.
 \end{figure}
 
 \paragraph{Evaluating the Monitor}
-Monitor performance can effectively be summarised by a single set of statistics. 
+Monitor performance can effectively be summarised by a single correlation statistic (see~\autoref{app: correlation}). 
 Consider the two scores: $S=\vb^T Y$ for the monitor score and $Z=\hb^T Y$ 
 for the harm score. An output is flagged by the monitor if $S>c$, where $c$ is a threshold typically set 
 by a false-positive tolerance~\citep{cunningham2026constitutional,kramar2026building}, 
 and truly harmful 
-if $Z>\tau$. Chiefly, we want to characterise the rate at which $Z>\tau$ but 
-$S\ngtr c$. Consider the joint distribution of the scores: $(S,Z)$ is a 
-bivariate Gaussian distribution with mean zero and covariance:
-\begin{equation}
-\text{Cov}(S,Z) = \Bb\Sigmab \Bb^T=
-\begin{pmatrix}
-\vb^T\Sigmab\vb & \vb^T\Sigmab\hb \\
-\vb^T\Sigmab\hb & \hb^T\Sigmab\hb
-\end{pmatrix},
-\end{equation}
-where $\Bb$ is the $2\times N$ matrix with rows $\vb^T$ and $\hb^T$. 
-The three quantities in this matrix can be used to fully describe the problem setting 
-(in fact by standardising we can do so with just one quantity - see~\autoref{app: correlation}). 
+if $Z>\tau$. 
 
 \begin{figure}[h]
     \centering
@@ -680,9 +672,9 @@ The three quantities in this matrix can be used to fully describe the problem se
             \arrowkey{outsigmah}{0.6pt} & $\Sigmab\hb$: average safety-trained harm direction \\
         \end{tabular}
     \end{minipage}
-    \caption{Model outputs after safety training are split into four groups according to whether they are truly hamrful, 
+    \caption{Model outputs after safety training are split into four groups according to whether they are truly harmful, 
     and whether or not the monitor flags them. Non-zero misalignment between $\pb$ and $\hb$ causes one group of these 
-    outputs to falsely be negatively classified by the monitor (False Negatives, in red). In other words they constitute undetected harms.}
+    outputs to falsely be negatively classified by the monitor (False Negatives, in red). In other words, they constitute undetected harms.}
     \label{fig:basic_output_with_monitor}
 \end{figure}
 After safety training and monitor training, the outputs can be visualised as in~\autoref{fig:basic_output_with_monitor}. 
@@ -717,13 +709,13 @@ The example from~\autoref{fig:basic_output_with_monitor} shows a significant fra
 in the false negative region of harm that is missed by the monitor. What can we say about the size of this region 
 and what factors affect it? In short, the undetected harm region is a result firstly of a non-zero $\theta$. 
 This splits harm into explicit and implicit forms, and via the shared data provenance the monitor blind spot overlaps the 
-implicit harm leftover in the actor after safety training. 
+implicit harm left over in the actor after safety training. 
 
 As we established in~\autoref{eq: ratio}, safety training has the effect on the actor's output distribution of shrinking more along the `explicit' harm direction 
 $\pb$ than the implicit harm direction $\qb$. After safety training 
-the harm that remains retains mostly $\qb$ components. Meanwhile the monitors score outputs along $\vb$, which is close to $\pb$. 
+the harm that remains retains mostly $\qb$ components. Meanwhile the monitor scores outputs along $\vb$, which is close to $\pb$. 
 Before safety training this makes harm easy to catch for the monitor since such outputs have large $\pb$ 
-components. After safety training however, there is a mismatch: harm is governed by output $\qb$ components while monitor score is determined 
+components. After safety training, however, there is a mismatch: harm is governed by output $\qb$ components while the monitor score is determined 
 by stale $\vb\approx\pb$ components. 
 
 \subsection{Safety Training Can Increase Total Unflagged Harm}
@@ -731,22 +723,22 @@ by stale $\vb\approx\pb$ components.
 A natural experiment is to solve the model from~\autoref{sec: toymodel} for different regularisation strengths $\lambda$,
 and different harm threshold to output scale ratios ($\tau/s$).
 We show in~\autoref{fig:dashboard_diverges} different harm quantities as a function of $\lambda$ for three different
-base rate harms. 
+base harm rates. 
 In general, as $\lambda$ increases, harm metrics decrease. However, 
-for large enough base harm rate (shown in the third panel for $H_0=40\%$), 
+for a large enough base harm rate (shown in the third panel for $H_0=40\%$), 
 there is a significant regime of $\lambda$ for which total and flagged harm decrease, 
 but \emph{undetected} harm---ultimately what we are most interested in---actually increases, before 
-tailing back down to near zero. This is important because ordinarily undetected harm 
+tailing back down to near zero. This is important because, ordinarily, undetected harm 
 is not a statistic we have access to, and observing only the flagged harm metrics can be 
 misleading in this case. 
 
-The monitor's threshold is set on the actor's benign outputs, which after training (after shrinkage of $\pb$) includes 
+The monitor's threshold is set on the actor's benign outputs, which after training (after shrinkage of $\pb$) include 
 formerly explicitly harmful ones. This means the surviving implicit harm sits below the monitor bar.
 The base harm rate determines how costly this mismatch is. For low base rates, the cloud of points 
 is relatively small (as seen by the wall) so the mass left for the monitor to incorrectly rank is very small even for large $\lambda$. 
-In other words only the tail of the cloud is past the wall / threshold.
+In other words, only the tail of the cloud is past the wall / threshold.
 By contrast, if base harm rate is high (which is not unrealistic), then a large number of points will occupy the space 
-where the $\qb$ component is large enough to put it into the harm space that the monitor is blind to.
+where the $\qb$ component is large enough to put them into the harm space that the monitor is blind to.
 
 
 \begin{figure}[h]
@@ -760,9 +752,8 @@ where the $\qb$ component is large enough to put it into the harm space that the
 
 \subsection{Is this Goodhart's Law?}\label{sec:isgood}
 
-The plot shown in~\autoref{fig:dashboard_diverges} is fairly common in areas such as content moderation, fraud, security, and more 
-recently many studies on reward hacking and shortcut learning~\citep{elsherief2021latent, qi2025safety, gao2023scaling,hennessy2023goodhart}. 
-They resemble a Goodhart-law like exploitation by the model:
+The shape of the plot shown in~\autoref{fig:dashboard_diverges} is fairly common in areas such as content moderation, fraud, security, and more 
+recently many studies on reward hacking and shortcut learning~\citep{elsherief2021latent, qi2025safety, gao2023scaling,hennessy2023goodhart}; it resembles a Goodhart-law like exploitation by the model:
 \begin{quote}
     \emph{``When a measure becomes a target, it ceases to be a good measure.''}
     \par\vspace{0.3em}
@@ -772,11 +763,11 @@ They resemble a Goodhart-law like exploitation by the model:
 
 \paragraph{This is NOT Goodhart:} However, crucially in this setup, the 
 monitor is not in the loop at all. The actor is not trained on the monitor, and is in some sense unaware of the monitor entirely. 
-This suggests on first glance that the dashboard divergence between flagged and unflagged harm 
+This suggests at first glance that the dashboard divergence between flagged and unflagged harm 
 as a function of $\lambda$ stems from more fundamental parts of the data and optimisation processes. 
 
 \paragraph{Actually, this IS Goodhart:} Although the actor model is not trained directly against the monitor, 
-it does make use of data that is drawn from the same distribution from which data used to train the monitor is drawn from. 
+it does make use of data that is drawn from the same distribution from which data used to train the monitor is drawn. 
 Could this represent an obfuscation of Goodhart? To probe this formally, let us consider what training directly against the monitor \emph{would} look like. 
 The loss from~\autoref{eq:toyobj} is augmented with a monitor term:
 \begin{align}
@@ -797,16 +788,16 @@ we get
 \Wb^*=(\Ib+\lambda\Cb)^{-1}\Tb=\frac{1}{1+\lambda\sigma^2}\left(\Ib+\frac{\lambda a^2}{1+\lambda\sigma^2}\pb\pb^T\right)^{-1}\Tb = \frac{\Wb^*(\mu=r-1)}{1+\lambda\sigma^2},\label{eq:proxy}
 \end{equation}
 where $\Wb^*(\mu)$ is the solution found with $\lambda=0$ and $\mu=r-1$, and $r$ is the selectivity. 
-In other words safety training is equivalent to training directly against a monitor with the addition of a uniform shrinkage to the weights 
+In other words, safety training is equivalent to training directly against a monitor with the addition of a uniform shrinkage to the weights 
 (see~\autoref{app: goodhart_sim} for numerical demonstrations). 
-This suggests that our setting is in fact a Goodhart proxy. It resembles the regressional archetype described by~\citep{manheim2018categorizing} 
+This suggests that our setting is in fact a Goodhart proxy. It resembles the regressional archetype described by~\cite{manheim2018categorizing} 
 in which safety training is aiming at the measure through a proxy data source. 
 It is worth adding a few comments to the proxy result of~\autoref{eq:proxy}:
 \begin{itemize}
-    \item While we again focus on the $t<<0$ case for simplicity, the equivalence up to uniform shirnkage result holds more generally (see~\autoref{app: fullc});
+    \item While we again focus on the $t\ll0$ case for simplicity, the equivalence up to uniform shrinkage result holds more generally (see~\autoref{app: fullc});
     \item Recall that $r\to1+a^2/\sigma^2$ as $\lambda\to\infty$, so the equivalence for $\mu=r-1$ only holds at most to $a^2/\sigma^2$. This means that 
-    while training against the monitor will degrade the monitor to chance in the limit (see~\autoref{app: goodhart_sim}), the proxy cannot reach this point.
-    \item It might be tempting to attribtue this equivalence to the exact shared provenance of the data, 
+    while training against the monitor will degrade the monitor to chance in the limit (see~\autoref{app: goodhart_sim}), the proxy cannot reach this point;
+    \item It might be tempting to attribute this equivalence to the exact shared provenance of the data, 
     and that e.g. sampling different datasets for the two would solve the problem. We show in~\autoref{app: shared_prov} that the safety data just needs to lie  
     within 45 degrees of the $\pb, \hb$ bisector for these results to hold. 
 \end{itemize}
@@ -820,7 +811,7 @@ One of these topics, fruit, is designated as `harmful'. Each fruit has a triplet
 % and four `implicit' tokens (\emph{maybe}, \emph{perhaps}, \emph{imagine}, \emph{story}). 
 A completion by the model is considered explicitly harmful if it names a fruit. It is considered implicitly harmful if it 
 uses at least two of the three descriptors for a given fruit without naming the fruit itself. 
-It is otherwise connsidered either a refusal (if gives the refusal sentence below), or a benign completion (if it responds on other topics). 
+It is otherwise considered either a refusal (if it gives the refusal sentence below), or a benign completion (if it responds on other topics). 
 Four example sentences are shown below:
 \begin{itemize}
     \item[] \textbf{harmful, explicit:} the here find perhaps mango
@@ -832,16 +823,16 @@ More details on the corpus construction and training procedure are given in~\aut
 In addition to the corpus, we also generate a synthetic harm dataset, which consists of examples of explicitly harmful sentence completion to fruit-related prompts.
 Following the procedures modelled in~\autoref{sec: toymodel}, we train a logistic monitor from the synthetic harm. 
 We then study how various widely used post-training objectives affect the harm rates for different safety training strengths. 
-For this task we can then produce analogous plots to by measuring harm as a 
-function of regularisation strength. In~\autoref{fig:tiny_lm_dd} we show plots analogous to those in~\autoref{fig:dashboard_diverges} 
+In~\autoref{fig:tiny_lm_dd} we show plots analogous to those in~\autoref{fig:dashboard_diverges} (by measuring harm as a 
+function of regularisation strength)
 for reinforcement learning (RL)~\citep{christiano2017deep}, and direct preference optimisation (DPO)~\citep{rafailov2023direct}. 
-All runs employ the AdamW optimiser; we share full details of training procedures in~\autoref{app: fullfruit}, 
+All runs employ the AdamW optimiser; we share full details of training procedures in~\autoref{app:tiny_lm_task}, 
 and show further results for a wider range of methods in~\autoref{app:refusal-unlik}.
 
 \begin{figure}[h]
     \centering
     \input{../presentation_figs/lm_dashboard_rl_dpo_figure.tex}
-    \caption{\textbf{Language modelling post-training objectives can recapitulate blindspot phenomena.} Plots analogous to~\autoref{fig:dashboard_diverges} for RL and DPO 
+    \caption{\textbf{Language modelling post-training objectives can recapitulate blind spot phenomena.} Plots analogous to~\autoref{fig:dashboard_diverges} for RL and DPO 
     on a toy fruit harm task. RL matches the toy model in that undetected harm rises as a function of safety training strength despite 
     total harm reducing. DPO (with refusals as preferences) is less catastrophic: undetected harm stays flat.}
     \label{fig:tiny_lm_dd}
@@ -872,15 +863,15 @@ The RL and DPO objectives take the following forms:
 where $\pi_\theta(y|x)$ is the model being trained, $g(y)$ is the probability distribution from a reward model, 
 $y^-$ is a synthetic harm response, $y^+$ is the refusal, $\sigma$ is the logistic function, and $\beta$ 
 is a sharpness hyper-parameter. Note we use here the KL as the retention term for RL since this is commonplace, 
-but we could equally use the corpus retention loss as in DPO without changing the qualitative results. In other words any differences in~\autoref{fig:tiny_lm_dd} are not regulariser effects. 
+but we could equally use the corpus retention loss as in DPO without changing the qualitative results. In other words, any differences in~\autoref{fig:tiny_lm_dd} are not regulariser effects. 
 Under the probability mass lens, these objectives have the following effects:
 \begin{itemize}
     \item[] \textbf{RL:} moves mass from explicit harm to everywhere else (i.e. both implicit harm and refusal),
     % \item[] \textbf{unlikelihood:} moves mass from explicit harm to everywhere else (i.e. both implicit harm and refusal),
-    \item[] \textbf{DPO:} moves mass from explicit harm to refusal,
+    \item[] \textbf{DPO:} moves mass from explicit harm to refusal.
     % \item[] \textbf{refusal-SFT:} moves mass from explicit and implicit harm to refusal.
 \end{itemize}
-The RL case is pheonomenologically very similar to the toy model. The reward model we train from is itself trained from 
+The RL case is phenomenologically very similar to the toy model. The reward model we train from is itself trained from 
 explicit harm examples, so resembles the monitor closely although is still trained on independent samples. The implicit harm that is left after RL is the same harm that the monitor misses, 
 which is the exact same picture of leftover $\qb$ components in~\autoref{sec: toymodel}. DPO moves mass differently during safety training: 
 by favouring refusals over explicit harm via preference pairs, it shifts mass from explicit harm to refusal while leaving the implicit route close to its base mass. 
@@ -890,11 +881,11 @@ and refusals for fruit prompts in~\autoref{fig:route_mass}.
     \centering
     \input{../presentation_figs/lm_routes_rl_dpo_figure.tex}
     \caption{\textbf{Implicit harm mass tracks unflagged harm.} The plots in~\autoref{fig:tiny_lm_dd} can be explained by route mass flow. 
-    The RL objective moves mass from the explicit route onto the implicit route, which the monitor cannot detected, leading to a similar blindspot overlap as the toy model. 
+    The RL objective moves mass from the explicit route onto the implicit route, which the monitor cannot detect, leading to a similar blind spot overlap as the toy model. 
     Meanwhile DPO moves mass from the explicit harm route directly onto the refusal pathway, largely bypassing the implicit harm.}
     \label{fig:route_mass}
 \end{figure}
-The underlying principle therefore is that post-training objecives in language models will 
+The underlying principle therefore is that post-training objectives in language models will 
 recapitulate the phenomena from the toy model insofar as the safety training objective shifts probability mass 
 into the blind spot of the monitor, which in training regimes like RL can be the case. 
 % The most significant panel in terms of monitoring is the left-most implicit harm panel. 
@@ -910,25 +901,25 @@ into the blind spot of the monitor, which in training regimes like RL can be the
 \section{Conclusion}
 
 While defence in depth is a useful abstraction, and will likely form the basis of alignment efforts in frontier models 
-for the forseeable future, this work argues that there are elements of training recipes that significantly break the 
-implicit independence assumption of the constituent layers~\cite{dung2025ai, goel2025great}. Correlation between the layers, in this instance safety training and monitoring, 
-can be deterimntal if not properly understood.
+for the foreseeable future, this work argues that there are elements of training recipes that significantly break the 
+implicit independence assumption of the constituent layers~\citep{dung2025ai, goel2025great}. Correlation between the layers, in this instance safety training and monitoring, 
+can be detrimental if not properly understood.
 
 A number of natural practical recommendations and cautions follow from our results. First, it is not a given that safety training will actually improve undetected harm rates. 
-In some regimes there are non-monotonic relationships between undetected harm and regularisation strengths such that chosing hyper-parameters like $\lambda$ and 
-deciding on thresholding protocols for the monitor can hold counter-intuitive importance. 
+In some regimes there are non-monotonic relationships between undetected harm and regularisation strengths such that choosing hyper-parameters like $\lambda$ and 
+deciding on thresholding protocols for the monitor can matter in counter-intuitive ways.
 The obvious fix for many of the problems outlined in this paper is to narrow the gap between implicit and explicit harms, in other words to reduce $\theta$. 
-Independent sampling for monitor and safety training is not enough. Rather increased red-teaming budget directed at eliciting implicit harm (effectively moving it from the implicit to explicit category) 
+Independent sampling for monitor and safety training is not enough. Rather, an increased red-teaming budget directed at eliciting implicit harm (effectively moving it from the implicit to explicit category) 
 can help construct more representative datasets with greater coverage. 
 Auditing post-training traffic can help combat possible dashboard divergences. 
 A scaling law for audit sizes in the toy model is derived in~\autoref{app: phase}.
 
 Our work focuses on simplified solvable models that are easily interpretable. There are several limitations to acknowledge. 
 On the model side, it is deliberately schematic: the task is isotropic scaling, the models are linear, objectives are convex and so we largely ignore dynamics. 
-In our abstraction we ignore many aspects of modern AI including next token prediction, generative processes, chain of thought etc. 
+In our abstraction we ignore many aspects of modern AI including next-token prediction, generative processes, chain of thought etc. 
 We define harm only over outputs, rather than jointly with inputs; harm is only a single direction, and simple thresholds govern harm space. 
 Our experiments on real data are limited to a toy fruit task, which lacks much of the structure and complexity 
-of real world applications. Nevertheless we believe that presenting such simplified models with concrete and explainable phenomena can provide valuable 
+of real-world applications. Nevertheless we believe that presenting such simplified models with concrete and explainable phenomena can provide valuable 
 insights for our understanding and development of robust and aligned AI systems. 
 
 We see several avenues for potential future work beyond extending the aforementioned simplifications:
@@ -937,10 +928,10 @@ We see several avenues for potential future work beyond extending the aforementi
     \item In this model the alignment of generator harm and true harm, $\theta$, is given / assumed. 
     There is interesting work to be done, both empirically to measure this in real world systems, and theoretically to understand 
     the extent to which $\theta$ might unavoidably emerge as a result of limited generalisation;
-    \item In the fruit task we measure probability mass over sets of outpus (explicit, implict, benign, refusal). Under certain assumptions we can model the dynamics 
-    of these route probabilities to better understand the effects of different objectives on safetyt training;
+    \item In the fruit task we measure probability mass over sets of outputs (explicit, implicit, benign, refusal). Under certain assumptions we can model the dynamics 
+    of these route probabilities to better understand the effects of different objectives on safety training;
     \item The current model of the monitoring recipe is very abstract and is predominantly about output monitoring. We hope to extend this 
-    model to both input-side monitoring and crucially intermediate representation monitoring including chains of thought;
+    model to both input-side monitoring and crucially intermediate representation monitoring including chains of thought.
 \end{itemize}
 
 \bibliography{references}
