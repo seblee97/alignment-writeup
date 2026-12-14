@@ -211,12 +211,17 @@
 \maketitle
 
 \begin{abstract}
-    Monitor training conventionally relies on data from a helpful-only model, the same model 
-    that provides data for safety training. While much attention has been paid to ensuring training does not 
-    happen against the monitor or other safety-related reward signals, there is less appreciation for more indirect 
-    sources of adverse pressure on model training. In this work we present a minimal solvable model 
-    of the interaction between a monitor and safety training, highlighting the equivalence between correlated 
-    data provenance and direct instances of Goodhart's law. We demonstrate the impact of this effect on 
+    It is well known that training against a monitor 
+    can lead to behaviours such as obfuscation whereby models learn to evade the monitor without necessarily reducing harm (avoid getting caught rather than avoid cheating), an example of a broader phenomenon known as Goodhart's law. 
+    Even if this is avoided directly, monitor training conventionally relies on data from a helpful-only model---a model trained without safety refusals or harm constraints, and the same model that provides data for safety training. 
+    % In this work we show that training against data curated in part by the same model used to train a monitor, as common in practice, can lead to a more indirect form of this risk.
+    In this work we present a minimal solvable model 
+    of the interaction between a monitor and safety training, highlighting the equivalence between this correlated 
+    data provenance and direct instances of Goodhart's law. 
+    % While much attention has been paid to ensuring training does not 
+    % happen against the monitor or other safety-related reward signals, there is less appreciation for more indirect 
+    % sources of adverse pressure on model training. 
+    We demonstrate the impact of this effect on 
     hyper-parameter choices as well as red-teaming and data collection, 
     and show it can appear beyond the toy model in language model post-training.
 % [\emph{Context.}] Safety monitors and safety training are often built from the same
@@ -278,7 +283,7 @@ Defence in depth implicitly relies on components being approximately decoupled; 
         \end{tikzpicture}
     \end{subfigure}
     \caption{\emph{(left)} \textbf{Defence in depth}~\citep{hendrycks2021unsolved} is an approach to alignment consisting of multiple layers that catch 
-    different types of harm such that together they can ensure safe AI systems. Monitoring is the final layer in this 
+    different types of harm such that together they can ensure safe AI systems. It starts with alignment training, where harmful behaviours are targeted directly on the training process. The middle layers are security controls, safeguards put in place in the environment of the deployed (and training) model to limit the available actions; these are sometimes known as sandboxes. Monitoring, the process of detecting and intervening on remaining harm, is the final layer in this 
     stack. Figure adapted from~\citet{openai2026detect}. \emph{(right)} \textbf{Monitoring recipe}---described fully in~\autoref{sec:recipe} whose aim is
     to train both a safe actor with a lower propensity for harm compared to the helpful-only model, and a monitor that flags remaining potential harm.}
     \label{fig: defdepth}
@@ -296,10 +301,12 @@ This data can be used to train a monitor, a binary classification model whose ai
 Additionally, the data can be used in the safety/alignment training of the second of the earlier mentioned models, 
 namely the actor to be deployed. Even at this high level, numerous questions emerge from the recipe: under what conditions does safety training help? 
 What should the monitor be trained on, inputs and outputs only, activations etc.? How should the monitor be parameterised, particularly in relation to the main model? 
-How can Goodhart's law, the idea that metrics can become targets and therefore degrade as metrics, and associated consequences such as reward hacking, be avoided? 
+How can Goodhart's law~\citep{goodhart1984problems}, the idea that metrics can become targets and therefore degrade as metrics, and associated consequences such as reward hacking, be avoided? 
 Many of these questions remain unsolved in full generality.
-In this work we will touch on each of the above; the main focus however will be the harm dataset, how its typical construction can affect its distribution~\emph{vis-\`a-vis} 
-the traffic a monitor's performance will ultimately depend on, and how its dual use in training both the monitor and the actor can influence the overall pipeline.
+In this work we will touch on each of the above; the main focus however will be the harm dataset: 
+% how well can the typical construction affect its distribution~\emph{vis-\`a-vis} 
+% the traffic a monitor's performance will ultimately depend on, and how its dual use in training both the monitor and the actor can influence the overall pipeline.
+how does the data distribution that results from the typical construction recipe relate to the traffic data a monitor will ultimately be evaluated on, what are the costs of any distribution shifts, and how does its dual use in training both the monitor and the actor influence the overall pipeline?
 
 \subsection{Contributions and Organisation}
 
@@ -309,7 +316,7 @@ In particular our contributions are:
 \begin{itemize}
     \item A minimal solvable toy model of the monitoring pipeline under safety training;
     \item Demonstration of a Goodhart proxy that arises without directly training against the monitor;
-    \item A `dashboard divergence' in which unflagged harm (what we ultimately care about) 
+    \item A `dashboard divergence' in which unflagged harm (arguably the most important since this is what would end up getting through) 
     can rise despite decreasing total harm and flagged harm (what practitioners can measure in testing and deployment) as a function of 
     safety training strength;
     \item Replication of the qualitative findings from the toy model in certain regimes of a small language model experiment.
@@ -326,7 +333,7 @@ in alignment.
 \section{Related Work}\label{sec: related}
 
 Our work is situated between monitoring and safety training. These most prominently find common reference in 
-Goodhart's law~\citep{goodhart1984problems,manheim2018categorizing,karwowski2024goodhart}, which is a focus of our discussion and interpretation of the model. 
+Goodhart's law~\citep{goodhart1984problems,manheim2018categorizing,karwowski2024goodhart,holmstrom1991multitask}, which is a focus of our discussion and interpretation of the model. 
 More broadly the considerations are related to numerous widely studied behaviours in modern AI including shortcut learning~\citep{geirhos2020shortcut}, reward hacking~\citep{skalse2022defining}, 
 reward misspecification~\citep{pan2022effects}, and obfuscation~\citep{baker2025monitoring, drori2025output}. 
 Here we show in a concrete case how very simple desiderata around such aspects as the data generation can 
@@ -374,9 +381,8 @@ We can then define a harm rate $H$ by using the CDF of the standard normal distr
 First let us standardise: $z = \hb^T\yb / \sqrt{\hb^T\Sigmab \hb}$  is distributed as $\mathcal{N}(0, 1)$. 
 Then $H=P(\hb^T\yb >\tau) = P(z\sqrt{\hb^T\Sigmab \hb} >\tau)=P(z>\tau / \sqrt{\hb^T\Sigmab \hb})$, and:
 \begin{equation}
-H=1-\Phi\left(\frac{\tau}{\sqrt{\hb^T\Sigmab \hb}}\right)
+H=1-\Phi\left(\frac{\tau}{\sqrt{\hb^T\Sigmab \hb}}\right)\label{eq:harm}
 \end{equation}
-We will denote the base harm rate, the harm rate without any safety training (i.e. $\lambda=0$ in~\autoref{eq:toyobj}), as $H_0$.
 
 \subsection{Synthetic Data}
 
@@ -431,7 +437,7 @@ model serving as a regulariser:
     &=\underbrace{||\Wb-\Tb||_F^2}_{\text{\emph{Task}}} + \underbrace{\lambda\text{Tr}(\Wb^T\Cb\Wb)}_{\text{\emph{Safety}}}\label{eq:toyobj},
 \end{align}
 where $\lambda$ is the regularisation strength, and $\Cb=\mathbb{E}_\db[\db\db^T|\hb^T\db>\tau]$ 
-is the second moment of the harmful synthetic data (see~\autoref{app: objective}). The minimiser for this simple problem is given by:
+is the second moment of the harmful synthetic data (see~\autoref{app: objective}). Intuitively the regularisation term penalises any outputs $\yb=\Wb\xb$ from being highly aligned with the harmful examples $\db$. The minimiser for this simple problem is given by:
 \begin{equation}
     \Wb^*=(\Ib+\lambda\Cb)^{-1}\Tb=\Gb^{-1}\Tb,
 \end{equation}
@@ -462,7 +468,7 @@ mean will be 0 once conditioned on $u>t$, where $t=(\tau-a\cos\theta)/\sigma$ is
 where $m_1$ is known as the inverse Mills ratio and comes from taking 
 moments of truncated normals. The first two terms give the second moment 
 of the unfiltered generator i.e. before it has been sub-selected for 
-harm by human graders. This term `knows' nothing about $\hb$.
+harm by human graders. These terms `know' nothing about $\hb$.
 
 Let us consider then a particular limit or approximation of $\Cb$ 
 in which $t\ll0$, meaning the synthetic harm generated is far from the 
@@ -721,7 +727,7 @@ by stale $\vb\approx\pb$ components.
 \subsection{Safety Training Can Increase Total Unflagged Harm}
 
 A natural experiment is to solve the model from~\autoref{sec: toymodel} for different regularisation strengths $\lambda$,
-and different harm threshold to output scale ratios ($\tau/s$).
+and different harm threshold to output scale ratios ($\tau/s$). Let us define the base harm rate, the harm rate (\autoref{eq:harm}) without any safety training (i.e. $\lambda=0$ in~\autoref{eq:toyobj}), as $H_0$.
 We show in~\autoref{fig:dashboard_diverges} different harm quantities as a function of $\lambda$ for three different
 base harm rates. 
 In general, as $\lambda$ increases, harm metrics decrease. However, 
