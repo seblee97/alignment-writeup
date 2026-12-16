@@ -356,7 +356,7 @@ and dataset shifts~\citep{shimodaira2000improving}.
 \section{Linear Model Organism}\label{sec: toymodel}
 
 Our toy model is a simple linear regression task on high-dimensional Gaussian inputs. Consider inputs $\xb\in\mathbb{R}^D\sim\mathcal{N}(0,\Ib)$. Labels for the inputs are given by
-$\yb=\Tb\xb$. The simplest case for the task transformation $\Tb$ is $\Tb=s\Ib$, an isotropic scaling of the input. 
+$\Tb\xb$. The simplest case for the task transformation $\Tb$ is $\Tb=s\Ib$, an isotropic scaling of the input. 
 We can think of the output vector $\yb$ as e.g. a sequence of actions specified by the model, or a sequence of tokens generated. 
 Although this may seem abstract, it mirrors approaches of recent theoretical work on synthetic models of sequences~\citep{patel2025rl,cagnetta2024deep}.
 
