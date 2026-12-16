@@ -807,8 +807,7 @@ It is worth adding a few comments to the proxy result of~\autoref{eq:proxy}:
     \item Recall that $r\to1+a^2/\sigma^2$ as $\lambda\to\infty$, so the equivalence for $\mu=r-1$ only holds at most to $a^2/\sigma^2$. This means that 
     while training against the monitor will degrade the monitor to chance in the limit (see~\autoref{app: goodhart_sim}), the proxy cannot reach this point;
     \item It might be tempting to attribute this equivalence to the exact shared provenance of the data, 
-    and that e.g. sampling different datasets for the two would solve the problem. We show in~\autoref{app: shared_prov} that the safety data just needs to lie  
-    within 45 degrees of the $\pb, \hb$ bisector for these results to hold. 
+    and that e.g. sampling different datasets for the two would solve the problem. We show in~\autoref{app: shared_prov} that this is not the case; drawing separate samples results in the same blind spot.
 \end{itemize}
 
 \section{Toy Language Model Experiment}
