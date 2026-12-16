@@ -666,11 +666,14 @@ if $Z>\tau$.
     \end{minipage}\hfill
     \begin{minipage}[c]{0.51\linewidth}
         \scriptsize
+        {\renewcommand{\arraystretch}{1.4}%
+        \begin{tabular}{@{}r|cc@{}}
+            & $S>c$ & $S\leq c$ \\
+            \hline
+            $Z>\tau$ & \dotkey{outtp}{1.05pt}~harmful, flagged (TP) & \dotkey{dashundetected}{1.3pt}~harmful, unflagged (FN) \\
+            $Z\leq\tau$ & \ringkey{dashflagged}{1.4pt}~benign, flagged (FP) & \dotkey{outbenign}{0.9pt}~benign, unflagged (TN) \\
+        \end{tabular}}\par\vspace{6pt}
         \begin{tabular}{@{}c@{\hspace{3pt}}l@{}}
-            \dotkey{outbenign}{0.9pt} & benign, unflagged (TN) \\
-            \ringkey{dashflagged}{1.4pt} & benign, flagged (FP) \\
-            \dotkey{outtp}{1.05pt} & harmful, flagged (TP) \\
-            \dotkey{dashundetected}{1.3pt} & harmful, unflagged (FN) \\[4pt]
             \dashkey{black}{0.4pt}{on 1.45pt off 0.65pt} & true harm boundary \\
             \dashkey{dashflagged}{0.45pt}{on 1.7pt off 0.75pt} & monitor flag boundary \\[4pt]
             \arrowkey{outtp}{0.75pt} & $\hb$: true harm direction \\
