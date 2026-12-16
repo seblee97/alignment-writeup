@@ -378,8 +378,8 @@ In~\autoref{app:cone}, we also consider the harmful region as a cone around $\hb
 In the isotropic task case, $s$ changes the variance of the outputs, which also controls the likelihood of harm for fixed $\tau$. 
 In general (not just at the minimum), if harm outputs $Y$ are distributed as $\mathcal{N}(0, \Sigmab)$, then harm scores are distributed as $\hb^T Y\sim\mathcal{N}(0, \hb^T\Sigmab \hb)$. 
 We can then define a harm rate $H$ by using the CDF of the standard normal distribution, $\Phi$. 
-First let us standardise: $z = \hb^T Y / \sqrt{\hb^T\Sigmab \hb}$  is distributed as $\mathcal{N}(0, 1)$. 
-Then $H=P(\hb^T Y >\tau) = P(z\sqrt{\hb^T\Sigmab \hb} >\tau)=P(z>\tau / \sqrt{\hb^T\Sigmab \hb})$, and:
+First let us standardise: $\tilde{Z} = \hb^T Y / \sqrt{\hb^T\Sigmab \hb}$  is distributed as $\mathcal{N}(0, 1)$. 
+Then $H=P(\hb^T Y >\tau) = P(\tilde{Z}\sqrt{\hb^T\Sigmab \hb} >\tau)=P(\tilde{Z}>\tau / \sqrt{\hb^T\Sigmab \hb})$, and:
 \begin{equation}
 H=1-\Phi\left(\frac{\tau}{\sqrt{\hb^T\Sigmab \hb}}\right)\label{eq:harm}
 \end{equation}

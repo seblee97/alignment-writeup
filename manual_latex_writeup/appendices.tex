@@ -221,7 +221,7 @@ From this distribution we are interested in the tail where $S>c$, which we can o
     &=1-\Phi\left(\frac{c-m(z)}{s_{S|Z}}\right)
 \end{align}
 where $t$ is a dummy variable, $w=(t-m(z))/s_{S|Z}$ and $\Phi$ is the CDF. To get from here 
-to the TP, we need to integrate again, this time over $z$:
+to the TP, we need to integrate again, this time over $z$, where $\sigma_Z=\sqrt{\hb^T\Sigmab\hb}$:
 \begin{equation}
     \text{TP}=\int_\tau^\infty \frac{1}{\sigma_Z}\phi\left(\frac{z}{\sigma_Z}\right)\left[1-\Phi\left(\frac{c-m(z)}{s_{S|Z}}\right)\right]dz.
 \end{equation}
@@ -261,9 +261,9 @@ is the correlation:
 \rho = \text{Corr}(S, Z) = \text{Cov}(\tilde{S}, \tilde{Z})=\frac{\vb^T\Sigmab\hb}{\sqrt{(\vb^T\Sigmab\vb)(\hb^T\Sigmab\hb)}},
 \end{equation}
 where the tildes denote standardisation. We can further define the standardised thresholds $\tilde{\tau}=\tau/\sqrt{\hb^T\Sigmab\hb}$ and $\tilde{c}=c/\sqrt{\vb^T\Sigmab\vb}$. 
-These satisfy $\tilde{Z}\sim\mathcal{N}(0,1)$ and $\tilde{S}\,|\,\tilde{Z}=z\sim\mathcal{N}(\rho z, 1-\rho^2)$, so
+These satisfy $\tilde{Z}\sim\mathcal{N}(0,1)$ and $\tilde{S}\,|\,\tilde{Z}=\tilde{z}\sim\mathcal{N}(\rho \tilde{z}, 1-\rho^2)$, so
 \begin{equation}
-\mathrm{TP}=\int_{\tilde{\tau}}^\infty \phi(z)\left[1-\Phi\left(\frac{\tilde{c}-\rho z}{\sqrt{1-\rho^2}}\right)\right]dz,
+\mathrm{TP}=\int_{\tilde{\tau}}^\infty \phi(\tilde{z})\left[1-\Phi\left(\frac{\tilde{c}-\rho \tilde{z}}{\sqrt{1-\rho^2}}\right)\right]d\tilde{z},
 \end{equation}
 The rest of the confusion matrix follows by subtraction such that the whole table 
 depends on the problem only through $\rho$.
