@@ -1,0 +1,17 @@
+\draw[arr] (52.13, 148.54) -- (159.01, 148.54);
+\draw[arr] (196.86, 148.54) -- (284.65, 148.54);
+\draw[arr] (27.07, 45.31) -- (27.07, 126.44);
+\draw[arr] (50.49, 25.54) -- (293.03, 25.54);
+\draw[arr] (195.51, 132.87) -- (278.13, 59.02);
+\draw[arr, densely dotted] (313.73, 129.38) -- (313.73, 47.47);
+\node[elab, above=1.5pt] at (105.57, 148.54) {red-team};
+\node[elab, above=1.5pt] at (240.75, 148.54) {train};
+\node[elab, above=1.5pt] at (171.76, 25.54) {post-train};
+\node[elab, right=2pt, align=left] at (27.07, 85.88) {instruction\\tune};
+\node[elab, below left=1pt and 2pt, align=right] at (236.82, 95.94) {safety\\train};
+\node[elab, right=2pt] at (313.73, 88.42) {flag};
+\node[iname, anchor=south] at (27.07, 170.63) {Helpful-only\\model};
+\node[iname, anchor=south] at (177.93, 170.28) {Harm\\dataset};
+\node[iname, anchor=south] at (311.83, 167.78) {Monitor};
+\node[iname, anchor=north] at (27.07, 3.20) {Pre-trained\\base model};
+\node[iname, anchor=north] at (315.63, 3.38) {Deployed\\actor};
