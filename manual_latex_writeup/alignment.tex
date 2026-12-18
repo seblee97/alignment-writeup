@@ -923,7 +923,7 @@ Auditing post-training traffic can help combat possible dashboard divergences.
 A scaling law for audit sizes in the toy model is derived in~\autoref{app: phase}.
 
 Our work focuses on simplified solvable models that are easily interpretable. There are several limitations to acknowledge. 
-On the model side, it is deliberately schematic: the task is isotropic scaling, the models are linear, objectives are convex and so we largely ignore dynamics. 
+On the model side, it is deliberately schematic: the task is isotropic scaling, the models are linear, objectives are convex and so we largely leave aside dynamics. 
 In our abstraction we ignore many aspects of modern AI including next-token prediction, generative processes, chain of thought etc. 
 We define harm only over outputs, rather than jointly with inputs; harm is only a single direction, and simple thresholds govern harm space. 
 Our experiments on real data are limited to a toy fruit task, which lacks much of the structure and complexity 
@@ -939,8 +939,20 @@ We see several avenues for potential future work beyond extending the aforementi
     \item In the fruit task we measure probability mass over sets of outputs (explicit, implicit, benign, refusal). Under certain assumptions we can model the dynamics 
     of these route probabilities to better understand the effects of different objectives on safety training;
     \item The current model of the monitoring recipe is very abstract and is predominantly about output monitoring. We hope to extend this 
-    model to both input-side monitoring and crucially intermediate representation monitoring including chains of thought.
+    model to both input-side monitoring and, crucially, intermediate representation monitoring including chains of thought.
 \end{itemize}
+
+The strength of defence in depth hinges on the independence of its layers; our results 
+suggest that this independence can be eroded by the very training processes intended to promote alignment. 
+Leveraging synthetic solvable models can uncover hidden assumptions underpinning our nascent alignment structures before 
+they are tested at scale, and before their consequences are felt in deployment. 
+% We hope that this work encourages such approaches in the community, and we look forward to continuing 
+% to contribute to these efforts.
+
+\section*{Acknowledgements}
+
+We would like to thank Christian Copetti, Tejas Kotwal, and Joshua Pughe-Sanford for feedback on early drafts, 
+as well as the wider Principia team for helpful discussions.
 
 \bibliography{references}
 
